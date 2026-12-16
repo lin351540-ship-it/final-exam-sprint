@@ -570,6 +570,8 @@ def build_demo(out_dir: Path, *, html_only: bool = False) -> dict:
 
 
 def main(argv: list[str] | None = None) -> int:
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     parser = argparse.ArgumentParser(description="Build the original open-source Demo Course (HTML + Signed APK).")
     parser.add_argument("--out-dir", type=Path, default=Path("demo-dist"), help="Output directory for HTML & APK.")
     parser.add_argument("--html-only", action="store_true", help="Skip APK packaging and build HTML only.")

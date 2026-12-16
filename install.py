@@ -112,6 +112,8 @@ def check_environment(home: Path | None = None) -> dict:
 
 
 def main(argv: list[str] | None = None) -> int:
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     agents = default_agent_dirs()
     parser = argparse.ArgumentParser(
         description="Install Final Exam Sprint Universal Agent Skill (v7.0) into any AI Agent."
