@@ -1,0 +1,122 @@
+{
+  "earth": {
+    "id": "earth",
+    "name": "地学与自然",
+    "enSeries": "EARTH CHRONICLES",
+    "volTag": "NO. 01",
+    "subtitle": "读懂大地的年轮，每一道岩层都是时间的密信",
+    "storyLead": "地表之下的时间远比课本更辽阔：板块推演、沉积叠置、流体迁移，彼此咬合。把空间尺度与演化过程对齐，零散名词自然有了骨架。",
+    "verticalKeywords": ["STRATA", "MINERAL", "EPOCH", "FIELD"],
+    "accordLabels": ["核心机理", "图谱识辨", "必考高频"],
+    "milestoneToast": {
+      "chapterDone": "又走完一段地层剖面，整座知识图谱越发清晰。",
+      "quizPass": "关键成因与判别口径全部命中，这一章稳了。",
+      "sprintEncourage": "顺着过程与时空主线落笔，考场每一问都落石有声。"
+    }
+  },
+  "humanities": {
+    "id": "humanities",
+    "name": "语文与文史哲",
+    "enSeries": "INK & CHRONICLE",
+    "volTag": "NO. 02",
+    "subtitle": "在典籍与烟火之间寻脉络，于历史纵深处见人心",
+    "storyLead": "字句背后站着具体的人与时代。回到原典语境辨清立场、典故与转折，答题时不必硬背范文，论据自会顺着文脉落到笔端。",
+    "verticalKeywords": ["TEXT", "DYNASTY", "THOUGHT", "VERSE"],
+    "accordLabels": ["典籍原意", "脉络辨析", "论述高频"],
+    "milestoneToast": {
+      "chapterDone": "这一卷文脉已经通透，字里行间的照见尽在掌中。",
+      "quizPass": "援引准确、辨析利落，核心得分点稳稳落袋。",
+      "sprintEncourage": "胸有丘壑，笔底自有千钧，从容写好每一问。"
+    }
+  },
+  "language": {
+    "id": "language",
+    "name": "外语与语言",
+    "enSeries": "LEXICON STUDIO",
+    "volTag": "NO. 03",
+    "subtitle": "每一种语言，都是一扇重新丈量世界的窗",
+    "storyLead": "孤立背词总在考场前失灵，真正留下的是固定搭配、句式呼吸与语篇信号。把高频表达放回真句里出声读透，读写便会同时松弛下来。",
+    "verticalKeywords": ["SYNTAX", "NUANCE", "VOICE", "FLUENCY"],
+    "accordLabels": ["核心词汇", "句法结构", "高分表达"],
+    "milestoneToast": {
+      "chapterDone": "又点亮一组地道语料，语感正在悄然生长。",
+      "quizPass": "语境判断干脆利落，这套题型的节拍已经熟稔。",
+      "sprintEncourage": "多熟一句精准表达，考场便多一分从容底气。"
+    }
+  },
+  "stem": {
+    "id": "stem",
+    "name": "数理与逻辑",
+    "enSeries": "PRISM & AXIOM",
+    "volTag": "NO. 04",
+    "subtitle": "穿透纷繁符号，看见守恒与变换的纯粹之美",
+    "storyLead": "一道压轴题往往只考两三条定义与边界条件。先核对前提、变量范围与守恒关系，再沿推导链步步展开，复杂演算也会豁然开朗。",
+    "verticalKeywords": ["AXIOM", "PROOF", "SPECTRUM", "ORDER"],
+    "accordLabels": ["定理推导", "模型求解", "易错边界"],
+    "milestoneToast": {
+      "chapterDone": "公理链与边界条件全部闭合，这一章逻辑清澈。",
+      "quizPass": "推导步步严谨、验算零疏漏，硬核题型顺利通过。",
+      "sprintEncourage": "守住定义域与假设前提，稳推每一步，高分水到渠成。"
+    }
+  },
+  "bio": {
+    "id": "bio",
+    "name": "生物与医学",
+    "enSeries": "LIVING ARCHIVE",
+    "volTag": "NO. 05",
+    "subtitle": "结构与功能彼此应和，万物皆有精密节律",
+    "storyLead": "细胞器为何长成这般模样，代谢为何在此处设卡，答案永远藏在功能需求里。把形态图谱与调控通路成对记忆，变式题也能一眼看透。",
+    "verticalKeywords": ["BLOOM", "CELL", "CYCLE", "VITAL"],
+    "accordLabels": ["结构机制", "调控通路", "识图高频"],
+    "milestoneToast": {
+      "chapterDone": "一条完整的生命调控通路已点亮，告别零散硬背。",
+      "quizPass": "机制与形态辨析全中靶心，这一单元稳如磐石。",
+      "sprintEncourage": "记住形态背后的功能逻辑，再绕的题干也能一眼拆穿。"
+    }
+  },
+  "law_econ": {
+    "id": "law_econ",
+    "name": "法学与经管",
+    "enSeries": "BALANCE & ORDER",
+    "volTag": "NO. 06",
+    "subtitle": "规则界定边界，均衡塑造现代社会的秩序",
+    "storyLead": "案例越盘根错节，越要回到构成要件与约束条件。逐层拆分主体、行为、后果或供需均衡，结论自然严丝合缝。",
+    "verticalKeywords": ["EQUITY", "STATUTE", "MARKET", "LOGIC"],
+    "accordLabels": ["要件体系", "模型分析", "案例实务"],
+    "milestoneToast": {
+      "chapterDone": "本模块的核心要件与分析框架已全部归位。",
+      "quizPass": "要件拆解清晰、论证严密，案例题要点悉数命中。",
+      "sprintEncourage": "按要件逐层定性，按约束严谨推演，高分答案自然成形。"
+    }
+  },
+  "cs_arch": {
+    "id": "cs_arch",
+    "name": "计工与建筑",
+    "enSeries": "SYSTEMS & FORM",
+    "volTag": "NO. 07",
+    "subtitle": "在抽象分层与物理尺度之间，构筑优雅系统",
+    "storyLead": "工程世界没有免费午餐：时间换空间、解耦换开销、荷载换轻盈。摸透每一层设计背后的权衡取舍，原理与综合题便能融会贯通。",
+    "verticalKeywords": ["KERNEL", "MATRIX", "SPACE", "CRAFT"],
+    "accordLabels": ["架构原理", "算法设计", "工程高频"],
+    "milestoneToast": {
+      "chapterDone": "这一层系统架构与关键权衡已彻底打通。",
+      "quizPass": "边界条件与复杂度分析精准到位，综合题顺利通关。",
+      "sprintEncourage": "先画清分层与状态流转，再落笔作答，每一步都有章法。"
+    }
+  },
+  "editorial": {
+    "id": "editorial",
+    "name": "艺术与通识",
+    "enSeries": "CURATED EDITION",
+    "volTag": "NO. 08",
+    "subtitle": "以策展人的目光梳理知识，让复习澄明而从容",
+    "storyLead": "复习不必变成焦灼的堆砌。像策展一样分出主展线、必背核心与易错注脚，按自己的步频稳稳推进，考前自有笃定心气。",
+    "verticalKeywords": ["CURATE", "CLARITY", "RHYTHM", "LIGHT"],
+    "accordLabels": ["核心概念", "思辨框架", "高频要点"],
+    "milestoneToast": {
+      "chapterDone": "这一展厅的核心脉络已收纳完毕，保持这份松弛与专注。",
+      "quizPass": "概念清晰、表达有章法，这一章已经漂亮通关。",
+      "sprintEncourage": "稳住呼吸按自己的节奏推进，所有积累都会温柔回响。"
+    }
+  }
+}

@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "q001",
+    "zh": "风永远吹向不缺风的山谷。",
+    "en": "The wind always blows towards the valley that is never short of wind.",
+    "author": "山谷集",
+    "mood": "calm",
+    "disciplines": ["all", "earth", "humanities"],
+    "backdropHint": "quote_valley"
+  },
+  {
+    "id": "q002",
+    "zh": "山在雾里不曾退后，只是等你走近。",
+    "en": "The mountain never retreats in the mist; it only waits for you to draw near.",
+    "author": "青岚笔记",
+    "mood": "depth",
+    "disciplines": ["all", "earth", "humanities"],
+    "backdropHint": "quote_mist"
+  },
+  {
+    "id": "q003",
+    "zh": "雨夜里亮着的一盏灯，足以照见前路三寸。",
+    "en": "A single lamp burning in the rain is enough to light the next step ahead.",
+    "author": "灯下札记",
+    "mood": "sprint",
+    "disciplines": ["all", "stem", "cs_arch"],
+    "backdropHint": "quote_lamp"
+  },
+  {
+    "id": "q004",
+    "zh": "海平线从不喧哗，却准时托起每一次黎明。",
+    "en": "The horizon never makes a sound, yet it lifts every dawn right on time.",
+    "author": "岸边书",
+    "mood": "dawn",
+    "disciplines": ["all", "earth", "editorial"],
+    "backdropHint": "quote_sea"
+  },
+  {
+    "id": "q005",
+    "zh": "森林记得每一寸向光生长的沉默年轮。",
+    "en": "The forest remembers every quiet ring grown toward the light.",
+    "author": "林深笔记",
+    "mood": "calm",
+    "disciplines": ["all", "bio", "earth"],
+    "backdropHint": "quote_forest"
+  },
+  {
+    "id": "q006",
+    "zh": "落日沉入云海时，白昼的思考才开始沉淀。",
+    "en": "Only when the sun sinks into the clouds does the day's thought begin to settle.",
+    "author": "暮色手札",
+    "mood": "depth",
+    "disciplines": ["humanities", "editorial", "language"],
+    "backdropHint": "quote_dusk"
+  },
+  {
+    "id": "q007",
+    "zh": "深雪压不弯松针，寒冬只筛出真正的根系。",
+    "en": "Deep snow never bends the pine; winter only reveals the truest roots.",
+    "author": "晴雪集",
+    "mood": "sprint",
+    "disciplines": ["all", "bio", "stem"],
+    "backdropHint": "quote_snow"
+  },
+  {
+    "id": "q008",
+    "zh": "我心里一直都在暗暗设想，天堂应该是图书馆的模样。",
+    "en": "I have always imagined that Paradise will be a kind of library.",
+    "author": "豪尔赫·路易斯·博尔赫斯",
+    "mood": "dawn",
+    "disciplines": ["all", "humanities", "language", "editorial"],
+    "backdropHint": "quote_library"
+  },
+  {
+    "id": "q009",
+    "zh": "慢慢来，山谷里的草木从不催促春天。",
+    "en": "Take your time; the grass in the valley never hurries the spring.",
+    "author": "山谷集",
+    "mood": "calm",
+    "disciplines": ["all", "bio", "editorial"],
+    "backdropHint": "quote_valley"
+  },
+  {
+    "id": "q010",
+    "zh": "大地是一部石头的史书，每一道岩层都写着时间。",
+    "en": "The earth is a chronicle written in stone, each stratum a chapter of deep time.",
+    "author": "山河手记",
+    "mood": "depth",
+    "disciplines": ["earth", "stem"],
+    "backdropHint": "quote_mist"
+  },
+  {
+    "id": "q011",
+    "zh": "把最难的那一页翻过去，夜色就会轻一半。",
+    "en": "Turn past the hardest page, and the night immediately grows lighter by half.",
+    "author": "灯下札记",
+    "mood": "sprint",
+    "disciplines": ["all", "law_econ", "stem"],
+    "backdropHint": "quote_lamp"
+  },
+  {
+    "id": "q012",
+    "zh": "潮水退去之后，留在岸上的才叫真知。",
+    "en": "Only what remains on the shore after the tide recedes deserves to be called knowledge.",
+    "author": "岸边书",
+    "mood": "dawn",
+    "disciplines": ["earth", "law_econ", "humanities"],
+    "backdropHint": "quote_sea"
+  },
+  {
+    "id": "q013",
+    "zh": "林间没有笔直的路，但每一道光束都指明方向。",
+    "en": "There are no straight paths in the woods, yet every shaft of light points the way.",
+    "author": "林深笔记",
+    "mood": "calm",
+    "disciplines": ["all", "bio", "editorial"],
+    "backdropHint": "quote_forest"
+  },
+  {
+    "id": "q014",
+    "zh": "秩序不是束缚，而是让复杂世界彼此理解的语法。",
+    "en": "Order is not a cage; it is the grammar by which a complex world understands itself.",
+    "author": "衡度札记",
+    "mood": "depth",
+    "disciplines": ["law_econ", "cs_arch", "language"],
+    "backdropHint": "quote_dusk"
+  },
+  {
+    "id": "q015",
+    "zh": "在隆冬，我终于知道，我身上有一个不可战胜的夏天。",
+    "en": "In the midst of winter, I found there was, within me, an invincible summer.",
+    "author": "阿尔贝·加缪",
+    "mood": "sprint",
+    "disciplines": ["all", "humanities", "language"],
+    "backdropHint": "quote_snow"
+  },
+  {
+    "id": "q016",
+    "zh": "日光斜过书脊，你曾困惑的章节终会一一亮起。",
+    "en": "Sunlight slants across the book spines; every chapter that once puzzled you will eventually glow.",
+    "author": "未名案头",
+    "mood": "dawn",
+    "disciplines": ["all", "humanities", "law_econ"],
+    "backdropHint": "quote_library"
+  },
+  {
+    "id": "q017",
+    "zh": "行到水穷处，坐看云起时。",
+    "en": "Walk to where the stream ends, and sit to watch the clouds rise.",
+    "author": "王维",
+    "mood": "calm",
+    "disciplines": ["all", "humanities", "earth", "editorial"],
+    "backdropHint": "quote_valley"
+  },
+  {
+    "id": "q018",
+    "zh": "真正重要的东西，在晨雾散尽后依然清晰如初。",
+    "en": "What truly matters remains unmistakably clear long after the morning mist has lifted.",
+    "author": "青岚笔记",
+    "mood": "depth",
+    "disciplines": ["all", "stem", "law_econ"],
+    "backdropHint": "quote_mist"
+  },
+  {
+    "id": "q019",
+    "zh": "今晚读透的每一个概念，都是考场上替你说话的底气。",
+    "en": "Every concept mastered tonight becomes quiet poise speaking on your behalf in the exam room.",
+    "author": "灯下札记",
+    "mood": "sprint",
+    "disciplines": ["all", "law_econ", "bio"],
+    "backdropHint": "quote_lamp"
+  },
+  {
+    "id": "q020",
+    "zh": "你要像海一样，把所有奔涌都藏在平静的水面下。",
+    "en": "Be like the sea, keeping every powerful current beneath a calm surface.",
+    "author": "岸边书",
+    "mood": "dawn",
+    "disciplines": ["all", "earth", "cs_arch"],
+    "backdropHint": "quote_sea"
+  },
+  {
+    "id": "q021",
+    "zh": "生命从不急于证明自己，只在细微处静静演化。",
+    "en": "Life is never in a hurry to prove itself; it simply evolves in the quietest details.",
+    "author": "博物手记",
+    "mood": "calm",
+    "disciplines": ["bio", "earth"],
+    "backdropHint": "quote_forest"
+  },
+  {
+    "id": "q022",
+    "zh": "语言的边界，就是我们所能抵达的世界边界。",
+    "en": "The limits of my language mean the limits of my world.",
+    "author": "路德维希·维特根斯坦",
+    "mood": "depth",
+    "disciplines": ["language", "humanities", "cs_arch"],
+    "backdropHint": "quote_dusk"
+  },
+  {
+    "id": "q023",
+    "zh": "耐得住雪原般的寂静，才守得住最清冽的清醒。",
+    "en": "Endure the stillness of the snowfield, and you will keep the sharpest clarity of mind.",
+    "author": "晴雪集",
+    "mood": "sprint",
+    "disciplines": ["stem", "cs_arch", "law_econ"],
+    "backdropHint": "quote_snow"
+  },
+  {
+    "id": "q024",
+    "zh": "旧书页里有前人的回声，也有你即将写下的注脚。",
+    "en": "Old pages hold echoes of those before us, and space for the footnote you are about to write.",
+    "author": "未名案头",
+    "mood": "dawn",
+    "disciplines": ["humanities", "language", "editorial"],
+    "backdropHint": "quote_library"
+  },
+  {
+    "id": "q025",
+    "zh": "心有山谷，便不怕外界一阵短促的喧嚣。",
+    "en": "Carry a valley within you, and no brief clamor outside can unsettle your stride.",
+    "author": "山谷集",
+    "mood": "calm",
+    "disciplines": ["all", "humanities", "editorial"],
+    "backdropHint": "quote_valley"
+  },
+  {
+    "id": "q026",
+    "zh": "简洁是极致的复杂，也是系统最优雅的归宿。",
+    "en": "Simplicity is the ultimate sophistication, and the finest destination of any system.",
+    "author": "架构手记",
+    "mood": "depth",
+    "disciplines": ["cs_arch", "stem", "editorial"],
+    "backdropHint": "quote_mist"
+  },
+  {
+    "id": "q027",
+    "zh": "不必一次看清整座山，把眼前这一阶踩实就够了。",
+    "en": "You need not see the whole mountain at once; make the step beneath your feet certain.",
+    "author": "灯下札记",
+    "mood": "sprint",
+    "disciplines": ["all", "earth", "stem"],
+    "backdropHint": "quote_lamp"
+  },
+  {
+    "id": "q028",
+    "zh": "天际刚泛微白时，昨晚的迷雾已悄悄让出航道。",
+    "en": "At the first silver of dawn, last night's fog quietly opens a clear passage.",
+    "author": "岸边书",
+    "mood": "dawn",
+    "disciplines": ["all", "language", "cs_arch"],
+    "backdropHint": "quote_sea"
+  },
+  {
+    "id": "q029",
+    "zh": "万物皆有裂痕，那是光照进来的地方。",
+    "en": "There is a crack in everything; that is how the light gets in.",
+    "author": "莱昂纳德·科恩",
+    "mood": "calm",
+    "disciplines": ["all", "editorial", "humanities", "earth"],
+    "backdropHint": "quote_forest"
+  },
+  {
+    "id": "q030",
+    "zh": "博观而约取，厚积而薄发。",
+    "en": "Read widely and distill sparingly; accumulate deeply and release with precision.",
+    "author": "苏轼",
+    "mood": "depth",
+    "disciplines": ["all", "humanities", "language", "law_econ"],
+    "backdropHint": "quote_dusk"
+  },
+  {
+    "id": "q031",
+    "zh": "越是临近终局，越要保持冰雪般的冷静与笃定。",
+    "en": "The closer the final hour draws, the calmer and steadier your clarity should become.",
+    "author": "晴雪集",
+    "mood": "sprint",
+    "disciplines": ["all", "law_econ", "cs_arch"],
+    "backdropHint": "quote_snow"
+  },
+  {
+    "id": "q032",
+    "zh": "我们是宇宙用来认识自身的一种方式。",
+    "en": "We are a way for the cosmos to know itself.",
+    "author": "卡尔·萨根",
+    "mood": "dawn",
+    "disciplines": ["stem", "earth", "bio"],
+    "backdropHint": "quote_library"
+  },
+  {
+    "id": "q033",
+    "zh": "清风掠过长草，答案常在你松开眉头时浮现。",
+    "en": "A cool breeze brushes the tall grass; answers often surface the moment you unclench your brow.",
+    "author": "山谷集",
+    "mood": "calm",
+    "disciplines": ["all", "bio", "language"],
+    "backdropHint": "quote_valley"
+  },
+  {
+    "id": "q034",
+    "zh": "地质的时间以百万年计，不必为片刻停顿而焦灼。",
+    "en": "Geological time is measured in millions of years; never fret over a brief pause.",
+    "author": "山河手记",
+    "mood": "depth",
+    "disciplines": ["earth", "humanities"],
+    "backdropHint": "quote_mist"
+  },
+  {
+    "id": "q035",
+    "zh": "把零散的知识点织成网，考题落下来便无处可逃。",
+    "en": "Weave scattered facts into a single net, and no exam question can slip through.",
+    "author": "灯下札记",
+    "mood": "sprint",
+    "disciplines": ["all", "cs_arch", "bio"],
+    "backdropHint": "quote_lamp"
+  },
+  {
+    "id": "q036",
+    "zh": "顺着微光划桨的人，终会听见对岸港湾的钟声。",
+    "en": "Those who row steadily toward faint light will eventually hear the harbor bell.",
+    "author": "岸边书",
+    "mood": "dawn",
+    "disciplines": ["all", "law_econ", "language"],
+    "backdropHint": "quote_sea"
+  },
+  {
+    "id": "q037",
+    "zh": "你所热爱的每一片叶脉，都藏着整个生态的密码。",
+    "en": "Every leaf vein you trace carries the quiet cipher of an entire ecosystem.",
+    "author": "博物手记",
+    "mood": "calm",
+    "disciplines": ["bio", "editorial"],
+    "backdropHint": "quote_forest"
+  },
+  {
+    "id": "q038",
+    "zh": "法律是善良与公正的艺术，逻辑是它不偏的尺规。",
+    "en": "Law is the art of the good and the fair, and logic is its unerring compass.",
+    "author": "衡度札记",
+    "mood": "depth",
+    "disciplines": ["law_econ", "humanities"],
+    "backdropHint": "quote_dusk"
+  },
+  {
+    "id": "q039",
+    "zh": "每解出一道卡壳的题，就像在雪地里踩亮一串脚印。",
+    "en": "Every stubborn problem you crack leaves a bright trail of footprints across fresh snow.",
+    "author": "晴雪集",
+    "mood": "sprint",
+    "disciplines": ["stem", "cs_arch"],
+    "backdropHint": "quote_snow"
+  },
+  {
+    "id": "q040",
+    "zh": "读书不是为了记住所有句子，而是为了在迷路时听见回响。",
+    "en": "We read not to memorize every line, but to hear an echo whenever we lose our way.",
+    "author": "未名案头",
+    "mood": "dawn",
+    "disciplines": ["all", "humanities", "language"],
+    "backdropHint": "quote_library"
+  },
+  {
+    "id": "q041",
+    "zh": "把焦虑放回风里，把注意力留给眼前这一行字。",
+    "en": "Return your anxiety to the wind, and keep your attention on the single line before you.",
+    "author": "山谷集",
+    "mood": "calm",
+    "disciplines": ["all", "language", "editorial"],
+    "backdropHint": "quote_valley"
+  },
+  {
+    "id": "q042",
+    "zh": "你无法命令风停下，但可以随时校准自己的帆。",
+    "en": "You cannot command the wind to stop, yet you can always trim your sails.",
+    "author": "青岚笔记",
+    "mood": "depth",
+    "disciplines": ["all", "law_econ", "earth"],
+    "backdropHint": "quote_mist"
+  },
+  {
+    "id": "q043",
+    "zh": "错题本不是遗憾清单，而是考前最诚实的藏宝图。",
+    "en": "An error notebook is not a list of regrets; it is your most honest treasure map before finals.",
+    "author": "灯下札记",
+    "mood": "sprint",
+    "disciplines": ["all", "stem", "bio"],
+    "backdropHint": "quote_lamp"
+  },
+  {
+    "id": "q044",
+    "zh": "去爱那些悬而未决的问题，日子会慢慢带你走进答案。",
+    "en": "Live the questions now; perhaps you will gradually live your way into the answer.",
+    "author": "莱纳·玛利亚·里尔克",
+    "mood": "dawn",
+    "disciplines": ["all", "humanities", "language", "editorial"],
+    "backdropHint": "quote_sea"
+  },
+  {
+    "id": "q045",
+    "zh": "光穿过树冠需要时间，你的努力落成回响也是。",
+    "en": "Light takes time to filter through the canopy; so do your efforts to become resonance.",
+    "author": "林深笔记",
+    "mood": "calm",
+    "disciplines": ["all", "bio", "editorial"],
+    "backdropHint": "quote_forest"
+  },
+  {
+    "id": "q046",
+    "zh": "自然之书是用数学语言写成的。",
+    "en": "The book of nature is written in the language of mathematics.",
+    "author": "伽利略·伽利莱",
+    "mood": "depth",
+    "disciplines": ["stem", "earth", "cs_arch"],
+    "backdropHint": "quote_dusk"
+  },
+  {
+    "id": "q047",
+    "zh": "把大块压力拆成二十分钟的专注，雪山也能一步步翻越。",
+    "en": "Break heavy pressure into twenty-minute stretches of focus, and even snow peaks yield step by step.",
+    "author": "晴雪集",
+    "mood": "sprint",
+    "disciplines": ["all", "cs_arch", "law_econ"],
+    "backdropHint": "quote_snow"
+  },
+  {
+    "id": "q048",
+    "zh": "每一门外语，都是世界为你多推开的一扇窗。",
+    "en": "Every new language is another window the world quietly opens for you.",
+    "author": "辞章集",
+    "mood": "dawn",
+    "disciplines": ["language", "editorial"],
+    "backdropHint": "quote_library"
+  },
+  {
+    "id": "q049",
+    "zh": "竹杖芒鞋轻胜马，一蓑烟雨任平生。",
+    "en": "With bamboo staff and straw sandals lighter than a steed, I walk unhurried through a lifetime of mist and rain.",
+    "author": "苏轼",
+    "mood": "calm",
+    "disciplines": ["humanities", "language", "editorial"],
+    "backdropHint": "quote_valley"
+  },
+  {
+    "id": "q050",
+    "zh": "生活中没有什么可怕的东西，只有需要被理解的东西。",
+    "en": "Nothing in life is to be feared, it is only to be understood.",
+    "author": "玛丽·居里",
+    "mood": "depth",
+    "disciplines": ["all", "stem", "bio", "earth"],
+    "backdropHint": "quote_mist"
+  },
+  {
+    "id": "q051",
+    "zh": "笔尖划过草稿纸的沙沙声，是安静而有力的进攻。",
+    "en": "The soft whisper of a pen across scratch paper is a quiet and decisive advance.",
+    "author": "灯下札记",
+    "mood": "sprint",
+    "disciplines": ["stem", "language", "law_econ"],
+    "backdropHint": "quote_lamp"
+  },
+  {
+    "id": "q052",
+    "zh": "你所经过的每一次退潮，都在为下一次满潮蓄力。",
+    "en": "Every ebb tide you endure is quietly gathering strength for the next full tide.",
+    "author": "岸边书",
+    "mood": "dawn",
+    "disciplines": ["all", "earth", "law_econ"],
+    "backdropHint": "quote_sea"
+  },
+  {
+    "id": "q053",
+    "zh": "我步入丛林，因为我希望生活得有意义。",
+    "en": "I went to the woods because I wished to live deliberately.",
+    "author": "亨利·戴维·梭罗",
+    "mood": "calm",
+    "disciplines": ["humanities", "bio", "editorial"],
+    "backdropHint": "quote_forest"
+  },
+  {
+    "id": "q054",
+    "zh": "真正的抽象不是远离现实，而是直抵结构的骨架。",
+    "en": "True abstraction does not flee reality; it reaches straight to the skeleton of structure.",
+    "author": "架构手记",
+    "mood": "depth",
+    "disciplines": ["cs_arch", "stem"],
+    "backdropHint": "quote_dusk"
+  },
+  {
+    "id": "q055",
+    "zh": "背完这一轮核心框架，明天醒来你已是另一座高地。",
+    "en": "Finish this round of core frameworks, and tomorrow you will wake on higher ground.",
+    "author": "晴雪集",
+    "mood": "sprint",
+    "disciplines": ["all", "earth", "humanities"],
+    "backdropHint": "quote_snow"
+  },
+  {
+    "id": "q056",
+    "zh": "窗外的阳光落进词典，枯燥的词根也会长出枝叶。",
+    "en": "When sunlight falls onto a dictionary, even dry word roots begin to sprout leaves.",
+    "author": "辞章集",
+    "mood": "dawn",
+    "disciplines": ["language", "bio"],
+    "backdropHint": "quote_library"
+  },
+  {
+    "id": "q057",
+    "zh": "好风凭借力，送我上青云。",
+    "en": "A kind wind lends its wing and lifts me gently to the clear blue clouds.",
+    "author": "曹雪芹",
+    "mood": "calm",
+    "disciplines": ["all", "humanities", "language"],
+    "backdropHint": "quote_valley"
+  },
+  {
+    "id": "q058",
+    "zh": "看得见表象下的激励与约束，才算真正读懂世界。",
+    "en": "To truly read the world is to see the incentives and constraints beneath the surface.",
+    "author": "衡度札记",
+    "mood": "depth",
+    "disciplines": ["law_econ", "cs_arch"],
+    "backdropHint": "quote_mist"
+  },
+  {
+    "id": "q059",
+    "zh": "慢一点没关系，只要每一遍都在把模糊变清晰。",
+    "en": "Going slowly is fine, as long as every pass turns blur into clarity.",
+    "author": "灯下札记",
+    "mood": "sprint",
+    "disciplines": ["all", "editorial", "language"],
+    "backdropHint": "quote_lamp"
+  },
+  {
+    "id": "q060",
+    "zh": "远方之所以迷人，是因为你正带着清醒的脚步走向它。",
+    "en": "The horizon enchants because you are walking toward it with steady, wakeful steps.",
+    "author": "岸边书",
+    "mood": "dawn",
+    "disciplines": ["all", "editorial", "earth"],
+    "backdropHint": "quote_sea"
+  },
+  {
+    "id": "q061",
+    "zh": "细胞记得古老的海洋，我们也记得最初的好奇。",
+    "en": "Every cell remembers the ancient ocean, just as we remember our first curiosity.",
+    "author": "博物手记",
+    "mood": "calm",
+    "disciplines": ["bio", "earth"],
+    "backdropHint": "quote_forest"
+  },
+  {
+    "id": "q062",
+    "zh": "凡我不能亲手创造的，我都尚未真正理解。",
+    "en": "What I cannot create, I do not understand.",
+    "author": "理查德·费曼",
+    "mood": "depth",
+    "disciplines": ["stem", "cs_arch", "bio"],
+    "backdropHint": "quote_dusk"
+  },
+  {
+    "id": "q063",
+    "zh": "不慌不忙地复述一遍，你的记忆就会在低温中结晶。",
+    "en": "Recite it unhurriedly once more, and memory will crystallize cleanly in the quiet chill.",
+    "author": "晴雪集",
+    "mood": "sprint",
+    "disciplines": ["all", "bio", "humanities"],
+    "backdropHint": "quote_snow"
+  },
+  {
+    "id": "q064",
+    "zh": "问渠那得清如许，为有源头活水来。",
+    "en": "How can the pond stay so crystal clear? Because living water flows endlessly from its source.",
+    "author": "朱熹",
+    "mood": "dawn",
+    "disciplines": ["all", "humanities", "earth", "stem"],
+    "backdropHint": "quote_library"
+  },
+  {
+    "id": "q065",
+    "zh": "风经过山脊时会改变形状，人穿过难题时会更从容。",
+    "en": "Wind reshapes itself across a ridge; a mind grows more composed after crossing a hard problem.",
+    "author": "山谷集",
+    "mood": "calm",
+    "disciplines": ["all", "earth", "law_econ"],
+    "backdropHint": "quote_valley"
+  },
+  {
+    "id": "q066",
+    "zh": "真正的发现之旅不在于寻找新风景，而在于拥有新眼睛。",
+    "en": "The real voyage of discovery consists not in seeking new landscapes, but in having new eyes.",
+    "author": "马塞尔·普鲁斯特",
+    "mood": "depth",
+    "disciplines": ["all", "editorial", "humanities", "language"],
+    "backdropHint": "quote_mist"
+  },
+  {
+    "id": "q067",
+    "zh": "考前最后几夜，只抓主干，不与枝节消耗心神。",
+    "en": "In the final nights before the exam, hold the main trunk and refuse to spend yourself on twigs.",
+    "author": "灯下札记",
+    "mood": "sprint",
+    "disciplines": ["all", "law_econ", "earth"],
+    "backdropHint": "quote_lamp"
+  },
+  {
+    "id": "q068",
+    "zh": "长风破浪会有时，直挂云帆济沧海。",
+    "en": "A time will come to ride the wind and cleave the waves, hoisting cloud-white sails across the sea.",
+    "author": "李白",
+    "mood": "dawn",
+    "disciplines": ["all", "humanities", "language"],
+    "backdropHint": "quote_sea"
+  },
+  {
+    "id": "q069",
+    "zh": "留白不是空无，是给思想留出呼吸的林间空地。",
+    "en": "Whitespace is never emptiness; it is the forest clearing where thought catches its breath.",
+    "author": "版式手记",
+    "mood": "calm",
+    "disciplines": ["editorial", "cs_arch", "humanities"],
+    "backdropHint": "quote_forest"
+  },
+  {
+    "id": "q070",
+    "zh": "独立之精神，自由之思想。",
+    "en": "An independent spirit and a mind unchained in thought.",
+    "author": "陈寅恪",
+    "mood": "depth",
+    "disciplines": ["humanities", "law_econ", "editorial"],
+    "backdropHint": "quote_dusk"
+  },
+  {
+    "id": "q071",
+    "zh": "合上书本仍能画出的脉络，才是真正属于你的江山。",
+    "en": "Only the outline you can still draw after closing the book truly belongs to you.",
+    "author": "晴雪集",
+    "mood": "sprint",
+    "disciplines": ["all", "earth", "cs_arch"],
+    "backdropHint": "quote_snow"
+  },
+  {
+    "id": "q072",
+    "zh": "太阳照亮旧木桌的纹理，也照亮你工整的笔记。",
+    "en": "Morning light traces the grain of the old wooden desk and the neat rows of your notes.",
+    "author": "未名案头",
+    "mood": "dawn",
+    "disciplines": ["all", "editorial", "language"],
+    "backdropHint": "quote_library"
+  },
+  {
+    "id": "q073",
+    "zh": "山风吹散多余的念头，只留下纯粹的专注。",
+    "en": "Mountain wind sweeps away stray thoughts, leaving nothing behind but pure focus.",
+    "author": "山谷集",
+    "mood": "calm",
+    "disciplines": ["all", "stem", "earth"],
+    "backdropHint": "quote_valley"
+  },
+  {
+    "id": "q074",
+    "zh": "代码与建筑一样，都是把无形的逻辑雕琢成可居的空间。",
+    "en": "Code, like architecture, carves invisible logic into spaces that can be inhabited.",
+    "author": "架构手记",
+    "mood": "depth",
+    "disciplines": ["cs_arch", "editorial"],
+    "backdropHint": "quote_mist"
+  },
+  {
+    "id": "q075",
+    "zh": "今夜多厘清一条因果链，明天卷面上就少一分犹豫。",
+    "en": "Clarify one more chain of cause and effect tonight, and hesitate one degree less tomorrow.",
+    "author": "灯下札记",
+    "mood": "sprint",
+    "disciplines": ["law_econ", "bio", "stem"],
+    "backdropHint": "quote_lamp"
+  },
+  {
+    "id": "q076",
+    "zh": "我们都生活在阴沟里，但仍有人仰望星空。",
+    "en": "We are all in the gutter, but some of us are looking at the stars.",
+    "author": "奥斯卡·王尔德",
+    "mood": "dawn",
+    "disciplines": ["all", "language", "humanities", "editorial"],
+    "backdropHint": "quote_sea"
+  },
+  {
+    "id": "q077",
+    "zh": "大自然的精巧，总藏在最克制的对称与循环之中。",
+    "en": "Nature's finest craft hides within the most restrained symmetries and cycles.",
+    "author": "博物手记",
+    "mood": "calm",
+    "disciplines": ["bio", "stem", "earth"],
+    "backdropHint": "quote_forest"
+  },
+  {
+    "id": "q078",
+    "zh": "暮色降临，密涅瓦的猫头鹰才展开双翼。",
+    "en": "The owl of Minerva spreads its wings only with the falling of the dusk.",
+    "author": "格奥尔格·黑格尔",
+    "mood": "depth",
+    "disciplines": ["humanities", "law_econ"],
+    "backdropHint": "quote_dusk"
+  },
+  {
+    "id": "q079",
+    "zh": "把每一个专有名词读准，就像在冰面上钉牢一枚岩钉。",
+    "en": "Nail every technical term cleanly, like driving a solid piton into winter ice.",
+    "author": "晴雪集",
+    "mood": "sprint",
+    "disciplines": ["earth", "bio", "language"],
+    "backdropHint": "quote_snow"
+  },
+  {
+    "id": "q080",
+    "zh": "好句子像藏在旧书里的银杏叶，多年后翻开依然透光。",
+    "en": "A fine sentence is like a ginkgo leaf pressed in an old book, still luminous years later.",
+    "author": "辞章集",
+    "mood": "dawn",
+    "disciplines": ["language", "humanities", "editorial"],
+    "backdropHint": "quote_library"
+  },
+  {
+    "id": "q081",
+    "zh": "别和别人的时钟赛跑，山谷自有自己的节气。",
+    "en": "Never race another person's clock; every valley keeps its own seasons.",
+    "author": "山谷集",
+    "mood": "calm",
+    "disciplines": ["all", "bio", "humanities"],
+    "backdropHint": "quote_valley"
+  },
+  {
+    "id": "q082",
+    "zh": "万物并育而不相害，道并行而不相悖。",
+    "en": "All things grow together without harming one another; all ways run side by side without collision.",
+    "author": "礼记·中庸",
+    "mood": "depth",
+    "disciplines": ["humanities", "law_econ", "bio"],
+    "backdropHint": "quote_mist"
+  },
+  {
+    "id": "q083",
+    "zh": "再繁复的体系，也能在三张手绘导图里露出真容。",
+    "en": "Even the most intricate system reveals its true form within three hand-drawn maps.",
+    "author": "灯下札记",
+    "mood": "sprint",
+    "disciplines": ["cs_arch", "law_econ", "editorial"],
+    "backdropHint": "quote_lamp"
+  },
+  {
+    "id": "q084",
+    "zh": "世界以痛吻我，要我报之以歌。",
+    "en": "The world has kissed my soul with its pain, asking for its return in songs.",
+    "author": "拉宾德拉纳特·泰戈尔",
+    "mood": "dawn",
+    "disciplines": ["all", "language", "humanities"],
+    "backdropHint": "quote_sea"
+  },
+  {
+    "id": "q085",
+    "zh": "苔藓不争高处，却把整片林荫铺得柔软而长久。",
+    "en": "Moss never competes for height, yet it carpets the whole shaded forest with enduring softness.",
+    "author": "林深笔记",
+    "mood": "calm",
+    "disciplines": ["bio", "editorial"],
+    "backdropHint": "quote_forest"
+  },
+  {
+    "id": "q086",
+    "zh": "经济学不是冷冰冰的数字，而是人在稀缺中的取舍与微光。",
+    "en": "Economics is not cold arithmetic; it is the study of human choice and grace under scarcity.",
+    "author": "衡度札记",
+    "mood": "depth",
+    "disciplines": ["law_econ", "stem"],
+    "backdropHint": "quote_dusk"
+  },
+  {
+    "id": "q087",
+    "zh": "先搭起骨架，再填入血肉，大题下笔自然成章。",
+    "en": "Build the skeleton first, then add the flesh, and every essay answer will flow into form.",
+    "author": "晴雪集",
+    "mood": "sprint",
+    "disciplines": ["humanities", "law_econ", "language"],
+    "backdropHint": "quote_snow"
+  },
+  {
+    "id": "q088",
+    "zh": "我们在前人的书页上点火，照亮自己尚未走过的年代。",
+    "en": "We light our lantern from the pages of the past to illuminate the years we have yet to walk.",
+    "author": "未名案头",
+    "mood": "dawn",
+    "disciplines": ["humanities", "editorial", "earth"],
+    "backdropHint": "quote_library"
+  },
+  {
+    "id": "q089",
+    "zh": "云影掠过草坡时，你只管守住内心的恒定频率。",
+    "en": "As cloud shadows drift across the meadow, simply keep your own steady rhythm.",
+    "author": "山谷集",
+    "mood": "calm",
+    "disciplines": ["all", "stem", "cs_arch"],
+    "backdropHint": "quote_valley"
+  },
+  {
+    "id": "q090",
+    "zh": "想象力比知识更重要，因为知识有限，而想象力环抱世界。",
+    "en": "Imagination is more important than knowledge, for knowledge is limited while imagination encircles the world.",
+    "author": "阿尔伯特·爱因斯坦",
+    "mood": "depth",
+    "disciplines": ["all", "stem", "cs_arch", "editorial"],
+    "backdropHint": "quote_mist"
+  },
+  {
+    "id": "q091",
+    "zh": "深夜复盘不是为了责怪自己，而是为了明天走得更轻盈。",
+    "en": "Late-night review is not for blaming yourself; it is for walking more lightly tomorrow.",
+    "author": "灯下札记",
+    "mood": "sprint",
+    "disciplines": ["all", "editorial", "humanities"],
+    "backdropHint": "quote_lamp"
+  },
+  {
+    "id": "q092",
+    "zh": "当你在薄雾中坚持前行，海风终会把晴朗吹到你面前。",
+    "en": "Keep moving through the haze, and the sea breeze will bring clear skies straight to you.",
+    "author": "岸边书",
+    "mood": "dawn",
+    "disciplines": ["all", "earth", "bio"],
+    "backdropHint": "quote_sea"
+  },
+  {
+    "id": "q093",
+    "zh": "草木有本心，何求美人折。",
+    "en": "Wild herbs keep their own true heart; they never wait for praise to bloom.",
+    "author": "张九龄",
+    "mood": "calm",
+    "disciplines": ["humanities", "bio", "language"],
+    "backdropHint": "quote_forest"
+  },
+  {
+    "id": "q094",
+    "zh": "优雅的算法如同古典十四行诗，不多一字，不少一拍。",
+    "en": "An elegant algorithm reads like a classical sonnet—not one syllable too many, nor a beat too few.",
+    "author": "架构手记",
+    "mood": "depth",
+    "disciplines": ["cs_arch", "stem", "language"],
+    "backdropHint": "quote_dusk"
+  },
+  {
+    "id": "q095",
+    "zh": "把最易混淆的一组概念写在一起，高下立见。",
+    "en": "Place the most easily confused concepts side by side, and their difference gleams at once.",
+    "author": "晴雪集",
+    "mood": "sprint",
+    "disciplines": ["all", "bio", "earth", "law_econ"],
+    "backdropHint": "quote_snow"
+  },
+  {
+    "id": "q096",
+    "zh": "旧馆的尘埃在光柱里起舞，像极了突然连通的灵感。",
+    "en": "Dust motes dancing in a library sunbeam look just like two distant ideas clicking into place.",
+    "author": "未名案头",
+    "mood": "dawn",
+    "disciplines": ["all", "editorial", "cs_arch"],
+    "backdropHint": "quote_library"
+  },
+  {
+    "id": "q097",
+    "zh": "风吹过千重褶皱，仍记得把温柔留给低处的花。",
+    "en": "The wind crosses a thousand folds of rock and still saves its gentleness for the flowers below.",
+    "author": "山谷集",
+    "mood": "calm",
+    "disciplines": ["earth", "editorial", "bio"],
+    "backdropHint": "quote_valley"
+  },
+  {
+    "id": "q098",
+    "zh": "不积跬步，无以至千里；不积小流，无以成江海。",
+    "en": "Without small steps, no journey reaches a thousand miles; without tiny streams, no ocean is formed.",
+    "author": "荀子",
+    "mood": "depth",
+    "disciplines": ["all", "stem", "law_econ", "earth"],
+    "backdropHint": "quote_mist"
+  },
+  {
+    "id": "q099",
+    "zh": "合上手机的两小时，是你送给未来自己最贵重的礼物。",
+    "en": "Two quiet hours with your phone face down are the finest gift you can offer your future self.",
+    "author": "灯下札记",
+    "mood": "sprint",
+    "disciplines": ["all", "cs_arch", "language"],
+    "backdropHint": "quote_lamp"
+  },
+  {
+    "id": "q100",
+    "zh": "微光虽然安静，却足以把整片夜海染出方向。",
+    "en": "Quiet as faint light may be, it is enough to paint a direction across an entire dark sea.",
+    "author": "岸边书",
+    "mood": "dawn",
+    "disciplines": ["all", "stem", "editorial"],
+    "backdropHint": "quote_sea"
+  },
+  {
+    "id": "q101",
+    "zh": "在繁茂的世界里，懂得取舍比盲目堆砌更接近真理。",
+    "en": "In a lush world, knowing what to leave out brings you closer to truth than endless accumulation.",
+    "author": "版式手记",
+    "mood": "calm",
+    "disciplines": ["editorial", "cs_arch", "law_econ"],
+    "backdropHint": "quote_forest"
+  },
+  {
+    "id": "q102",
+    "zh": "每一种矿物都有自己的解理，每一门学问都有它的脉门。",
+    "en": "Every mineral has its cleavage plane, and every discipline has its hidden pulse.",
+    "author": "山河手记",
+    "mood": "depth",
+    "disciplines": ["earth", "stem"],
+    "backdropHint": "quote_dusk"
+  },
+  {
+    "id": "q103",
+    "zh": "当你能用三句话讲清复杂原理，它便再也难不倒你。",
+    "en": "The moment you can explain a complex principle in three clean sentences, it is yours forever.",
+    "author": "晴雪集",
+    "mood": "sprint",
+    "disciplines": ["all", "stem", "cs_arch", "bio"],
+    "backdropHint": "quote_snow"
+  },
+  {
+    "id": "q104",
+    "zh": "一个人只拥有此生此世是不够的，他还应该拥有诗意的世界。",
+    "en": "This single life is never quite enough; a person also deserves a world steeped in poetry.",
+    "author": "王小波",
+    "mood": "dawn",
+    "disciplines": ["humanities", "language", "editorial"],
+    "backdropHint": "quote_library"
+  },
+  {
+    "id": "q105",
+    "zh": "放慢呼吸，让思绪像山谷里的溪水一样自然归槽。",
+    "en": "Slow your breath, and let your thoughts settle back into their riverbed like a valley stream.",
+    "author": "山谷集",
+    "mood": "calm",
+    "disciplines": ["all", "earth", "bio"],
+    "backdropHint": "quote_valley"
+  },
+  {
+    "id": "q106",
+    "zh": "证据是沉默的证人，耐心与方法让它开口。",
+    "en": "Evidence is a silent witness; patience and method invite it to speak.",
+    "author": "衡度札记",
+    "mood": "depth",
+    "disciplines": ["law_econ", "bio", "stem"],
+    "backdropHint": "quote_mist"
+  },
+  {
+    "id": "q107",
+    "zh": "把这最后十页稳稳收尾，你就能带着完整的笃定入眠。",
+    "en": "Close out these final ten pages with calm precision, and sleep with quiet certainty.",
+    "author": "灯下札记",
+    "mood": "sprint",
+    "disciplines": ["all", "language", "humanities"],
+    "backdropHint": "quote_lamp"
+  },
+  {
+    "id": "q108",
+    "zh": "所有漫长的伏笔，都会在某个清澈的清晨迎来回响。",
+    "en": "Every patient piece of groundwork eventually finds its echo on a clear morning.",
+    "author": "岸边书",
+    "mood": "dawn",
+    "disciplines": ["all", "law_econ", "cs_arch"],
+    "backdropHint": "quote_sea"
+  },
+  {
+    "id": "q109",
+    "zh": "林深时见鹿，心静时见理。",
+    "en": "In the quiet depth of the woods you glimpse the deer; in stillness of mind you see the principle.",
+    "author": "林深笔记",
+    "mood": "calm",
+    "disciplines": ["all", "humanities", "stem"],
+    "backdropHint": "quote_forest"
+  },
+  {
+    "id": "q110",
+    "zh": "词汇不只是声音的壳，它们携带着一代代人的光影记忆。",
+    "en": "Words are not mere shells of sound; they carry the light and shadow of generations.",
+    "author": "辞章集",
+    "mood": "depth",
+    "disciplines": ["language", "editorial", "humanities"],
+    "backdropHint": "quote_dusk"
+  },
+  {
+    "id": "q111",
+    "zh": "走进考场那刻，请相信你曾认真翻过的每一页都在场。",
+    "en": "When you step into the exam room, trust that every page you studied with care walks in beside you.",
+    "author": "晴雪集",
+    "mood": "sprint",
+    "disciplines": ["all", "earth", "editorial"],
+    "backdropHint": "quote_snow"
+  },
+  {
+    "id": "q112",
+    "zh": "愿你合上笔盖的那一刻，有风穿过山谷，也有光照进长廊。",
+    "en": "May the moment you cap your pen feel like wind sweeping a valley and sunlight filling a quiet hall.",
+    "author": "未名案头",
+    "mood": "dawn",
+    "disciplines": ["all", "humanities", "language", "editorial"],
+    "backdropHint": "quote_library"
+  }
+]

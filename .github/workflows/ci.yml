@@ -1,0 +1,41 @@
+name: Final Exam Sprint Universal CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python-version: ["3.11", "3.12"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Check Universal Installer
+        run: python install.py --check
+
+      - name: Run Universal Test Suite (Zero-SDK APK + Skins + Pets + Privacy Gate)
+        run: python -m unittest discover -s tests -v
+
+      - name: Build Open-Source Demo Course (HTML + Signed APK without Android SDK)
+        env:
+          ANDROID_HOME: ""
+          ANDROID_SDK_ROOT: ""
+        run: python examples/demo-course/build_demo.py --out-dir demo-dist
+
+      - name: Verify Demo Outputs Exist
+        shell: bash
+        run: |
+          ls -lh demo-dist
+          test -f demo-dist/*期末复习总册.html
+          test -f demo-dist/*.apk
