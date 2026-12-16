@@ -1,0 +1,58 @@
+{
+  "id": "cn-matcha-maid",
+  "order": 306,
+  "category": "mascot",
+  "name": "宇治抹茶猫 · 沫",
+  "enName": "Cn Matcha Maid",
+  "roleTag": "二次元 · 抹茶书屋",
+  "tagline": "手打一杯绵密抹茶，陪你舒舒服服刷完这一节～",
+  "recommendedSkin": "ani-matcha-cafe",
+  "symbol": "🍵",
+  "auraA": "rgba(21,128,61,0.30)",
+  "auraB": "rgba(21,128,61,0.16)",
+  "orbit": "#15803D",
+  "orbitDark": "#15803D",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "harp-cn-matcha-maid",
+    "waveform": "triangle",
+    "baseHz": 554.36,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.22,
+    "filterFreq": 2900,
+    "glide": 0.03,
+    "tempoMs": 88
+  },
+  "lines": {
+    "greetings": [
+      "手打一杯绵密抹茶，陪你舒舒服服刷完这一节～",
+      "宇治抹茶猫 · 沫 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 宇治抹茶猫 · 沫 干嘛呀，快去刷新一轮连击！",
+      "手打一杯绵密抹茶，陪你舒舒服服刷完这一节～"
+    ],
+    "study": [
+      "宇治抹茶猫 · 沫 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "手打一杯绵密抹茶，陪你舒舒服服刷完这一节～"
+    ],
+    "celebrate": [
+      "全章通关！宇治抹茶猫 · 沫 为你点亮满绩星章！"
+    ]
+  }
+}

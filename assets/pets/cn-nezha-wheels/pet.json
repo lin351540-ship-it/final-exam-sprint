@@ -1,0 +1,57 @@
+{
+  "id": "cn-nezha-wheels",
+  "order": 174,
+  "category": "donghua",
+  "name": "风火少年 · 吒",
+  "enName": "Cn Nezha Wheels",
+  "roleTag": "国漫 · 哪吒魔童",
+  "tagline": "我命由我不由卷！把这道压轴题拿下！",
+  "recommendedSkin": "cn-nezha-fire",
+  "symbol": "🔥",
+  "auraA": "rgba(220,38,38,0.30)",
+  "auraB": "rgba(220,38,38,0.16)",
+  "orbit": "#DC2626",
+  "orbitDark": "#DC2626",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "flame-cn-nezha-wheels",
+    "waveform": "sawtooth",
+    "baseHz": 311.13,
+    "scale": [
+      0,
+      4,
+      7,
+      11,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.28,
+    "filterFreq": 2200,
+    "glide": 0.025,
+    "tempoMs": 70
+  },
+  "lines": {
+    "greetings": [
+      "我命由我不由卷！把这道压轴题拿下！",
+      "风火少年 · 吒 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 风火少年 · 吒 干嘛呀，快去刷新一轮连击！",
+      "我命由我不由卷！把这道压轴题拿下！"
+    ],
+    "study": [
+      "风火少年 · 吒 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "我命由我不由卷！把这道压轴题拿下！"
+    ],
+    "celebrate": [
+      "全章通关！风火少年 · 吒 为你点亮满绩星章！"
+    ]
+  }
+}

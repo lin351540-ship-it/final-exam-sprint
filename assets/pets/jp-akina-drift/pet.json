@@ -1,0 +1,59 @@
+{
+  "id": "jp-akina-drift",
+  "order": 286,
+  "category": "anime",
+  "name": "秋名山车神 · 拓",
+  "enName": "Jp Akina Drift",
+  "roleTag": "日漫 · 头文字 D",
+  "tagline": "排水渠过弯！极速把最后两章飙完不洒一滴水！",
+  "recommendedSkin": "jp-initiald-ae86",
+  "symbol": "🏎",
+  "auraA": "rgba(220,38,38,0.30)",
+  "auraB": "rgba(220,38,38,0.16)",
+  "orbit": "#DC2626",
+  "orbitDark": "#DC2626",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "rock-jp-akina-drift",
+    "waveform": "sawtooth",
+    "baseHz": 329.63,
+    "scale": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      9,
+      10
+    ],
+    "harmRatio": 1.5,
+    "harmMix": 0.31,
+    "filterFreq": 2400,
+    "glide": 0.022,
+    "tempoMs": 68
+  },
+  "lines": {
+    "greetings": [
+      "排水渠过弯！极速把最后两章飙完不洒一滴水！",
+      "秋名山车神 · 拓 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 秋名山车神 · 拓 干嘛呀，快去刷新一轮连击！",
+      "排水渠过弯！极速把最后两章飙完不洒一滴水！"
+    ],
+    "study": [
+      "秋名山车神 · 拓 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "排水渠过弯！极速把最后两章飙完不洒一滴水！"
+    ],
+    "celebrate": [
+      "全章通关！秋名山车神 · 拓 为你点亮满绩星章！"
+    ]
+  }
+}

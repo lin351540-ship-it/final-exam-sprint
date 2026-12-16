@@ -688,7 +688,7 @@ def build_signed_apk(
     if not portal_html.is_file():
         raise PureApkError(f"缺少课程 HTML：{portal_html}")
 
-    vname = version_name or f"7.0.{version_code}"
+    vname = version_name or f"7.2.{version_code}"
     identity = load_or_create_pure_identity(signing_dir)
     if expected_signer and expected_signer.lower() != identity["cert_sha256"]:
         raise PureApkError("纯 Python 签名证书与上一版不一致，请恢复原签名配置。")

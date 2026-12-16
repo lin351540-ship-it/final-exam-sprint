@@ -1,0 +1,59 @@
+{
+  "id": "jp-crimson-parasol",
+  "order": 160,
+  "category": "anime",
+  "name": "绯红蕾丝伞 · 魅",
+  "enName": "Jp Crimson Parasol",
+  "roleTag": "日漫 · 哥特幻想",
+  "tagline": "欢迎步入午夜沙龙，今晚把压轴题拆个透彻。",
+  "recommendedSkin": "jp-ave-mujica",
+  "symbol": "☂",
+  "auraA": "rgba(159,18,57,0.30)",
+  "auraB": "rgba(159,18,57,0.16)",
+  "orbit": "#9F1239",
+  "orbitDark": "#9F1239",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "gothic-jp-crimson-parasol",
+    "waveform": "sawtooth",
+    "baseHz": 261.63,
+    "scale": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      8,
+      11
+    ],
+    "harmRatio": 1.5,
+    "harmMix": 0.3,
+    "filterFreq": 2000,
+    "glide": 0.02,
+    "tempoMs": 78
+  },
+  "lines": {
+    "greetings": [
+      "欢迎步入午夜沙龙，今晚把压轴题拆个透彻。",
+      "绯红蕾丝伞 · 魅 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 绯红蕾丝伞 · 魅 干嘛呀，快去刷新一轮连击！",
+      "欢迎步入午夜沙龙，今晚把压轴题拆个透彻。"
+    ],
+    "study": [
+      "绯红蕾丝伞 · 魅 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "欢迎步入午夜沙龙，今晚把压轴题拆个透彻。"
+    ],
+    "celebrate": [
+      "全章通关！绯红蕾丝伞 · 魅 为你点亮满绩星章！"
+    ]
+  }
+}

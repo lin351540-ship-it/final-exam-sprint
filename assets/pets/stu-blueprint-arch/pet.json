@@ -1,0 +1,58 @@
+{
+  "id": "stu-blueprint-arch",
+  "order": 323,
+  "category": "mascot",
+  "name": "蓝图建筑师 · 尺",
+  "enName": "Stu Blueprint Arch",
+  "roleTag": "极简书房 · 建筑蓝图",
+  "tagline": "像画精密工程图一样，把整章知识结构画扎实！",
+  "recommendedSkin": "stu-blueprint-arch",
+  "symbol": "📐",
+  "auraA": "rgba(29,78,216,0.30)",
+  "auraB": "rgba(29,78,216,0.16)",
+  "orbit": "#1D4ED8",
+  "orbitDark": "#1D4ED8",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "glass-stu-blueprint-arch",
+    "waveform": "sine",
+    "baseHz": 554.37,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 2.5,
+    "harmMix": 0.2,
+    "filterFreq": 3300,
+    "glide": 0.012,
+    "tempoMs": 74
+  },
+  "lines": {
+    "greetings": [
+      "像画精密工程图一样，把整章知识结构画扎实！",
+      "蓝图建筑师 · 尺 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 蓝图建筑师 · 尺 干嘛呀，快去刷新一轮连击！",
+      "像画精密工程图一样，把整章知识结构画扎实！"
+    ],
+    "study": [
+      "蓝图建筑师 · 尺 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "像画精密工程图一样，把整章知识结构画扎实！"
+    ],
+    "celebrate": [
+      "全章通关！蓝图建筑师 · 尺 为你点亮满绩星章！"
+    ]
+  }
+}

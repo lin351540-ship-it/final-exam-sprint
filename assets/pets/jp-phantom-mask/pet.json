@@ -1,0 +1,59 @@
+{
+  "id": "jp-phantom-mask",
+  "order": 131,
+  "category": "anime",
+  "name": "心之怪盗 · 莲",
+  "enName": "Jp Phantom Mask",
+  "roleTag": "日漫 · 女神异闻录 5",
+  "tagline": "预告函已发出——今晚就把这门课的高分偷到手！",
+  "recommendedSkin": "jp-persona5-phantom",
+  "symbol": "🎭",
+  "auraA": "rgba(220,38,38,0.30)",
+  "auraB": "rgba(220,38,38,0.16)",
+  "orbit": "#DC2626",
+  "orbitDark": "#DC2626",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "jazz-jp-phantom-mask",
+    "waveform": "sine",
+    "baseHz": 277.18,
+    "scale": [
+      0,
+      3,
+      5,
+      6,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.22,
+    "filterFreq": 1800,
+    "glide": 0.04,
+    "tempoMs": 90
+  },
+  "lines": {
+    "greetings": [
+      "预告函已发出——今晚就把这门课的高分偷到手！",
+      "心之怪盗 · 莲 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 心之怪盗 · 莲 干嘛呀，快去刷新一轮连击！",
+      "预告函已发出——今晚就把这门课的高分偷到手！"
+    ],
+    "study": [
+      "心之怪盗 · 莲 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "预告函已发出——今晚就把这门课的高分偷到手！"
+    ],
+    "celebrate": [
+      "全章通关！心之怪盗 · 莲 为你点亮满绩星章！"
+    ]
+  }
+}

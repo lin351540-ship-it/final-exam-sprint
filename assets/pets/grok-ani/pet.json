@@ -31,5 +31,29 @@
     "celebrate": [
       "全清过关！怎么样，跟着本小姐刷题就是这么爽吧？"
     ]
+  },
+  "recommendedSkin": "grok-obsidian",
+  "sourceType": "oss-community",
+  "license": "MIT",
+  "attribution": "Repo v7.1 inspired sprite; aligned with xAI official Ani gothic aesthetic (distinct from ZipZipPipe vampire line)",
+  "originNote": "视觉对齐 xAI 官方浅金双马尾哥特萝莉 Ani（与社区 ZipZipPipe 金发吸血鬼+蝙蝠翼+X巨斧线明确区分）；原图请通过 Track-2 本地导入",
+  "sourceRef": "docs/AI_CHAN_SOURCES.md#grok",
+  "verified": true,
+  "audioProfile": {
+    "preset": "gothic-synth",
+    "waveform": "sawtooth",
+    "baseHz": 329.63,
+    "scale": [
+      0,
+      3,
+      7,
+      8,
+      12
+    ],
+    "harmRatio": 1.498,
+    "harmMix": 0.35,
+    "filterFreq": 1900,
+    "glide": 0.03,
+    "tempoMs": 80
   }
 }

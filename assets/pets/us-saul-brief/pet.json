@@ -1,0 +1,59 @@
+{
+  "id": "us-saul-brief",
+  "order": 217,
+  "category": "us_tv",
+  "name": "风骚律政 · 索",
+  "enName": "Us Saul Brief",
+  "roleTag": "美剧 · 风骚律师",
+  "tagline": "考前救急找谁？Better Call 期末复习官！",
+  "recommendedSkin": "us-better-call-saul",
+  "symbol": "💼",
+  "auraA": "rgba(234,88,12,0.30)",
+  "auraB": "rgba(234,88,12,0.16)",
+  "orbit": "#EA580C",
+  "orbitDark": "#EA580C",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "jazz-us-saul-brief",
+    "waveform": "sine",
+    "baseHz": 277.18,
+    "scale": [
+      0,
+      3,
+      5,
+      6,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.22,
+    "filterFreq": 1800,
+    "glide": 0.04,
+    "tempoMs": 90
+  },
+  "lines": {
+    "greetings": [
+      "考前救急找谁？Better Call 期末复习官！",
+      "风骚律政 · 索 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 风骚律政 · 索 干嘛呀，快去刷新一轮连击！",
+      "考前救急找谁？Better Call 期末复习官！"
+    ],
+    "study": [
+      "风骚律政 · 索 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "考前救急找谁？Better Call 期末复习官！"
+    ],
+    "celebrate": [
+      "全章通关！风骚律政 · 索 为你点亮满绩星章！"
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "oss-rosepine-poet",
+  "order": 314,
+  "category": "mascot",
+  "name": "暮松玫瑰诗 · 羽",
+  "enName": "Oss Rosepine Poet",
+  "roleTag": "开源名作 · Rosé Pine",
+  "tagline": "轻蘸玫瑰金墨水，把长论述题写得优雅从容。",
+  "recommendedSkin": "rose-pine",
+  "symbol": "🌹",
+  "auraA": "rgba(235,111,146,0.30)",
+  "auraB": "rgba(235,111,146,0.16)",
+  "orbit": "#EB6F92",
+  "orbitDark": "#EB6F92",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "flute-oss-rosepine-poet",
+    "waveform": "sine",
+    "baseHz": 678.58,
+    "scale": [
+      0,
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "harmRatio": 3.0,
+    "harmMix": 0.16,
+    "filterFreq": 3400,
+    "glide": 0.055,
+    "tempoMs": 96
+  },
+  "lines": {
+    "greetings": [
+      "轻蘸玫瑰金墨水，把长论述题写得优雅从容。",
+      "暮松玫瑰诗 · 羽 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 暮松玫瑰诗 · 羽 干嘛呀，快去刷新一轮连击！",
+      "轻蘸玫瑰金墨水，把长论述题写得优雅从容。"
+    ],
+    "study": [
+      "暮松玫瑰诗 · 羽 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "轻蘸玫瑰金墨水，把长论述题写得优雅从容。"
+    ],
+    "celebrate": [
+      "全章通关！暮松玫瑰诗 · 羽 为你点亮满绩星章！"
+    ]
+  }
+}

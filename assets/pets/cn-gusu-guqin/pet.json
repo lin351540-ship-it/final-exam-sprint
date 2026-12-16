@@ -1,0 +1,58 @@
+{
+  "id": "cn-gusu-guqin",
+  "order": 170,
+  "category": "donghua",
+  "name": "云深琴雅 · 忘",
+  "enName": "Cn Gusu Guqin",
+  "roleTag": "国漫 · 魔道祖师",
+  "tagline": "静心凝神，按部就班复习便是雅正之道。",
+  "recommendedSkin": "cn-modao-gusu",
+  "symbol": "🎵",
+  "auraA": "rgba(37,99,235,0.30)",
+  "auraB": "rgba(37,99,235,0.16)",
+  "orbit": "#2563EB",
+  "orbitDark": "#2563EB",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "guzheng-cn-gusu-guqin",
+    "waveform": "triangle",
+    "baseHz": 427.47,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 3.0,
+    "harmMix": 0.24,
+    "filterFreq": 3200,
+    "glide": 0.02,
+    "tempoMs": 76
+  },
+  "lines": {
+    "greetings": [
+      "静心凝神，按部就班复习便是雅正之道。",
+      "云深琴雅 · 忘 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 云深琴雅 · 忘 干嘛呀，快去刷新一轮连击！",
+      "静心凝神，按部就班复习便是雅正之道。"
+    ],
+    "study": [
+      "云深琴雅 · 忘 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "静心凝神，按部就班复习便是雅正之道。"
+    ],
+    "celebrate": [
+      "全章通关！云深琴雅 · 忘 为你点亮满绩星章！"
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "jp-lycoris-cafe",
+  "order": 139,
+  "category": "anime",
+  "name": "彼岸咖啡 · 束",
+  "enName": "Jp Lycoris Cafe",
+  "roleTag": "日漫 · 莉可丽丝",
+  "tagline": "喝杯冰美式提神，所有难题精准命中靶心！",
+  "recommendedSkin": "jp-lycoris-recoil",
+  "symbol": "☕",
+  "auraA": "rgba(220,38,38,0.30)",
+  "auraB": "rgba(220,38,38,0.16)",
+  "orbit": "#DC2626",
+  "orbitDark": "#DC2626",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "idol-jp-lycoris-cafe",
+    "waveform": "sine",
+    "baseHz": 659.25,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.26,
+    "filterFreq": 3600,
+    "glide": 0.035,
+    "tempoMs": 72
+  },
+  "lines": {
+    "greetings": [
+      "喝杯冰美式提神，所有难题精准命中靶心！",
+      "彼岸咖啡 · 束 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 彼岸咖啡 · 束 干嘛呀，快去刷新一轮连击！",
+      "喝杯冰美式提神，所有难题精准命中靶心！"
+    ],
+    "study": [
+      "彼岸咖啡 · 束 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "喝杯冰美式提神，所有难题精准命中靶心！"
+    ],
+    "celebrate": [
+      "全章通关！彼岸咖啡 · 束 为你点亮满绩星章！"
+    ]
+  }
+}

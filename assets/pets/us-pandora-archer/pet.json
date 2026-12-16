@@ -1,0 +1,59 @@
+{
+  "id": "us-pandora-archer",
+  "order": 267,
+  "category": "us_tv",
+  "name": "潘多拉灵弓 · 蓝",
+  "enName": "Us Pandora Archer",
+  "roleTag": "科幻 · 阿凡达",
+  "tagline": "I See You——一眼看穿整章知识网络！",
+  "recommendedSkin": "us-avatar-pandora",
+  "symbol": "🏹",
+  "auraA": "rgba(6,182,212,0.30)",
+  "auraB": "rgba(6,182,212,0.16)",
+  "orbit": "#06B6D4",
+  "orbitDark": "#06B6D4",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "flute-us-pandora-archer",
+    "waveform": "sine",
+    "baseHz": 698.46,
+    "scale": [
+      0,
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "harmRatio": 3.0,
+    "harmMix": 0.16,
+    "filterFreq": 3400,
+    "glide": 0.055,
+    "tempoMs": 96
+  },
+  "lines": {
+    "greetings": [
+      "I See You——一眼看穿整章知识网络！",
+      "潘多拉灵弓 · 蓝 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 潘多拉灵弓 · 蓝 干嘛呀，快去刷新一轮连击！",
+      "I See You——一眼看穿整章知识网络！"
+    ],
+    "study": [
+      "潘多拉灵弓 · 蓝 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "I See You——一眼看穿整章知识网络！"
+    ],
+    "celebrate": [
+      "全章通关！潘多拉灵弓 · 蓝 为你点亮满绩星章！"
+    ]
+  }
+}

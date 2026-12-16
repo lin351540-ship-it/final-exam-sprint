@@ -1,0 +1,58 @@
+{
+  "id": "jp-yorha-blade",
+  "order": 138,
+  "category": "anime",
+  "name": "寄叶人偶 · 2B",
+  "enName": "Jp Yorha Blade",
+  "roleTag": "日漫 · 尼尔机械纪元",
+  "tagline": "记录已归档，准备进入下一轮实战检验。",
+  "recommendedSkin": "jp-nier-yorha",
+  "symbol": "⚔",
+  "auraA": "rgba(120,113,108,0.30)",
+  "auraB": "rgba(120,113,108,0.16)",
+  "orbit": "#78716C",
+  "orbitDark": "#78716C",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "harp-jp-yorha-blade",
+    "waveform": "triangle",
+    "baseHz": 508.35,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.22,
+    "filterFreq": 2900,
+    "glide": 0.03,
+    "tempoMs": 88
+  },
+  "lines": {
+    "greetings": [
+      "记录已归档，准备进入下一轮实战检验。",
+      "寄叶人偶 · 2B 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 寄叶人偶 · 2B 干嘛呀，快去刷新一轮连击！",
+      "记录已归档，准备进入下一轮实战检验。"
+    ],
+    "study": [
+      "寄叶人偶 · 2B 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "记录已归档，准备进入下一轮实战检验。"
+    ],
+    "celebrate": [
+      "全章通关！寄叶人偶 · 2B 为你点亮满绩星章！"
+    ]
+  }
+}

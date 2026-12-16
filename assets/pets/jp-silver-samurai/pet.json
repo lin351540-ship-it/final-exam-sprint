@@ -1,0 +1,59 @@
+{
+  "id": "jp-silver-samurai",
+  "order": 122,
+  "category": "anime",
+  "name": "万事屋银卷 · 糖",
+  "enName": "Jp Silver Samurai",
+  "roleTag": "日漫 · 银魂",
+  "tagline": "先喝口草莓牛奶补补糖分，再一口气搞定复习！",
+  "recommendedSkin": "jp-gintama-yorozuya",
+  "symbol": "🍡",
+  "auraA": "rgba(2,132,199,0.30)",
+  "auraB": "rgba(2,132,199,0.16)",
+  "orbit": "#0284C7",
+  "orbitDark": "#0284C7",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "jazz-jp-silver-samurai",
+    "waveform": "sine",
+    "baseHz": 285.3,
+    "scale": [
+      0,
+      3,
+      5,
+      6,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.22,
+    "filterFreq": 1800,
+    "glide": 0.04,
+    "tempoMs": 90
+  },
+  "lines": {
+    "greetings": [
+      "先喝口草莓牛奶补补糖分，再一口气搞定复习！",
+      "万事屋银卷 · 糖 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 万事屋银卷 · 糖 干嘛呀，快去刷新一轮连击！",
+      "先喝口草莓牛奶补补糖分，再一口气搞定复习！"
+    ],
+    "study": [
+      "万事屋银卷 · 糖 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "先喝口草莓牛奶补补糖分，再一口气搞定复习！"
+    ],
+    "celebrate": [
+      "全章通关！万事屋银卷 · 糖 为你点亮满绩星章！"
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "ai-glm-fennec",
+  "order": 251,
+  "category": "ai",
+  "name": "阔耳星狐娘 · 智",
+  "enName": "Ai Glm Fennec",
+  "roleTag": "AI 宇宙 · 考据致敬",
+  "tagline": "大耳朵竖起来啦！工科逻辑推导交给我就行！",
+  "recommendedSkin": "ai-glm-fox",
+  "symbol": "🦊",
+  "auraA": "rgba(46,91,255,0.30)",
+  "auraB": "rgba(46,91,255,0.16)",
+  "orbit": "#2E5BFF",
+  "orbitDark": "#2E5BFF",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "cyber-ai-glm-fennec",
+    "waveform": "square",
+    "baseHz": 587.33,
+    "scale": [
+      0,
+      3,
+      5,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.5,
+    "harmMix": 0.26,
+    "filterFreq": 3400,
+    "glide": 0.015,
+    "tempoMs": 62
+  },
+  "lines": {
+    "greetings": [
+      "大耳朵竖起来啦！工科逻辑推导交给我就行！",
+      "阔耳星狐娘 · 智 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 阔耳星狐娘 · 智 干嘛呀，快去刷新一轮连击！",
+      "大耳朵竖起来啦！工科逻辑推导交给我就行！"
+    ],
+    "study": [
+      "阔耳星狐娘 · 智 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "大耳朵竖起来啦！工科逻辑推导交给我就行！"
+    ],
+    "celebrate": [
+      "全章通关！阔耳星狐娘 · 智 为你点亮满绩星章！"
+    ]
+  }
+}

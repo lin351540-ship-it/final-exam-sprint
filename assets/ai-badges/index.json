@@ -1,0 +1,159 @@
+{
+  "version": "1.0.0",
+  "license": "MIT",
+  "attribution": "LobeHub lobe-icons (MIT License; brand trademarks belong to respective owners)",
+  "badges": [
+    {
+      "id": "deepseek-color",
+      "file": "deepseek-color.svg",
+      "name": "DeepSeek",
+      "brand": "DeepSeek",
+      "license": "MIT",
+      "attribution": "LobeHub lobe-icons"
+    },
+    {
+      "id": "openai",
+      "file": "openai.svg",
+      "name": "OpenAI / ChatGPT",
+      "brand": "OpenAI",
+      "license": "MIT",
+      "attribution": "LobeHub lobe-icons"
+    },
+    {
+      "id": "claude-color",
+      "file": "claude-color.svg",
+      "name": "Claude",
+      "brand": "Anthropic",
+      "license": "MIT",
+      "attribution": "LobeHub lobe-icons"
+    },
+    {
+      "id": "gemini-color",
+      "file": "gemini-color.svg",
+      "name": "Gemini",
+      "brand": "Google",
+      "license": "MIT",
+      "attribution": "LobeHub lobe-icons"
+    },
+    {
+      "id": "grok",
+      "file": "grok.svg",
+      "name": "Grok",
+      "brand": "xAI",
+      "license": "MIT",
+      "attribution": "LobeHub lobe-icons"
+    },
+    {
+      "id": "qwen-color",
+      "file": "qwen-color.svg",
+      "name": "Qwen 通义千问",
+      "brand": "Alibaba Qwen",
+      "license": "MIT",
+      "attribution": "LobeHub lobe-icons"
+    },
+    {
+      "id": "kimi-color",
+      "file": "kimi-color.svg",
+      "name": "Kimi 月之暗面",
+      "brand": "Moonshot AI",
+      "license": "MIT",
+      "attribution": "LobeHub lobe-icons"
+    },
+    {
+      "id": "doubao-color",
+      "file": "doubao-color.svg",
+      "name": "豆包 Doubao",
+      "brand": "ByteDance",
+      "license": "MIT",
+      "attribution": "LobeHub lobe-icons"
+    },
+    {
+      "id": "chatglm-color",
+      "file": "chatglm-color.svg",
+      "name": "智谱 GLM",
+      "brand": "Zhipu AI",
+      "license": "MIT",
+      "attribution": "LobeHub lobe-icons"
+    },
+    {
+      "id": "wenxin-color",
+      "file": "wenxin-color.svg",
+      "name": "文心一言",
+      "brand": "Baidu",
+      "license": "MIT",
+      "attribution": "LobeHub lobe-icons"
+    },
+    {
+      "id": "minimax-color",
+      "file": "minimax-color.svg",
+      "name": "MiniMax 海螺",
+      "brand": "MiniMax",
+      "license": "MIT",
+      "attribution": "LobeHub lobe-icons"
+    },
+    {
+      "id": "hunyuan-color",
+      "file": "hunyuan-color.svg",
+      "name": "腾讯混元",
+      "brand": "Tencent",
+      "license": "MIT",
+      "attribution": "LobeHub lobe-icons"
+    },
+    {
+      "id": "mistral-color",
+      "file": "mistral-color.svg",
+      "name": "Mistral AI",
+      "brand": "Mistral AI",
+      "license": "MIT",
+      "attribution": "LobeHub lobe-icons"
+    },
+    {
+      "id": "meta-color",
+      "file": "meta-color.svg",
+      "name": "Meta Llama / Muse",
+      "brand": "Meta",
+      "license": "MIT",
+      "attribution": "LobeHub lobe-icons"
+    },
+    {
+      "id": "copilot-color",
+      "file": "copilot-color.svg",
+      "name": "Microsoft Copilot",
+      "brand": "Microsoft",
+      "license": "MIT",
+      "attribution": "LobeHub lobe-icons"
+    },
+    {
+      "id": "perplexity-color",
+      "file": "perplexity-color.svg",
+      "name": "Perplexity",
+      "brand": "Perplexity",
+      "license": "MIT",
+      "attribution": "LobeHub lobe-icons"
+    },
+    {
+      "id": "cursor",
+      "file": "cursor.svg",
+      "name": "Cursor",
+      "brand": "Anysphere",
+      "license": "MIT",
+      "attribution": "LobeHub lobe-icons"
+    },
+    {
+      "id": "manus",
+      "file": "manus.svg",
+      "name": "Manus",
+      "brand": "Manus",
+      "license": "MIT",
+      "attribution": "LobeHub lobe-icons"
+    },
+    {
+      "id": "devin-color",
+      "file": "devin-color.svg",
+      "name": "Devin",
+      "brand": "Cognition",
+      "license": "MIT",
+      "attribution": "LobeHub lobe-icons"
+    }
+  ]
+}

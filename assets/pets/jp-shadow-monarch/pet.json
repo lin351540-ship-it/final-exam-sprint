@@ -1,0 +1,58 @@
+{
+  "id": "jp-shadow-monarch",
+  "order": 147,
+  "category": "anime",
+  "name": "暗影君王 · 宇",
+  "enName": "Jp Shadow Monarch",
+  "roleTag": "日漫 · 我独自升级",
+  "tagline": "站起来吧——被遗忘的考点，全部归队！",
+  "recommendedSkin": "jp-solo-leveling",
+  "symbol": "🗡",
+  "auraA": "rgba(109,40,217,0.30)",
+  "auraB": "rgba(109,40,217,0.16)",
+  "orbit": "#6D28D9",
+  "orbitDark": "#6D28D9",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "cyber-jp-shadow-monarch",
+    "waveform": "square",
+    "baseHz": 554.37,
+    "scale": [
+      0,
+      3,
+      5,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.5,
+    "harmMix": 0.26,
+    "filterFreq": 3400,
+    "glide": 0.015,
+    "tempoMs": 62
+  },
+  "lines": {
+    "greetings": [
+      "站起来吧——被遗忘的考点，全部归队！",
+      "暗影君王 · 宇 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 暗影君王 · 宇 干嘛呀，快去刷新一轮连击！",
+      "站起来吧——被遗忘的考点，全部归队！"
+    ],
+    "study": [
+      "暗影君王 · 宇 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "站起来吧——被遗忘的考点，全部归队！"
+    ],
+    "celebrate": [
+      "全章通关！暗影君王 · 宇 为你点亮满绩星章！"
+    ]
+  }
+}

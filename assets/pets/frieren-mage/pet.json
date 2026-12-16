@@ -31,5 +31,29 @@
     "celebrate": [
       "这一段旅途顺利抵达终点了。去考场展现你的积累吧。"
     ]
+  },
+  "sourceType": "oss-community",
+  "license": "MIT",
+  "attribution": "Repo v7.1 original stylized anime archetype sprite",
+  "originNote": "仓内原创二次元风格致敬立绘，非第三方商业版权原图",
+  "sourceRef": "assets/pets/LICENSES.md#anime-archetypes",
+  "verified": true,
+  "audioProfile": {
+    "preset": "elven-flute",
+    "waveform": "sine",
+    "baseHz": 622.25,
+    "scale": [
+      0,
+      2,
+      5,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.18,
+    "filterFreq": 2400,
+    "glide": 0.055,
+    "tempoMs": 105
   }
 }

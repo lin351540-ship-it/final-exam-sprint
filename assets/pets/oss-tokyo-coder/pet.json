@@ -1,0 +1,58 @@
+{
+  "id": "oss-tokyo-coder",
+  "order": 313,
+  "category": "mascot",
+  "name": "东京夜霓虹 · 刃",
+  "enName": "Oss Tokyo Coder",
+  "roleTag": "开源名作 · Tokyo Night",
+  "tagline": "霓虹代码夜，思路清晰得像凌晨两点的东京街头。",
+  "recommendedSkin": "tokyo-night",
+  "symbol": "🌃",
+  "auraA": "rgba(122,162,247,0.30)",
+  "auraB": "rgba(122,162,247,0.16)",
+  "orbit": "#7AA2F7",
+  "orbitDark": "#7AA2F7",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "cyber-oss-tokyo-coder",
+    "waveform": "square",
+    "baseHz": 554.37,
+    "scale": [
+      0,
+      3,
+      5,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.5,
+    "harmMix": 0.26,
+    "filterFreq": 3400,
+    "glide": 0.015,
+    "tempoMs": 62
+  },
+  "lines": {
+    "greetings": [
+      "霓虹代码夜，思路清晰得像凌晨两点的东京街头。",
+      "东京夜霓虹 · 刃 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 东京夜霓虹 · 刃 干嘛呀，快去刷新一轮连击！",
+      "霓虹代码夜，思路清晰得像凌晨两点的东京街头。"
+    ],
+    "study": [
+      "东京夜霓虹 · 刃 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "霓虹代码夜，思路清晰得像凌晨两点的东京街头。"
+    ],
+    "celebrate": [
+      "全章通关！东京夜霓虹 · 刃 为你点亮满绩星章！"
+    ]
+  }
+}

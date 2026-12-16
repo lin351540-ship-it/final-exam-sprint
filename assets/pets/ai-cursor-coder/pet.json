@@ -1,0 +1,58 @@
+{
+  "id": "ai-cursor-coder",
+  "order": 308,
+  "category": "ai",
+  "name": "棱镜极客娘 · 编",
+  "enName": "Ai Cursor Coder",
+  "roleTag": "AI 宇宙 · Cursor",
+  "tagline": "Tab 一键补全记忆链路，刷题像写代码一样丝滑！",
+  "recommendedSkin": "ai-cursor-prism",
+  "symbol": "⌨",
+  "auraA": "rgba(99,102,241,0.30)",
+  "auraB": "rgba(99,102,241,0.16)",
+  "orbit": "#6366F1",
+  "orbitDark": "#6366F1",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "cyber-ai-cursor-coder",
+    "waveform": "square",
+    "baseHz": 554.37,
+    "scale": [
+      0,
+      3,
+      5,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.5,
+    "harmMix": 0.26,
+    "filterFreq": 3400,
+    "glide": 0.015,
+    "tempoMs": 62
+  },
+  "lines": {
+    "greetings": [
+      "Tab 一键补全记忆链路，刷题像写代码一样丝滑！",
+      "棱镜极客娘 · 编 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 棱镜极客娘 · 编 干嘛呀，快去刷新一轮连击！",
+      "Tab 一键补全记忆链路，刷题像写代码一样丝滑！"
+    ],
+    "study": [
+      "棱镜极客娘 · 编 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "Tab 一键补全记忆链路，刷题像写代码一样丝滑！"
+    ],
+    "celebrate": [
+      "全章通关！棱镜极客娘 · 编 为你点亮满绩星章！"
+    ]
+  }
+}

@@ -227,54 +227,19 @@ JS = r"""
     matchMedia('(prefers-reduced-motion: reduce)').matches ||
     document.documentElement.dataset.motion3d === 'off';
 
-  /* ===== Web Audio Symphonic Golden Summon & Crack Audio ===== */
-  let vfxAudio = null;
-  function audioCtx() {
+  /* ===== Unified Audio Routing via window.__QIMO_AUDIO__ (CSP-safe & Mute-aware) ===== */
+  function routeVfxAudio(eventName, opts) {
     try {
-      vfxAudio = vfxAudio || new (window.AudioContext || window.webkitAudioContext)();
-      if (vfxAudio.state === 'suspended') vfxAudio.resume().catch(() => {});
-      return vfxAudio;
-    } catch { return null; }
+      const audio = window.__QIMO_AUDIO__;
+      if (!audio || audio.isMuted?.()) return;
+      audio.play?.(eventName, opts);
+    } catch {}
   }
   function playGoldenSummonSfx() {
-    const ctx = audioCtx(); if (!ctx) return;
-    const t0 = ctx.currentTime;
-    const rise = ctx.createOscillator(), rGain = ctx.createGain();
-    rise.type = 'sine';
-    rise.frequency.setValueAtTime(164.81, t0);
-    rise.frequency.exponentialRampToValueAtTime(523.25, t0 + 0.42);
-    rGain.gain.setValueAtTime(0.001, t0);
-    rGain.gain.exponentialRampToValueAtTime(0.075, t0 + 0.36);
-    rGain.gain.exponentialRampToValueAtTime(0.0008, t0 + 0.48);
-    rise.connect(rGain).connect(ctx.destination);
-    rise.start(t0); rise.stop(t0 + 0.50);
-    const notes = [523.25, 659.25, 783.99, 987.77, 1174.66, 1567.98];
-    notes.forEach((freq, i) => {
-      const start = t0 + 0.40 + i * 0.045;
-      const osc = ctx.createOscillator(), g = ctx.createGain();
-      osc.type = i % 2 === 0 ? 'triangle' : 'sine';
-      osc.frequency.setValueAtTime(freq, start);
-      g.gain.setValueAtTime(0.001, start);
-      g.gain.exponentialRampToValueAtTime(0.068 / (1 + i * 0.12), start + 0.02);
-      g.gain.exponentialRampToValueAtTime(0.0006, start + 0.78);
-      osc.connect(g).connect(ctx.destination);
-      osc.start(start); osc.stop(start + 0.82);
-    });
+    routeVfxAudio('card_flip', { crit: true });
   }
   function playCrackBurstSfx() {
-    const ctx = audioCtx(); if (!ctx) return;
-    const t0 = ctx.currentTime;
-    [320, 440, 659.25, 987.77, 1318.5].forEach((f, i) => {
-      const start = t0 + (i < 2 ? i * 0.11 : 0.36 + (i - 2) * 0.04);
-      const osc = ctx.createOscillator(), g = ctx.createGain();
-      osc.type = i < 2 ? 'square' : 'triangle';
-      osc.frequency.setValueAtTime(f, start);
-      g.gain.setValueAtTime(0.001, start);
-      g.gain.exponentialRampToValueAtTime(i < 2 ? 0.032 : 0.07, start + 0.015);
-      g.gain.exponentialRampToValueAtTime(0.0007, start + (i < 2 ? 0.08 : 0.45));
-      osc.connect(g).connect(ctx.destination);
-      osc.start(start); osc.stop(start + 0.50);
-    });
+    routeVfxAudio('gacha_crank', { crit: true });
   }
 
   /* ===== WebGL2 ACES Filmic Sharp Volumetric God-Rays Shader ===== */
@@ -887,20 +852,7 @@ JS = r"""
   /* ===== E. 3A Golden Crescent Sword Slash & Victory Foil Rain (For Exam Boss Battle) ===== */
   let slashArcs = [];
   function playSlashSfx(isCrit) {
-    const ctx = audioCtx(); if (!ctx) return;
-    const t0 = ctx.currentTime;
-    const osc = ctx.createOscillator(), g = ctx.createGain();
-    osc.type = 'sawtooth';
-    osc.frequency.setValueAtTime(isCrit ? 1120 : 780, t0);
-    osc.frequency.exponentialRampToValueAtTime(140, t0 + 0.16);
-    g.gain.setValueAtTime(0.085, t0); g.gain.exponentialRampToValueAtTime(0.0008, t0 + 0.18);
-    osc.connect(g).connect(ctx.destination);
-    osc.start(t0); osc.stop(t0 + 0.20);
-    const chime = ctx.createOscillator(), cg = ctx.createGain();
-    chime.type = 'triangle'; chime.frequency.setValueAtTime(isCrit ? 1318.5 : 880, t0 + 0.04);
-    cg.gain.setValueAtTime(0.06, t0 + 0.04); cg.gain.exponentialRampToValueAtTime(0.0006, t0 + 0.34);
-    chime.connect(cg).connect(ctx.destination);
-    chime.start(t0 + 0.04); chime.stop(t0 + 0.36);
+    routeVfxAudio('card_slash', { crit: Boolean(isCrit) });
   }
 
   function playSwordSlash(originEl, isCrit = false) {

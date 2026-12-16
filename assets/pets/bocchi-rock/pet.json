@@ -31,5 +31,29 @@
     "celebrate": [
       "Live 大成功！！我们居然真的把整本复习册都攻破了！！"
     ]
+  },
+  "sourceType": "oss-community",
+  "license": "MIT",
+  "attribution": "Repo v7.1 original stylized anime archetype sprite",
+  "originNote": "仓内原创二次元风格致敬立绘，非第三方商业版权原图",
+  "sourceRef": "assets/pets/LICENSES.md#anime-archetypes",
+  "verified": true,
+  "audioProfile": {
+    "preset": "rock-pluck",
+    "waveform": "sawtooth",
+    "baseHz": 293.66,
+    "scale": [
+      0,
+      3,
+      5,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 1.5,
+    "harmMix": 0.4,
+    "filterFreq": 2200,
+    "glide": 0.02,
+    "tempoMs": 74
   }
 }

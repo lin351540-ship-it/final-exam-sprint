@@ -1,0 +1,59 @@
+{
+  "id": "jp-starry-rock",
+  "order": 290,
+  "category": "anime",
+  "name": "下北泽星夜 · 虹",
+  "enName": "Jp Starry Rock",
+  "roleTag": "日漫 · 孤独摇滚",
+  "tagline": "STARRY 演出开场！打起节拍一起刷完这章！",
+  "recommendedSkin": "jp-bocchi-starry",
+  "symbol": "🥁",
+  "auraA": "rgba(236,72,153,0.30)",
+  "auraB": "rgba(236,72,153,0.16)",
+  "orbit": "#EC4899",
+  "orbitDark": "#EC4899",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "rock-jp-starry-rock",
+    "waveform": "sawtooth",
+    "baseHz": 370.0,
+    "scale": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      9,
+      10
+    ],
+    "harmRatio": 1.5,
+    "harmMix": 0.31,
+    "filterFreq": 2400,
+    "glide": 0.022,
+    "tempoMs": 68
+  },
+  "lines": {
+    "greetings": [
+      "STARRY 演出开场！打起节拍一起刷完这章！",
+      "下北泽星夜 · 虹 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 下北泽星夜 · 虹 干嘛呀，快去刷新一轮连击！",
+      "STARRY 演出开场！打起节拍一起刷完这章！"
+    ],
+    "study": [
+      "下北泽星夜 · 虹 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "STARRY 演出开场！打起节拍一起刷完这章！"
+    ],
+    "celebrate": [
+      "全章通关！下北泽星夜 · 虹 为你点亮满绩星章！"
+    ]
+  }
+}

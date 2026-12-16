@@ -39,5 +39,27 @@
       "元气爆棚！休息五分钟，下一回合继续横扫考场！"
     ]
   },
-  "category": "mascot"
+  "category": "mascot",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "Repo original companion mascot OC",
+  "originNote": "本仓库原创伴学吉祥物，随仓库以 MIT 协议开源发布",
+  "sourceRef": "assets/pets/LICENSES.md#original-mascots",
+  "verified": true,
+  "audioProfile": {
+    "preset": "pomodoro-woodblock",
+    "waveform": "square",
+    "baseHz": 440.0,
+    "scale": [
+      0,
+      4,
+      7,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.2,
+    "filterFreq": 2000,
+    "glide": 0.015,
+    "tempoMs": 80
+  }
 }

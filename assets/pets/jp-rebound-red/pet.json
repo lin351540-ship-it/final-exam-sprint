@@ -1,0 +1,57 @@
+{
+  "id": "jp-rebound-red",
+  "order": 156,
+  "category": "anime",
+  "name": "樱木篮板王 · 篮",
+  "enName": "Jp Rebound Red",
+  "roleTag": "日漫 · 灌篮高手",
+  "tagline": "控制了基础题的人，就控制了整场考试！",
+  "recommendedSkin": "jp-slamdunk-shohoku",
+  "symbol": "🏀",
+  "auraA": "rgba(220,38,38,0.30)",
+  "auraB": "rgba(220,38,38,0.16)",
+  "orbit": "#DC2626",
+  "orbitDark": "#DC2626",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "flame-jp-rebound-red",
+    "waveform": "sawtooth",
+    "baseHz": 339.29,
+    "scale": [
+      0,
+      4,
+      7,
+      11,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.28,
+    "filterFreq": 2200,
+    "glide": 0.025,
+    "tempoMs": 70
+  },
+  "lines": {
+    "greetings": [
+      "控制了基础题的人，就控制了整场考试！",
+      "樱木篮板王 · 篮 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 樱木篮板王 · 篮 干嘛呀，快去刷新一轮连击！",
+      "控制了基础题的人，就控制了整场考试！"
+    ],
+    "study": [
+      "樱木篮板王 · 篮 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "控制了基础题的人，就控制了整场考试！"
+    ],
+    "celebrate": [
+      "全章通关！樱木篮板王 · 篮 为你点亮满绩星章！"
+    ]
+  }
+}

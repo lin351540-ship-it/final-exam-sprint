@@ -1,0 +1,58 @@
+{
+  "id": "cn-yangjian-eye",
+  "order": 200,
+  "category": "donghua",
+  "name": "蓬莱仙君 · 戬",
+  "enName": "Cn Yangjian Eye",
+  "roleTag": "国漫 · 新神榜杨戬",
+  "tagline": "天眼洞察考点规律，再偏的题也不怕。",
+  "recommendedSkin": "cn-yangjian-newgod",
+  "symbol": "👁",
+  "auraA": "rgba(13,148,136,0.30)",
+  "auraB": "rgba(13,148,136,0.16)",
+  "orbit": "#0D9488",
+  "orbitDark": "#0D9488",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "guzheng-cn-yangjian-eye",
+    "waveform": "triangle",
+    "baseHz": 466.16,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 3.0,
+    "harmMix": 0.24,
+    "filterFreq": 3200,
+    "glide": 0.02,
+    "tempoMs": 76
+  },
+  "lines": {
+    "greetings": [
+      "天眼洞察考点规律，再偏的题也不怕。",
+      "蓬莱仙君 · 戬 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 蓬莱仙君 · 戬 干嘛呀，快去刷新一轮连击！",
+      "天眼洞察考点规律，再偏的题也不怕。"
+    ],
+    "study": [
+      "蓬莱仙君 · 戬 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "天眼洞察考点规律，再偏的题也不怕。"
+    ],
+    "celebrate": [
+      "全章通关！蓬莱仙君 · 戬 为你点亮满绩星章！"
+    ]
+  }
+}

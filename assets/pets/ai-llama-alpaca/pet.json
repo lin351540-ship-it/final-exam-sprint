@@ -1,0 +1,58 @@
+{
+  "id": "ai-llama-alpaca",
+  "order": 257,
+  "category": "ai",
+  "name": "蔚蓝羊驼娘 · 羊",
+  "enName": "Ai Llama Alpaca",
+  "roleTag": "AI 宇宙 · 考据致敬",
+  "tagline": "离线本地全速陪伴，开源精神陪你稳过期末！",
+  "recommendedSkin": "ai-llama-meta",
+  "symbol": "🦙",
+  "auraA": "rgba(6,104,225,0.30)",
+  "auraB": "rgba(6,104,225,0.16)",
+  "orbit": "#0668E1",
+  "orbitDark": "#0668E1",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "glass-ai-llama-alpaca",
+    "waveform": "sine",
+    "baseHz": 604.54,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 2.5,
+    "harmMix": 0.2,
+    "filterFreq": 3300,
+    "glide": 0.012,
+    "tempoMs": 74
+  },
+  "lines": {
+    "greetings": [
+      "离线本地全速陪伴，开源精神陪你稳过期末！",
+      "蔚蓝羊驼娘 · 羊 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 蔚蓝羊驼娘 · 羊 干嘛呀，快去刷新一轮连击！",
+      "离线本地全速陪伴，开源精神陪你稳过期末！"
+    ],
+    "study": [
+      "蔚蓝羊驼娘 · 羊 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "离线本地全速陪伴，开源精神陪你稳过期末！"
+    ],
+    "celebrate": [
+      "全章通关！蔚蓝羊驼娘 · 羊 为你点亮满绩星章！"
+    ]
+  }
+}

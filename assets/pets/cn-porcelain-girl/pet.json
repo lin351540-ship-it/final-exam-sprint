@@ -1,0 +1,58 @@
+{
+  "id": "cn-porcelain-girl",
+  "order": 206,
+  "category": "donghua",
+  "name": "永乐青花 · 釉",
+  "enName": "Cn Porcelain Girl",
+  "roleTag": "国风 · 景德镇青花",
+  "tagline": "素胚勾勒出青花，字字句句记得清清楚楚。",
+  "recommendedSkin": "cn-qinghua-blue",
+  "symbol": "🏺",
+  "auraA": "rgba(30,64,175,0.30)",
+  "auraB": "rgba(30,64,175,0.16)",
+  "orbit": "#1E40AF",
+  "orbitDark": "#1E40AF",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "guzheng-cn-porcelain-girl",
+    "waveform": "triangle",
+    "baseHz": 415.3,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 3.0,
+    "harmMix": 0.24,
+    "filterFreq": 3200,
+    "glide": 0.02,
+    "tempoMs": 76
+  },
+  "lines": {
+    "greetings": [
+      "素胚勾勒出青花，字字句句记得清清楚楚。",
+      "永乐青花 · 釉 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 永乐青花 · 釉 干嘛呀，快去刷新一轮连击！",
+      "素胚勾勒出青花，字字句句记得清清楚楚。"
+    ],
+    "study": [
+      "永乐青花 · 釉 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "素胚勾勒出青花，字字句句记得清清楚楚。"
+    ],
+    "celebrate": [
+      "全章通关！永乐青花 · 釉 为你点亮满绩星章！"
+    ]
+  }
+}

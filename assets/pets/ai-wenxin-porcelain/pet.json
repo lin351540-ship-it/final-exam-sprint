@@ -1,0 +1,58 @@
+{
+  "id": "ai-wenxin-porcelain",
+  "order": 253,
+  "category": "ai",
+  "name": "青花雅韵娘 · 文",
+  "enName": "Ai Wenxin Porcelain",
+  "roleTag": "AI 宇宙 · 考据致敬",
+  "tagline": "青花笔墨铺展开，文史论述写得行云流水～",
+  "recommendedSkin": "ai-wenxin-azure",
+  "symbol": "🏺",
+  "auraA": "rgba(41,50,225,0.30)",
+  "auraB": "rgba(41,50,225,0.16)",
+  "orbit": "#2932E1",
+  "orbitDark": "#2932E1",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "guzheng-ai-wenxin-porcelain",
+    "waveform": "triangle",
+    "baseHz": 466.16,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 3.0,
+    "harmMix": 0.24,
+    "filterFreq": 3200,
+    "glide": 0.02,
+    "tempoMs": 76
+  },
+  "lines": {
+    "greetings": [
+      "青花笔墨铺展开，文史论述写得行云流水～",
+      "青花雅韵娘 · 文 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 青花雅韵娘 · 文 干嘛呀，快去刷新一轮连击！",
+      "青花笔墨铺展开，文史论述写得行云流水～"
+    ],
+    "study": [
+      "青花雅韵娘 · 文 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "青花笔墨铺展开，文史论述写得行云流水～"
+    ],
+    "celebrate": [
+      "全章通关！青花雅韵娘 · 文 为你点亮满绩星章！"
+    ]
+  }
+}

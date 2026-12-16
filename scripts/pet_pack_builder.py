@@ -79,6 +79,11 @@ def build_pack(
     tagline: str = "自定义扩展二次元伴学伙伴",
     symbol: str = "✦",
     single_image: bool = False,
+    license_id: str = "MIT",
+    attribution: str = "Local user custom pet pack",
+    source_type: str = "original-mascot",
+    recommended_skin: str = "",
+    audio_preset: str = "",
     out_root: Path = PETS_ROOT,
 ) -> Path:
     from PIL import Image
@@ -114,11 +119,28 @@ def build_pack(
         "enName": pet_id.replace("-", " ").title(),
         "roleTag": role_tag,
         "tagline": tagline,
+        "recommendedSkin": recommended_skin if (recommended_skin and SAFE_ID.fullmatch(recommended_skin)) else "",
         "symbol": symbol,
         "auraA": "rgba(56,208,255,.30)",
         "auraB": "rgba(139,133,255,.18)",
         "orbit": "#2f7bff",
         "orbitDark": "#56d2ff",
+        "sourceType": source_type if source_type in ("oss-community", "cc-licensed", "original-mascot") else "original-mascot",
+        "license": license_id or "MIT",
+        "attribution": attribution or "Local user custom pet pack",
+        "originNote": "Created locally via scripts/pet_pack_builder.py",
+        "verified": True,
+        "audioProfile": {
+            "preset": audio_preset or f"{pet_id}-chime",
+            "waveform": "triangle",
+            "baseHz": 523.25,
+            "scale": [0, 2, 4, 7, 9, 12],
+            "harmRatio": 2.0,
+            "harmMix": 0.24,
+            "filterFreq": 2600,
+            "glide": 0.03,
+            "tempoMs": 82,
+        },
         "lines": {
             "greetings": [f"{name} 已上岗！今天这章我们一起稳稳拿下～"],
             "pokes": [f"戳 {name} 干嘛呀，快去背下一条重点！", "再刷两道题，我给你撒星星～"],
@@ -143,11 +165,19 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--tagline", default="自定义扩展二次元伴学伙伴")
     parser.add_argument("--symbol", default="✦")
     parser.add_argument("--single", action="store_true", help="Treat input as a single portrait rather than a 2x2 sheet.")
+    parser.add_argument("--license", dest="license_id", default="MIT", help="SPDX or attribution license label.")
+    parser.add_argument("--attribution", default="Local user custom pet pack", help="URL-free author/source credit.")
+    parser.add_argument("--source-type", dest="source_type", choices=("oss-community", "cc-licensed", "original-mascot"), default="original-mascot")
+    parser.add_argument("--recommended-skin", dest="recommended_skin", default="", help="Optional skin slug to link.")
+    parser.add_argument("--audio-preset", dest="audio_preset", default="", help="Optional Web Audio timbre preset id.")
     args = parser.parse_args(argv)
     dest = build_pack(
         args.source, args.id, args.name,
         category=args.category, role_tag=args.role, tagline=args.tagline,
         symbol=args.symbol, single_image=args.single,
+        license_id=args.license_id, attribution=args.attribution,
+        source_type=args.source_type, recommended_skin=args.recommended_skin,
+        audio_preset=args.audio_preset,
     )
     print(f"Created pet pack: {dest}")
     return 0

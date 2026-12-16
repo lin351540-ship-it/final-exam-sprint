@@ -1,0 +1,59 @@
+{
+  "id": "jp-rain-bass",
+  "order": 140,
+  "category": "anime",
+  "name": "雨夜贝斯 · 迷",
+  "enName": "Jp Rain Bass",
+  "roleTag": "日漫 · MyGO",
+  "tagline": "哪怕有点迷茫也没关系，一辈子一起背下去吧！",
+  "recommendedSkin": "jp-mygo-band",
+  "symbol": "🎸",
+  "auraA": "rgba(2,132,199,0.30)",
+  "auraB": "rgba(2,132,199,0.16)",
+  "orbit": "#0284C7",
+  "orbitDark": "#0284C7",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "rock-jp-rain-bass",
+    "waveform": "sawtooth",
+    "baseHz": 359.46,
+    "scale": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      9,
+      10
+    ],
+    "harmRatio": 1.5,
+    "harmMix": 0.31,
+    "filterFreq": 2400,
+    "glide": 0.022,
+    "tempoMs": 68
+  },
+  "lines": {
+    "greetings": [
+      "哪怕有点迷茫也没关系，一辈子一起背下去吧！",
+      "雨夜贝斯 · 迷 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 雨夜贝斯 · 迷 干嘛呀，快去刷新一轮连击！",
+      "哪怕有点迷茫也没关系，一辈子一起背下去吧！"
+    ],
+    "study": [
+      "雨夜贝斯 · 迷 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "哪怕有点迷茫也没关系，一辈子一起背下去吧！"
+    ],
+    "celebrate": [
+      "全章通关！雨夜贝斯 · 迷 为你点亮满绩星章！"
+    ]
+  }
+}

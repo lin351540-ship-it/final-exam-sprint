@@ -1,0 +1,59 @@
+{
+  "id": "oss-dracula-hacker",
+  "order": 318,
+  "category": "mascot",
+  "name": "暗夜紫魅客 · 德",
+  "enName": "Oss Dracula Hacker",
+  "roleTag": "开源名作 · Dracula",
+  "tagline": "夜猫子冲刺专场！暗夜模式能量加倍！",
+  "recommendedSkin": "oss-dracula-vamp",
+  "symbol": "🦇",
+  "auraA": "rgba(189,147,249,0.30)",
+  "auraB": "rgba(189,147,249,0.16)",
+  "orbit": "#BD93F9",
+  "orbitDark": "#BD93F9",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "gothic-oss-dracula-hacker",
+    "waveform": "sawtooth",
+    "baseHz": 246.95,
+    "scale": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      8,
+      11
+    ],
+    "harmRatio": 1.5,
+    "harmMix": 0.3,
+    "filterFreq": 2000,
+    "glide": 0.02,
+    "tempoMs": 78
+  },
+  "lines": {
+    "greetings": [
+      "夜猫子冲刺专场！暗夜模式能量加倍！",
+      "暗夜紫魅客 · 德 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 暗夜紫魅客 · 德 干嘛呀，快去刷新一轮连击！",
+      "夜猫子冲刺专场！暗夜模式能量加倍！"
+    ],
+    "study": [
+      "暗夜紫魅客 · 德 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "夜猫子冲刺专场！暗夜模式能量加倍！"
+    ],
+    "celebrate": [
+      "全章通关！暗夜紫魅客 · 德 为你点亮满绩星章！"
+    ]
+  }
+}

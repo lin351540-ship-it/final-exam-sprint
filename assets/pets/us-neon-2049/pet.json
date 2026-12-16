@@ -1,0 +1,58 @@
+{
+  "id": "us-neon-2049",
+  "order": 227,
+  "category": "us_tv",
+  "name": "雨夜银翼 · K",
+  "enName": "Us Neon 2049",
+  "roleTag": "科幻 · 银翼杀手 2049",
+  "tagline": "霓虹雨夜里最安静的专注时刻，稳步推完！",
+  "recommendedSkin": "us-bladerunner-2049",
+  "symbol": "🌆",
+  "auraA": "rgba(234,88,12,0.30)",
+  "auraB": "rgba(234,88,12,0.16)",
+  "orbit": "#EA580C",
+  "orbitDark": "#EA580C",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "cyber-us-neon-2049",
+    "waveform": "square",
+    "baseHz": 554.37,
+    "scale": [
+      0,
+      3,
+      5,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.5,
+    "harmMix": 0.26,
+    "filterFreq": 3400,
+    "glide": 0.015,
+    "tempoMs": 62
+  },
+  "lines": {
+    "greetings": [
+      "霓虹雨夜里最安静的专注时刻，稳步推完！",
+      "雨夜银翼 · K 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 雨夜银翼 · K 干嘛呀，快去刷新一轮连击！",
+      "霓虹雨夜里最安静的专注时刻，稳步推完！"
+    ],
+    "study": [
+      "雨夜银翼 · K 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "霓虹雨夜里最安静的专注时刻，稳步推完！"
+    ],
+    "celebrate": [
+      "全章通关！雨夜银翼 · K 为你点亮满绩星章！"
+    ]
+  }
+}

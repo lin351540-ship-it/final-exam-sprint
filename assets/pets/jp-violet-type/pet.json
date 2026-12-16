@@ -1,0 +1,58 @@
+{
+  "id": "jp-violet-type",
+  "order": 289,
+  "category": "anime",
+  "name": "打字机信使 · 薇",
+  "enName": "Jp Violet Type",
+  "roleTag": "日漫 · 紫罗兰永恒花园",
+  "tagline": "无论多复杂的知识点，我都会为你清晰誊写。",
+  "recommendedSkin": "jp-violet-auto",
+  "symbol": "✉",
+  "auraA": "rgba(5,150,105,0.30)",
+  "auraB": "rgba(5,150,105,0.16)",
+  "orbit": "#059669",
+  "orbitDark": "#059669",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "harp-jp-violet-type",
+    "waveform": "triangle",
+    "baseHz": 538.58,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.22,
+    "filterFreq": 2900,
+    "glide": 0.03,
+    "tempoMs": 88
+  },
+  "lines": {
+    "greetings": [
+      "无论多复杂的知识点，我都会为你清晰誊写。",
+      "打字机信使 · 薇 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 打字机信使 · 薇 干嘛呀，快去刷新一轮连击！",
+      "无论多复杂的知识点，我都会为你清晰誊写。"
+    ],
+    "study": [
+      "打字机信使 · 薇 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "无论多复杂的知识点，我都会为你清晰誊写。"
+    ],
+    "celebrate": [
+      "全章通关！打字机信使 · 薇 为你点亮满绩星章！"
+    ]
+  }
+}

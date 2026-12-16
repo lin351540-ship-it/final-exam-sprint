@@ -30,8 +30,8 @@ CSS = """
 .tarot-stage-card{
   position:relative;overflow:hidden;border-radius:20px;padding:24px 22px 26px;
   background:radial-gradient(120% 95% at 50% 0%,rgba(28,36,58,.96),rgba(13,17,29,.98));
-  color:#f5efe3;border:1px solid rgba(216,184,118,.32);
-  box-shadow:0 24px 52px -30px rgba(7,10,18,.78),inset 0 1px 0 rgba(255,238,196,.18);
+  color:#f5efe3;border:1.5px solid rgba(216,184,118,.38);
+  box-shadow:0 24px 52px -30px rgba(7,10,18,.78),inset 0 1px 0 rgba(255,238,196,.24),inset 0 -1px 0 rgba(120,88,28,.34);
 }
 .tarot-stage-card::before{
   content:'';position:absolute;inset:0;pointer-events:none;
@@ -71,6 +71,7 @@ CSS = """
   transform:translateY(-20px) scale(1.07) rotate(0deg);z-index:6;
   filter:drop-shadow(0 20px 28px rgba(219,184,114,.36));
 }
+.tarot-deck-slot:active{transform:translateY(-10px) scale(.97) rotate(0deg)}
 .tarot-deck-slot img{
   width:100%;height:100%;object-fit:cover;border-radius:12px;display:block;
   border:1.5px solid rgba(224,191,122,.56);box-shadow:0 12px 26px rgba(0,0,0,.48);
@@ -125,32 +126,47 @@ CSS = """
 .tarot-actions button{
   min-height:38px;padding:7px 14px;border-radius:999px;font-size:.84rem;cursor:pointer;
   border:1px solid rgba(226,194,126,.42);background:rgba(255,255,255,.07);color:#f7efe0;
+  transition:transform .2s var(--spring-ease,cubic-bezier(.22,1,.36,1)),box-shadow .2s ease;
 }
 .tarot-actions button.primary{
   background:linear-gradient(135deg,#f0d48f,#c69542);color:#1a1409;border-color:#fae0a3;font-weight:750;
   box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 8px 20px -10px rgba(226,194,126,.55);
 }
 .tarot-actions button:hover{transform:translateY(-1px)}
+.tarot-actions button:active{transform:scale(.97)}
 
 /* Spot-Check Practice Area */
 .tarot-check-panel{display:grid;gap:14px}
 .tarot-check-item{
-  padding:16px 18px;border-radius:14px;background:var(--surface);border:1px solid var(--line);
+  padding:16px 18px;border-radius:16px;background:var(--theme-surface-glass,var(--surface));
+  border:1.5px solid color-mix(in srgb,var(--accent) 18%,var(--line));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.65),0 10px 24px -18px rgba(15,23,42,.22);
   display:grid;gap:10px;
+}
+:root[data-theme=dark] .tarot-check-item{
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 12px 28px -16px rgba(0,0,0,.62);
 }
 .tarot-check-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
 .tarot-check-badge{
-  font-size:.74rem;font-weight:700;padding:2px 9px;border-radius:999px;
+  font-size:.74rem;font-weight:750;padding:3px 10px;border-radius:999px;
   background:var(--accent-soft,var(--wash));color:var(--accent,var(--link));
+  border:1px solid color-mix(in srgb,var(--accent) 26%,transparent);
 }
 .tarot-check-q{margin:0;font-size:.98rem;font-weight:650;color:var(--ink);line-height:1.6}
-.tarot-check-opts{display:grid;gap:7px}
+.tarot-check-opts{display:grid;gap:8px}
 .tarot-check-opt{
-  text-align:left;padding:9px 12px;border-radius:10px;border:1px solid var(--line);
+  text-align:left;padding:10px 14px;border-radius:12px;border:1.5px solid var(--line);
   background:var(--sub);color:var(--ink);cursor:pointer;font-size:.9rem;line-height:1.5;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.45);
+  transition:transform .18s var(--spring-ease,cubic-bezier(.22,1,.36,1)),border-color .18s ease,background .18s ease;
 }
-.tarot-check-opt[data-state="correct"]{border-color:#2a7d50;background:rgba(42,125,80,.12);color:var(--ink);font-weight:650}
-.tarot-check-opt[data-state="wrong"]{border-color:var(--red);background:var(--red-bg);color:var(--ink)}
+.tarot-check-opt:hover{border-color:var(--accent);background:var(--surface);transform:translateY(-1px)}
+.tarot-check-opt:active{transform:scale(.985)}
+.tarot-check-opt[data-state="correct"]{border-color:#10b981;background:color-mix(in srgb,#10b981 15%,var(--surface));color:#047857;font-weight:700}
+.tarot-check-opt[data-state="wrong"]{border-color:#ef4444;background:color-mix(in srgb,#ef4444 13%,var(--surface));color:#b91c1c;font-weight:650}
+:root[data-theme=dark] .tarot-check-opt{box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
+:root[data-theme=dark] .tarot-check-opt[data-state="correct"]{color:#6ee7b7;border-color:#34d399;background:rgba(16,185,129,.22)}
+:root[data-theme=dark] .tarot-check-opt[data-state="wrong"]{color:#fca5a5;border-color:#f87171;background:rgba(239,68,68,.20)}
 .tarot-check-answer{
   padding:11px 14px;border-radius:10px;background:var(--sub);border-inline-start:3px solid var(--accent,var(--link));
   font-size:.9rem;line-height:1.68;color:var(--ink);
@@ -172,8 +188,11 @@ CSS = """
   .tarot-reveal-grid{grid-template-columns:minmax(0,1fr);gap:16px}
   .tarot-flip-wrap{width:176px}
   .tarot-yiji{grid-template-columns:minmax(0,1fr)}
-  .tarot-fan{gap:6px}
-  .tarot-deck-slot{width:clamp(58px,17vw,84px)}
+  .tarot-fan{gap:6px;padding:18px 10px 22px}
+  .tarot-deck-slot{width:clamp(54px,16vw,80px);margin-inline:-6px}
+  .tarot-check-item{padding:13px 14px;border-radius:14px}
+  .tarot-actions{gap:8px}
+  .tarot-actions button{flex:1 1 auto}
 }
 """
 
@@ -539,6 +558,7 @@ JS = r"""
         caption: `${picked.num} · ${picked.name}（${reversed ? '逆位' : '正位'}）`
       }, commitResult);
     } else {
+      window.__QIMO_AUDIO__?.play?.('card_flip');
       justFlipped = true;
       commitResult();
     }
@@ -617,10 +637,12 @@ JS = r"""
               if (entry.chId) window.__QIMO_PG_SCOPE__?.markCovered?.(entry.chId);
               if (typeof change === 'function' && q.id) change('quizzes', q.id, { value: isAns ? 'pass' : 'miss' });
               if (isAns) {
+                window.__QIMO_AUDIO__?.play?.('quiz_pass');
                 const nextB = addTarotBlessing(10);
                 saveTarotDraw({ ...draw, checked: true, blessed: true });
                 if (typeof notice === 'function') notice(`答对了！考运加持提升至 +${nextB}%`);
               } else {
+                window.__QIMO_AUDIO__?.play?.('quiz_miss');
                 saveTarotDraw({ ...draw, checked: true });
                 if (typeof notice === 'function') notice('考前排雷成功！已自动记入错题追踪');
               }
@@ -639,6 +661,7 @@ JS = r"""
             box.append(row(
               button('✨ 我答对了（+10 考运）', () => {
                 entry.done = true; entry.passed = true;
+                window.__QIMO_AUDIO__?.play?.('quiz_pass');
                 if (entry.chId) window.__QIMO_PG_SCOPE__?.markCovered?.(entry.chId);
                 if (typeof change === 'function' && q.id) change('quizzes', q.id, { value: 'pass' });
                 addTarotBlessing(10);
@@ -647,6 +670,7 @@ JS = r"""
               }, { className: 'primary' }),
               button('还没熟（记入错题）', () => {
                 entry.done = true; entry.passed = false;
+                window.__QIMO_AUDIO__?.play?.('quiz_miss');
                 if (typeof change === 'function' && q.id) change('quizzes', q.id, { value: 'miss' });
                 saveTarotDraw({ ...draw, checked: true });
                 if (typeof render === 'function') render();
@@ -662,7 +686,11 @@ JS = r"""
         const c = entry.item;
         box.append(node('p', plain(readableSources(c.title || c.front || '核心闪卡')), 'tarot-check-q'));
         if (!entry.revealed) {
-          box.append(row(button('翻开闪卡核对', () => { entry.revealed = true; if (typeof render === 'function') render(); }, { className: 'primary' })));
+          box.append(row(button('翻开闪卡核对', () => {
+            entry.revealed = true;
+            window.__QIMO_AUDIO__?.play?.('card_flip');
+            if (typeof render === 'function') render();
+          }, { className: 'primary' })));
         } else {
           const body = [c.plainLogic, c.reciteItems, c.fullAnswer, c.hint].filter(Boolean).join('\n');
           box.append(node('div', plain(readableSources(body || '已翻转')), 'tarot-check-answer'));
@@ -670,6 +698,7 @@ JS = r"""
             box.append(row(
               button('✨ 已背熟（+10 考运）', () => {
                 entry.done = true; entry.passed = true;
+                window.__QIMO_AUDIO__?.play?.('quiz_pass');
                 if (entry.chId) window.__QIMO_PG_SCOPE__?.markCovered?.(entry.chId);
                 if (typeof syncCardToMemory === 'function') syncCardToMemory(c, { rating: 'known' });
                 addTarotBlessing(10);
@@ -678,6 +707,7 @@ JS = r"""
               }, { className: 'primary' }),
               button('再背一次（标为待巩固）', () => {
                 entry.done = true; entry.passed = false;
+                window.__QIMO_AUDIO__?.play?.('quiz_miss');
                 if (typeof syncCardToMemory === 'function') syncCardToMemory(c, { rating: 'again', starred: true });
                 saveTarotDraw({ ...draw, checked: true });
                 if (typeof render === 'function') render();

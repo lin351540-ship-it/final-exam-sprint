@@ -31,5 +31,29 @@
     "celebrate": [
       "大胜利！满绩星星到手，今天晚上加餐花生大餐！"
     ]
+  },
+  "sourceType": "oss-community",
+  "license": "MIT",
+  "attribution": "Repo v7.1 original stylized anime archetype sprite",
+  "originNote": "仓内原创二次元风格致敬立绘，非第三方商业版权原图",
+  "sourceRef": "assets/pets/LICENSES.md#anime-archetypes",
+  "verified": true,
+  "audioProfile": {
+    "preset": "stella-toy",
+    "waveform": "triangle",
+    "baseHz": 783.99,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.25,
+    "filterFreq": 3500,
+    "glide": 0.025,
+    "tempoMs": 70
   }
 }

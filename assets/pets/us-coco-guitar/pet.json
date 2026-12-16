@@ -1,0 +1,59 @@
+{
+  "id": "us-coco-guitar",
+  "order": 242,
+  "category": "us_tv",
+  "name": "万寿菊乐手 · 米",
+  "enName": "Us Coco Guitar",
+  "roleTag": "美漫 · 寻梦环游记",
+  "tagline": "Remember Me——背完绝不会忘记的核心要点！",
+  "recommendedSkin": "us-coco-marigold",
+  "symbol": "🎸",
+  "auraA": "rgba(249,115,22,0.30)",
+  "auraB": "rgba(249,115,22,0.16)",
+  "orbit": "#F97316",
+  "orbitDark": "#F97316",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "rock-us-coco-guitar",
+    "waveform": "sawtooth",
+    "baseHz": 370.0,
+    "scale": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      9,
+      10
+    ],
+    "harmRatio": 1.5,
+    "harmMix": 0.31,
+    "filterFreq": 2400,
+    "glide": 0.022,
+    "tempoMs": 68
+  },
+  "lines": {
+    "greetings": [
+      "Remember Me——背完绝不会忘记的核心要点！",
+      "万寿菊乐手 · 米 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 万寿菊乐手 · 米 干嘛呀，快去刷新一轮连击！",
+      "Remember Me——背完绝不会忘记的核心要点！"
+    ],
+    "study": [
+      "万寿菊乐手 · 米 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "Remember Me——背完绝不会忘记的核心要点！"
+    ],
+    "celebrate": [
+      "全章通关！万寿菊乐手 · 米 为你点亮满绩星章！"
+    ]
+  }
+}

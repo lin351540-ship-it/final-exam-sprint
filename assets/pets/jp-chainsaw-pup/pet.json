@@ -1,0 +1,59 @@
+{
+  "id": "jp-chainsaw-pup",
+  "order": 105,
+  "category": "anime",
+  "name": "引擎链锯 · 淀",
+  "enName": "Jp Chainsaw Pup",
+  "roleTag": "日漫 · 链锯人",
+  "tagline": "嗡嗡嗡！把杂乱知识点全锯成整齐笔记！",
+  "recommendedSkin": "jp-csm-pochita",
+  "symbol": "⚙",
+  "auraA": "rgba(234,88,12,0.30)",
+  "auraB": "rgba(234,88,12,0.16)",
+  "orbit": "#EA580C",
+  "orbitDark": "#EA580C",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "rock-jp-chainsaw-pup",
+    "waveform": "sawtooth",
+    "baseHz": 329.63,
+    "scale": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      9,
+      10
+    ],
+    "harmRatio": 1.5,
+    "harmMix": 0.31,
+    "filterFreq": 2400,
+    "glide": 0.022,
+    "tempoMs": 68
+  },
+  "lines": {
+    "greetings": [
+      "嗡嗡嗡！把杂乱知识点全锯成整齐笔记！",
+      "引擎链锯 · 淀 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 引擎链锯 · 淀 干嘛呀，快去刷新一轮连击！",
+      "嗡嗡嗡！把杂乱知识点全锯成整齐笔记！"
+    ],
+    "study": [
+      "引擎链锯 · 淀 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "嗡嗡嗡！把杂乱知识点全锯成整齐笔记！"
+    ],
+    "celebrate": [
+      "全章通关！引擎链锯 · 淀 为你点亮满绩星章！"
+    ]
+  }
+}

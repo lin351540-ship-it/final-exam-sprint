@@ -1,0 +1,58 @@
+{
+  "id": "oss-catppuccin-cat",
+  "order": 312,
+  "category": "mascot",
+  "name": "粉彩猫帽娘 · 拿铁",
+  "enName": "Oss Catppuccin Cat",
+  "roleTag": "开源名作 · Catppuccin",
+  "tagline": "温润粉彩护眼配色，熬夜精读眼睛也超舒服～",
+  "recommendedSkin": "catppuccin",
+  "symbol": "☕",
+  "auraA": "rgba(136,57,239,0.30)",
+  "auraB": "rgba(136,57,239,0.16)",
+  "orbit": "#8839EF",
+  "orbitDark": "#8839EF",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "glass-oss-catppuccin-cat",
+    "waveform": "sine",
+    "baseHz": 622.25,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 2.5,
+    "harmMix": 0.2,
+    "filterFreq": 3300,
+    "glide": 0.012,
+    "tempoMs": 74
+  },
+  "lines": {
+    "greetings": [
+      "温润粉彩护眼配色，熬夜精读眼睛也超舒服～",
+      "粉彩猫帽娘 · 拿铁 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 粉彩猫帽娘 · 拿铁 干嘛呀，快去刷新一轮连击！",
+      "温润粉彩护眼配色，熬夜精读眼睛也超舒服～"
+    ],
+    "study": [
+      "粉彩猫帽娘 · 拿铁 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "温润粉彩护眼配色，熬夜精读眼睛也超舒服～"
+    ],
+    "celebrate": [
+      "全章通关！粉彩猫帽娘 · 拿铁 为你点亮满绩星章！"
+    ]
+  }
+}

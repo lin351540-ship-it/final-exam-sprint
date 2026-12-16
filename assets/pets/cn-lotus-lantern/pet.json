@@ -1,0 +1,58 @@
+{
+  "id": "cn-lotus-lantern",
+  "order": 210,
+  "category": "donghua",
+  "name": "宝莲圣灯 · 沉",
+  "enName": "Cn Lotus Lantern",
+  "roleTag": "国漫 · 宝莲灯",
+  "tagline": "心灯长明，再厚重的课本也能照得通透。",
+  "recommendedSkin": "cn-baoliandeng-lotus",
+  "symbol": "🪷",
+  "auraA": "rgba(236,72,153,0.30)",
+  "auraB": "rgba(236,72,153,0.16)",
+  "orbit": "#EC4899",
+  "orbitDark": "#EC4899",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "harp-cn-lotus-lantern",
+    "waveform": "triangle",
+    "baseHz": 554.36,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.22,
+    "filterFreq": 2900,
+    "glide": 0.03,
+    "tempoMs": 88
+  },
+  "lines": {
+    "greetings": [
+      "心灯长明，再厚重的课本也能照得通透。",
+      "宝莲圣灯 · 沉 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 宝莲圣灯 · 沉 干嘛呀，快去刷新一轮连击！",
+      "心灯长明，再厚重的课本也能照得通透。"
+    ],
+    "study": [
+      "宝莲圣灯 · 沉 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "心灯长明，再厚重的课本也能照得通透。"
+    ],
+    "celebrate": [
+      "全章通关！宝莲圣灯 · 沉 为你点亮满绩星章！"
+    ]
+  }
+}

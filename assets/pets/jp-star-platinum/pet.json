@@ -1,0 +1,59 @@
+{
+  "id": "jp-star-platinum",
+  "order": 132,
+  "category": "anime",
+  "name": "星尘白金 · 承",
+  "enName": "Jp Star Platinum",
+  "roleTag": "日漫 · JoJo",
+  "tagline": "真是够了……稳住心态，精准连击就行。",
+  "recommendedSkin": "jp-jojo-stardust",
+  "symbol": "⭐",
+  "auraA": "rgba(126,34,206,0.30)",
+  "auraB": "rgba(126,34,206,0.16)",
+  "orbit": "#7E22CE",
+  "orbitDark": "#7E22CE",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "rock-jp-star-platinum",
+    "waveform": "sawtooth",
+    "baseHz": 329.63,
+    "scale": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      9,
+      10
+    ],
+    "harmRatio": 1.5,
+    "harmMix": 0.31,
+    "filterFreq": 2400,
+    "glide": 0.022,
+    "tempoMs": 68
+  },
+  "lines": {
+    "greetings": [
+      "真是够了……稳住心态，精准连击就行。",
+      "星尘白金 · 承 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 星尘白金 · 承 干嘛呀，快去刷新一轮连击！",
+      "真是够了……稳住心态，精准连击就行。"
+    ],
+    "study": [
+      "星尘白金 · 承 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "真是够了……稳住心态，精准连击就行。"
+    ],
+    "celebrate": [
+      "全章通关！星尘白金 · 承 为你点亮满绩星章！"
+    ]
+  }
+}

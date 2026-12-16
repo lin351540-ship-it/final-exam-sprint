@@ -1,0 +1,58 @@
+{
+  "id": "cn-blackmyth-sage",
+  "order": 201,
+  "category": "donghua",
+  "name": "古刹天命 · 悟",
+  "enName": "Cn Blackmyth Sage",
+  "roleTag": "国漫 · 黑神话美学",
+  "tagline": "踏平坎坷成大道，刷完错题直接通关！",
+  "recommendedSkin": "cn-blackmyth-wukong",
+  "symbol": "🔱",
+  "auraA": "rgba(180,83,9,0.30)",
+  "auraB": "rgba(180,83,9,0.16)",
+  "orbit": "#B45309",
+  "orbitDark": "#B45309",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "sword-cn-blackmyth-sage",
+    "waveform": "triangle",
+    "baseHz": 293.67,
+    "scale": [
+      0,
+      2,
+      5,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.2,
+    "harmMix": 0.26,
+    "filterFreq": 2500,
+    "glide": 0.018,
+    "tempoMs": 72
+  },
+  "lines": {
+    "greetings": [
+      "踏平坎坷成大道，刷完错题直接通关！",
+      "古刹天命 · 悟 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 古刹天命 · 悟 干嘛呀，快去刷新一轮连击！",
+      "踏平坎坷成大道，刷完错题直接通关！"
+    ],
+    "study": [
+      "古刹天命 · 悟 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "踏平坎坷成大道，刷完错题直接通关！"
+    ],
+    "celebrate": [
+      "全章通关！古刹天命 · 悟 为你点亮满绩星章！"
+    ]
+  }
+}

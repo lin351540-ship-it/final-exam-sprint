@@ -1,0 +1,59 @@
+{
+  "id": "us-baker-sherlock",
+  "order": 234,
+  "category": "us_tv",
+  "name": "贝克街神探 · 夏",
+  "enName": "Us Baker Sherlock",
+  "roleTag": "英美剧 · 神探夏洛克",
+  "tagline": "记忆宫殿已开启，所有线索串成完美答案！",
+  "recommendedSkin": "us-sherlock-baker",
+  "symbol": "🔍",
+  "auraA": "rgba(15,118,110,0.30)",
+  "auraB": "rgba(15,118,110,0.16)",
+  "orbit": "#0F766E",
+  "orbitDark": "#0F766E",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "gothic-us-baker-sherlock",
+    "waveform": "sawtooth",
+    "baseHz": 254.18,
+    "scale": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      8,
+      11
+    ],
+    "harmRatio": 1.5,
+    "harmMix": 0.3,
+    "filterFreq": 2000,
+    "glide": 0.02,
+    "tempoMs": 78
+  },
+  "lines": {
+    "greetings": [
+      "记忆宫殿已开启，所有线索串成完美答案！",
+      "贝克街神探 · 夏 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 贝克街神探 · 夏 干嘛呀，快去刷新一轮连击！",
+      "记忆宫殿已开启，所有线索串成完美答案！"
+    ],
+    "study": [
+      "贝克街神探 · 夏 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "记忆宫殿已开启，所有线索串成完美答案！"
+    ],
+    "celebrate": [
+      "全章通关！贝克街神探 · 夏 为你点亮满绩星章！"
+    ]
+  }
+}

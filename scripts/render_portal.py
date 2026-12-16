@@ -39,8 +39,14 @@ import portal_playground
 import portal_vfx
 import pet_registry
 import portal_appearance_studio
+import portal_audio
+import portal_game_fx
 import portal_mobile_games
 import portal_pet_mobile
+try:
+    import portal_boardgames
+except ImportError:
+    portal_boardgames = None
 import render_books
 import review_ui
 import skin_registry
@@ -750,17 +756,30 @@ def render(workspace, data, cards, state, mapped, *, payload=None, preserve_refe
         slots = portal_theme_ui.theme_hero_html(payload) + portal_theme_ui.theme_quote_card_html(payload)
         anchor = '<main id="work">'
         shell = shell.replace(anchor, anchor + slots, 1) if anchor in shell else slots + shell
+    boardgames_js = portal_boardgames.JS if portal_boardgames is not None else ""
+    boardgames_css = portal_boardgames.CSS if portal_boardgames is not None else ""
     scripts = "\n".join((
         '"use strict";', portal_export.JS, portal_memory.JS,
         "window.__QIMO_THEME_BUNDLE__ = course.themeBundle;",
+        portal_audio.JS, portal_game_fx.JS,
         source_refs.JS, portal_liquid_glass.JS, portal_reader.JS, portal_modules.JS, portal_quiz.JS,
         portal_annotations.JS, portal_shortcuts.JS, portal_tools.JS, portal_tarot.JS, portal_ai_icons.JS,
-        portal_ai_study.JS, portal_flagship.JS, portal_front.JS, wps_save_js, theme_js, portal_mobile_games.JS, portal_playground.JS, portal_vfx.JS, portal_appearance_studio.JS, portal_pet_mobile.JS, portal_ai.JS,
+        portal_ai_study.JS, portal_flagship.JS, portal_front.JS, wps_save_js, theme_js,
+        portal_mobile_games.JS, boardgames_js, portal_playground.JS, portal_vfx.JS,
+        portal_appearance_studio.JS, portal_pet_mobile.JS, portal_ai.JS,
     ))
     body = shell + portal_tools.BODY + portal_playground.BODY + portal_vfx.BODY + portal_appearance_studio.BODY + portal_pet_mobile.BODY + portal_guide.render() + f'<script type="application/json" id="qimo-course">{json_script(payload)}</script>'
     body += '<script type="application/json" id="qimo-embedded-state">{}</script>'
     # Restrict executable markup by hash. Direct chat is initiated explicitly by the student.
-    appearance_css = portal_appearance_studio.CSS + "\n" + portal_mobile_games.CSS + "\n" + skin_registry.build_skins_css() + "\n" + pet_registry.build_pets_css()
+    appearance_css = "\n".join((
+        portal_audio.CSS,
+        portal_game_fx.CSS,
+        portal_appearance_studio.CSS,
+        portal_mobile_games.CSS,
+        boardgames_css,
+        skin_registry.build_skins_css(),
+        pet_registry.build_pets_css(),
+    ))
     page = render_books.page_html(payload["course"] + " · 期末复习总册", body,
                                   portal_ui.CSS + portal_tools.CSS + portal_tarot.CSS + portal_playground.CSS + portal_vfx.CSS + portal_pet_mobile.CSS + portal_flagship.CSS + portal_ui.HANDOUT_CSS + portal_front.CSS + portal_liquid_glass.CSS + theme_css + appearance_css, scripts)
     policy = "form-action 'none'; connect-src 'self'; frame-src https:"

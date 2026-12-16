@@ -1,11 +1,11 @@
 {
   "id": "emerald-core",
   "order": 5,
-  "name": "青芒智核 · 首席秘书",
-  "enName": "Emerald Secretary",
-  "roleTag": "全能首席秘书",
-  "tagline": "高马尾+干练职场西装+全息平板，永远温柔靠谱、把全书安排得明明白白",
-  "recommendedSkin": "gpt-emerald",
+  "name": "青芒秘书 · 效率助手",
+  "enName": "Emerald Secretary · OC",
+  "roleTag": "原创职场秘书 OC",
+  "tagline": "原创高马尾西装秘书伴学 OC（经典白龙娘 GPT / OpenAI Dots 请于「AI 娘考据清单」一键本地导入）",
+  "recommendedSkin": "matcha-dew",
   "symbol": "◈",
   "auraA": "rgba(16,185,129,.32)",
   "auraB": "rgba(52,211,153,.18)",
@@ -32,5 +32,28 @@
       "太棒了！全部复习里程碑圆满达成，祝您考场超常发挥！"
     ]
   },
-  "category": "ai"
+  "category": "mascot",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "Repo original executive secretary OC",
+  "originNote": "诚实重锚定为原创职场秘书 OC（v7.1 曾暂借作代理皮）；全网共识银白龙娘 GPT / Dots 见 Track-2 导入清单",
+  "sourceRef": "assets/pets/LICENSES.md#original-mascots",
+  "verified": true,
+  "audioProfile": {
+    "preset": "secretary-glass",
+    "waveform": "sine",
+    "baseHz": 587.33,
+    "scale": [
+      0,
+      2,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 2.5,
+    "harmMix": 0.24,
+    "filterFreq": 3000,
+    "glide": 0.02,
+    "tempoMs": 78
+  }
 }

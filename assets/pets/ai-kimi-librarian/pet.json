@@ -1,0 +1,59 @@
+{
+  "id": "ai-kimi-librarian",
+  "order": 250,
+  "category": "ai",
+  "name": "月牙司书娘 · 沐",
+  "enName": "Ai Kimi Librarian",
+  "roleTag": "AI 宇宙 · 考据致敬",
+  "tagline": "哪怕整本 500 页教材，月光长卷也能一眼抓重点！",
+  "recommendedSkin": "ai-kimi-moon",
+  "symbol": "🌙",
+  "auraA": "rgba(37,99,235,0.30)",
+  "auraB": "rgba(37,99,235,0.16)",
+  "orbit": "#2563EB",
+  "orbitDark": "#2563EB",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "flute-ai-kimi-librarian",
+    "waveform": "sine",
+    "baseHz": 678.58,
+    "scale": [
+      0,
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "harmRatio": 3.0,
+    "harmMix": 0.16,
+    "filterFreq": 3400,
+    "glide": 0.055,
+    "tempoMs": 96
+  },
+  "lines": {
+    "greetings": [
+      "哪怕整本 500 页教材，月光长卷也能一眼抓重点！",
+      "月牙司书娘 · 沐 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 月牙司书娘 · 沐 干嘛呀，快去刷新一轮连击！",
+      "哪怕整本 500 页教材，月光长卷也能一眼抓重点！"
+    ],
+    "study": [
+      "月牙司书娘 · 沐 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "哪怕整本 500 页教材，月光长卷也能一眼抓重点！"
+    ],
+    "celebrate": [
+      "全章通关！月牙司书娘 · 沐 为你点亮满绩星章！"
+    ]
+  }
+}

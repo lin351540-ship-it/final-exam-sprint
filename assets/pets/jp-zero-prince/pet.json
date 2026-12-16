@@ -1,0 +1,59 @@
+{
+  "id": "jp-zero-prince",
+  "order": 120,
+  "category": "anime",
+  "name": "零之军师 · 鲁",
+  "enName": "Jp Zero Prince",
+  "roleTag": "日漫 · 反叛的鲁路修",
+  "tagline": "听从我的战术布局，这一局考试必胜无疑。",
+  "recommendedSkin": "jp-geass-zero",
+  "symbol": "♟",
+  "auraA": "rgba(147,51,234,0.30)",
+  "auraB": "rgba(147,51,234,0.16)",
+  "orbit": "#9333EA",
+  "orbitDark": "#9333EA",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "gothic-jp-zero-prince",
+    "waveform": "sawtooth",
+    "baseHz": 277.19,
+    "scale": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      8,
+      11
+    ],
+    "harmRatio": 1.5,
+    "harmMix": 0.3,
+    "filterFreq": 2000,
+    "glide": 0.02,
+    "tempoMs": 78
+  },
+  "lines": {
+    "greetings": [
+      "听从我的战术布局，这一局考试必胜无疑。",
+      "零之军师 · 鲁 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 零之军师 · 鲁 干嘛呀，快去刷新一轮连击！",
+      "听从我的战术布局，这一局考试必胜无疑。"
+    ],
+    "study": [
+      "零之军师 · 鲁 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "听从我的战术布局，这一局考试必胜无疑。"
+    ],
+    "celebrate": [
+      "全章通关！零之军师 · 鲁 为你点亮满绩星章！"
+    ]
+  }
+}

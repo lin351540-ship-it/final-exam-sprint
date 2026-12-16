@@ -1,0 +1,58 @@
+{
+  "id": "cn-cosmic-knives",
+  "order": 180,
+  "category": "donghua",
+  "name": "星海战神 · 峰",
+  "enName": "Cn Cosmic Knives",
+  "roleTag": "国漫 · 吞噬星空",
+  "tagline": "精神念力全开，一秒锁定关键得分点！",
+  "recommendedSkin": "cn-tunshi-star",
+  "symbol": "🚀",
+  "auraA": "rgba(29,78,216,0.30)",
+  "auraB": "rgba(29,78,216,0.16)",
+  "orbit": "#1D4ED8",
+  "orbitDark": "#1D4ED8",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "cyber-cn-cosmic-knives",
+    "waveform": "square",
+    "baseHz": 554.37,
+    "scale": [
+      0,
+      3,
+      5,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.5,
+    "harmMix": 0.26,
+    "filterFreq": 3400,
+    "glide": 0.015,
+    "tempoMs": 62
+  },
+  "lines": {
+    "greetings": [
+      "精神念力全开，一秒锁定关键得分点！",
+      "星海战神 · 峰 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 星海战神 · 峰 干嘛呀，快去刷新一轮连击！",
+      "精神念力全开，一秒锁定关键得分点！"
+    ],
+    "study": [
+      "星海战神 · 峰 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "精神念力全开，一秒锁定关键得分点！"
+    ],
+    "celebrate": [
+      "全章通关！星海战神 · 峰 为你点亮满绩星章！"
+    ]
+  }
+}

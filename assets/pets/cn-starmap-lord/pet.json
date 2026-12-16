@@ -1,0 +1,58 @@
+{
+  "id": "cn-starmap-lord",
+  "order": 305,
+  "category": "donghua",
+  "name": "星图吐槽侠 · 树",
+  "enName": "Cn Starmap Lord",
+  "roleTag": "国漫 · 大王饶命",
+  "tagline": "来自错题的负面情绪 +666，收割完直接满绩！",
+  "recommendedSkin": "cn-dawang-raoming",
+  "symbol": "⭐",
+  "auraA": "rgba(37,99,235,0.30)",
+  "auraB": "rgba(37,99,235,0.16)",
+  "orbit": "#2563EB",
+  "orbitDark": "#2563EB",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "cyber-cn-starmap-lord",
+    "waveform": "square",
+    "baseHz": 604.54,
+    "scale": [
+      0,
+      3,
+      5,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.5,
+    "harmMix": 0.26,
+    "filterFreq": 3400,
+    "glide": 0.015,
+    "tempoMs": 62
+  },
+  "lines": {
+    "greetings": [
+      "来自错题的负面情绪 +666，收割完直接满绩！",
+      "星图吐槽侠 · 树 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 星图吐槽侠 · 树 干嘛呀，快去刷新一轮连击！",
+      "来自错题的负面情绪 +666，收割完直接满绩！"
+    ],
+    "study": [
+      "星图吐槽侠 · 树 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "来自错题的负面情绪 +666，收割完直接满绩！"
+    ],
+    "celebrate": [
+      "全章通关！星图吐槽侠 · 树 为你点亮满绩星章！"
+    ]
+  }
+}

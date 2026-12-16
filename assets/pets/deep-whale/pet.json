@@ -32,5 +32,28 @@
       "全章通关！我就知道主人不是普通鱼片，考试稳稳上岸！"
     ]
   },
-  "category": "ai"
+  "category": "ai",
+  "sourceType": "oss-community",
+  "license": "MIT",
+  "attribution": "Repo v7.1 inspired sprite; motif inspired by Shangshanwuxing & ZipZipPipe community lore",
+  "originNote": "仓内为受「深海蓝色大肥鱼」鲸鱼女仆设定启发的原创重绘精灵；外站原画三视图属 CC BY-NC-SA 4.0，已收录 Track-2 清单",
+  "sourceRef": "docs/AI_CHAN_SOURCES.md#deepseek",
+  "verified": true,
+  "audioProfile": {
+    "preset": "whale-hydro",
+    "waveform": "triangle",
+    "baseHz": 392.0,
+    "scale": [
+      0,
+      3,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 1.5,
+    "harmMix": 0.25,
+    "filterFreq": 1400,
+    "glide": 0.06,
+    "tempoMs": 95
+  }
 }

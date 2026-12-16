@@ -1,0 +1,58 @@
+{
+  "id": "jp-kaiju8-core",
+  "order": 284,
+  "category": "anime",
+  "name": "防卫队青核 · 卡",
+  "enName": "Jp Kaiju8 Core",
+  "roleTag": "日漫 · 怪兽 8 号",
+  "tagline": "解放战力 98%！把压轴大题正面击穿！",
+  "recommendedSkin": "jp-kaiju8-defense",
+  "symbol": "💠",
+  "auraA": "rgba(6,182,212,0.30)",
+  "auraB": "rgba(6,182,212,0.16)",
+  "orbit": "#06B6D4",
+  "orbitDark": "#06B6D4",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "cyber-jp-kaiju8-core",
+    "waveform": "square",
+    "baseHz": 604.54,
+    "scale": [
+      0,
+      3,
+      5,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.5,
+    "harmMix": 0.26,
+    "filterFreq": 3400,
+    "glide": 0.015,
+    "tempoMs": 62
+  },
+  "lines": {
+    "greetings": [
+      "解放战力 98%！把压轴大题正面击穿！",
+      "防卫队青核 · 卡 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 防卫队青核 · 卡 干嘛呀，快去刷新一轮连击！",
+      "解放战力 98%！把压轴大题正面击穿！"
+    ],
+    "study": [
+      "防卫队青核 · 卡 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "解放战力 98%！把压轴大题正面击穿！"
+    ],
+    "celebrate": [
+      "全章通关！防卫队青核 · 卡 为你点亮满绩星章！"
+    ]
+  }
+}

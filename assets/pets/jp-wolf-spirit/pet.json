@@ -1,0 +1,59 @@
+{
+  "id": "jp-wolf-spirit",
+  "order": 110,
+  "category": "anime",
+  "name": "山林狼影 · 珊",
+  "enName": "Jp Wolf Spirit",
+  "roleTag": "日漫 · 幽灵公主",
+  "tagline": "聆听知识脉络，像守护森林一样守住基础分。",
+  "recommendedSkin": "jp-ghibli-mononoke",
+  "symbol": "🐺",
+  "auraA": "rgba(21,128,61,0.30)",
+  "auraB": "rgba(21,128,61,0.16)",
+  "orbit": "#15803D",
+  "orbitDark": "#15803D",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "flute-jp-wolf-spirit",
+    "waveform": "sine",
+    "baseHz": 659.26,
+    "scale": [
+      0,
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "harmRatio": 3.0,
+    "harmMix": 0.16,
+    "filterFreq": 3400,
+    "glide": 0.055,
+    "tempoMs": 96
+  },
+  "lines": {
+    "greetings": [
+      "聆听知识脉络，像守护森林一样守住基础分。",
+      "山林狼影 · 珊 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 山林狼影 · 珊 干嘛呀，快去刷新一轮连击！",
+      "聆听知识脉络，像守护森林一样守住基础分。"
+    ],
+    "study": [
+      "山林狼影 · 珊 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "聆听知识脉络，像守护森林一样守住基础分。"
+    ],
+    "celebrate": [
+      "全章通关！山林狼影 · 珊 为你点亮满绩星章！"
+    ]
+  }
+}

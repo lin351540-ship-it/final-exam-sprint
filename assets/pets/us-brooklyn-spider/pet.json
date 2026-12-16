@@ -1,0 +1,58 @@
+{
+  "id": "us-brooklyn-spider",
+  "order": 214,
+  "category": "us_tv",
+  "name": "纵横涂鸦侠 · 迈",
+  "enName": "Us Brooklyn Spider",
+  "roleTag": "美漫 · 蜘蛛侠宇宙",
+  "tagline": "纵身一跃！换个视角看知识点帅爆了！",
+  "recommendedSkin": "us-spiderverse-miles",
+  "symbol": "🕸",
+  "auraA": "rgba(220,38,38,0.30)",
+  "auraB": "rgba(220,38,38,0.16)",
+  "orbit": "#DC2626",
+  "orbitDark": "#DC2626",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "cyber-us-brooklyn-spider",
+    "waveform": "square",
+    "baseHz": 587.33,
+    "scale": [
+      0,
+      3,
+      5,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.5,
+    "harmMix": 0.26,
+    "filterFreq": 3400,
+    "glide": 0.015,
+    "tempoMs": 62
+  },
+  "lines": {
+    "greetings": [
+      "纵身一跃！换个视角看知识点帅爆了！",
+      "纵横涂鸦侠 · 迈 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 纵横涂鸦侠 · 迈 干嘛呀，快去刷新一轮连击！",
+      "纵身一跃！换个视角看知识点帅爆了！"
+    ],
+    "study": [
+      "纵横涂鸦侠 · 迈 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "纵身一跃！换个视角看知识点帅爆了！"
+    ],
+    "celebrate": [
+      "全章通关！纵横涂鸦侠 · 迈 为你点亮满绩星章！"
+    ]
+  }
+}

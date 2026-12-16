@@ -1,0 +1,58 @@
+{
+  "id": "cn-changan-poet",
+  "order": 189,
+  "category": "donghua",
+  "name": "盛唐丹青 · 诗",
+  "enName": "Cn Changan Poet",
+  "roleTag": "国漫 · 长安三万里",
+  "tagline": "轻舟已过万重山，背完这章就是豁然开朗！",
+  "recommendedSkin": "cn-changan-tang",
+  "symbol": "📜",
+  "auraA": "rgba(200,62,43,0.30)",
+  "auraB": "rgba(200,62,43,0.16)",
+  "orbit": "#C83E2B",
+  "orbitDark": "#C83E2B",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "guzheng-cn-changan-poet",
+    "waveform": "triangle",
+    "baseHz": 466.16,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 3.0,
+    "harmMix": 0.24,
+    "filterFreq": 3200,
+    "glide": 0.02,
+    "tempoMs": 76
+  },
+  "lines": {
+    "greetings": [
+      "轻舟已过万重山，背完这章就是豁然开朗！",
+      "盛唐丹青 · 诗 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 盛唐丹青 · 诗 干嘛呀，快去刷新一轮连击！",
+      "轻舟已过万重山，背完这章就是豁然开朗！"
+    ],
+    "study": [
+      "盛唐丹青 · 诗 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "轻舟已过万重山，背完这章就是豁然开朗！"
+    ],
+    "celebrate": [
+      "全章通关！盛唐丹青 · 诗 为你点亮满绩星章！"
+    ]
+  }
+}

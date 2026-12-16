@@ -1,0 +1,58 @@
+{
+  "id": "cn-spirit-cauldron",
+  "order": 304,
+  "category": "donghua",
+  "name": "龟纹炼丹 · 纯",
+  "enName": "Cn Spirit Cauldron",
+  "roleTag": "国漫 · 一念永恒",
+  "tagline": "为了稳妥拿高分，先把这道考点炼成十成丹！",
+  "recommendedSkin": "cn-yinian-yongheng",
+  "symbol": "💊",
+  "auraA": "rgba(124,58,237,0.30)",
+  "auraB": "rgba(124,58,237,0.16)",
+  "orbit": "#7C3AED",
+  "orbitDark": "#7C3AED",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "guzheng-cn-spirit-cauldron",
+    "waveform": "triangle",
+    "baseHz": 440.0,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 3.0,
+    "harmMix": 0.24,
+    "filterFreq": 3200,
+    "glide": 0.02,
+    "tempoMs": 76
+  },
+  "lines": {
+    "greetings": [
+      "为了稳妥拿高分，先把这道考点炼成十成丹！",
+      "龟纹炼丹 · 纯 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 龟纹炼丹 · 纯 干嘛呀，快去刷新一轮连击！",
+      "为了稳妥拿高分，先把这道考点炼成十成丹！"
+    ],
+    "study": [
+      "龟纹炼丹 · 纯 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "为了稳妥拿高分，先把这道考点炼成十成丹！"
+    ],
+    "celebrate": [
+      "全章通关！龟纹炼丹 · 纯 为你点亮满绩星章！"
+    ]
+  }
+}

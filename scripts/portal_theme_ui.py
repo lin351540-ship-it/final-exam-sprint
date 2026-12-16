@@ -1,4 +1,9 @@
-"""v6.1 Full-Page Immersive Atmosphere (Cohesive Glass Shell, Scenery-Tinted Wordmark, Multi-Stage Cinematic Transitions & Dinggao Spring Micro-Interactions)."""
+"""v7.2 Full-Page Immersive Atmosphere (Cohesive Glass Shell, Scenery-Tinted Wordmark, Multi-Stage Cinematic Transitions & Dinggao Spring Micro-Interactions).
+
+v7.2 adds styleVariant torn-paper banner guardrails: overflow-locked `.ed-torn-banner` at 390px, >=88% --paper
+fade backing for masthead readability, and per-variant (glass/editorial/cyber/ink/retro/minimal) light+dark wordmark,
+fade, panel and pet-stage coordination so the hero banner stays readable and pet/skin-synced under every layout variant.
+"""
 
 CSS = r"""
 /* ===== v6.1 Full-Page Discipline Visual Universe + Dinggao Spring Physics (Zero AI-Slop) ===== */
@@ -958,6 +963,75 @@ html[data-motion3d=off] .crash-skeleton-item{animation:none!important;opacity:1!
   #topbar #save-desktop,#topbar #save-html{display:none!important}
   #topbar .bar-end{gap:5px;padding-inline-end:2px}
 }
+/* ===== v7.2 styleVariant Torn-Paper Banner Guardrails (glass|editorial|cyber|ink|retro|minimal × light/dark) ===== */
+/* 护栏 1：任意皮肤/版式下横幅装饰裁切永远不触发 390px 横向溢出（skin_registry 变体规则只加边框，overflow 由本纸面拥有） */
+:root[data-skin-style] .ed-torn-banner{overflow:hidden!important;max-width:100%}
+/* 护栏 2：版式切换时撕纸渐变跟随皮肤 --paper 实时重取色（不依赖 data-skin 是否存在） */
+:root[data-skin-style] .ed-torn-fade{
+  background:
+    linear-gradient(90deg,color-mix(in srgb,var(--paper) 95%,transparent) 0%,color-mix(in srgb,var(--paper) 90%,transparent) 26%,color-mix(in srgb,var(--paper) 46%,transparent) 46%,transparent 62%),
+    linear-gradient(180deg,transparent 56%,color-mix(in srgb,var(--paper) 74%,transparent) 84%,color-mix(in srgb,var(--paper) 98%,transparent) 100%);
+}
+:root[data-theme=dark][data-skin-style] .ed-torn-fade{
+  background:
+    linear-gradient(90deg,color-mix(in srgb,var(--paper) 92%,#000) 0%,color-mix(in srgb,var(--paper) 86%,#000) 26%,color-mix(in srgb,var(--paper) 42%,transparent) 46%,transparent 64%),
+    linear-gradient(180deg,transparent 50%,color-mix(in srgb,var(--paper) 72%,transparent) 84%,color-mix(in srgb,var(--paper) 97%,#000) 100%);
+}
+/* 护栏 3：明/暗双模 masthead 文字在 >=88% --paper 护底上保持 >=4.5:1 可读对比 */
+:root[data-skin-style] .ed-banner-masthead{isolation:isolate}
+:root[data-skin-style] .ed-banner-masthead h1{color:color-mix(in srgb,var(--ink) 92%,transparent)}
+:root[data-skin-style] .ed-top-rule{color:color-mix(in srgb,var(--ink) 72%,var(--muted))}
+/* 6 版式 × 明暗：wordmark 渐变、横幅底色、桌宠舞台描边与投影协调变体 */
+:root[data-skin-style=glass] .ed-torn-banner{background:color-mix(in srgb,var(--paper) 96%,var(--skin-grad-a))}
+:root[data-skin-style=glass] .ed-cloud-wordmark{background-image:linear-gradient(108deg,color-mix(in srgb,var(--skin-grad-a) 82%,#0b1220),color-mix(in srgb,var(--skin-grad-c) 86%,#0b1220))}
+:root[data-theme=dark][data-skin-style=glass] .ed-cloud-wordmark{background-image:linear-gradient(108deg,color-mix(in srgb,var(--skin-grad-a) 78%,#eaf6ff),color-mix(in srgb,var(--theme-wordmark-b,var(--skin-grad-c)) 78%,#eaf6ff))}
+:root[data-skin-style=glass] .ed-torn-pet-img{filter:drop-shadow(0 16px 26px color-mix(in srgb,var(--skin-grad-b) 34%,transparent))}
+
+:root[data-skin-style=editorial] .ed-torn-banner{background:var(--paper)}
+:root[data-skin-style=editorial] .ed-cloud-wordmark{background-image:linear-gradient(100deg,color-mix(in srgb,var(--ink) 84%,var(--skin-grad-a)) 0%,color-mix(in srgb,var(--skin-grad-b) 72%,var(--ink)) 100%);letter-spacing:.13em}
+:root[data-theme=dark][data-skin-style=editorial] .ed-cloud-wordmark{background-image:linear-gradient(100deg,color-mix(in srgb,var(--theme-wordmark-a,var(--skin-grad-a)) 84%,#f5f8ff) 0%,color-mix(in srgb,var(--theme-wordmark-b,var(--skin-grad-c)) 84%,#f5f8ff) 100%)}
+:root[data-skin-style=editorial] #content .panel,:root[data-skin-style=editorial] .panel{border-radius:12px}
+:root[data-skin-style=editorial] .ed-torn-pet-img{filter:drop-shadow(0 14px 22px color-mix(in srgb,var(--ink) 26%,transparent))}
+
+:root[data-skin-style=cyber] .ed-torn-banner{background:color-mix(in srgb,var(--paper) 92%,var(--skin-grad-a));box-shadow:inset 0 -2px 0 color-mix(in srgb,var(--skin-grad-a) 66%,transparent)}
+:root[data-skin-style=cyber] .ed-cloud-wordmark{background-image:linear-gradient(96deg,var(--skin-grad-a),var(--skin-grad-c) 58%,color-mix(in srgb,var(--ink) 70%,var(--skin-grad-b)));text-shadow:0 0 22px color-mix(in srgb,var(--skin-grad-a) 30%,transparent)}
+:root[data-theme=dark][data-skin-style=cyber] .ed-cloud-wordmark{background-image:linear-gradient(96deg,color-mix(in srgb,var(--skin-grad-a) 80%,#eafcff),color-mix(in srgb,var(--skin-grad-c) 82%,#f4e8ff))}
+:root[data-skin-style=cyber] .ed-torn-pet-stage::before{background:radial-gradient(circle,color-mix(in srgb,var(--skin-grad-a) 34%,transparent) 0%,color-mix(in srgb,var(--skin-grad-c) 16%,transparent) 54%,transparent 76%)}
+:root[data-skin-style=cyber] .ed-torn-pet-img{filter:drop-shadow(0 0 16px color-mix(in srgb,var(--skin-grad-a) 44%,transparent)) drop-shadow(0 14px 22px rgba(4,8,20,.44))}
+
+:root[data-skin-style=ink] .ed-torn-banner{background:color-mix(in srgb,var(--paper) 97%,var(--ink))}
+:root[data-skin-style=ink] .ed-cloud-wordmark{background-image:linear-gradient(104deg,color-mix(in srgb,var(--ink) 88%,var(--skin-grad-a)) 0%,color-mix(in srgb,var(--skin-grad-a) 60%,var(--ink)) 100%);opacity:.94}
+:root[data-theme=dark][data-skin-style=ink] .ed-cloud-wordmark{background-image:linear-gradient(104deg,color-mix(in srgb,var(--paper) 86%,var(--skin-grad-a)) 0%,color-mix(in srgb,var(--paper) 72%,var(--skin-grad-b)) 100%)}
+:root[data-skin-style=ink] .ed-torn-pet-img{filter:drop-shadow(0 12px 20px color-mix(in srgb,var(--ink) 30%,transparent)) saturate(.9)}
+
+:root[data-skin-style=retro] .ed-torn-banner{background:color-mix(in srgb,var(--paper) 94%,var(--skin-grad-b));box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--skin-grad-b) 16%,transparent)}
+:root[data-skin-style=retro] .ed-cloud-wordmark{background-image:linear-gradient(180deg,color-mix(in srgb,var(--skin-grad-a) 80%,var(--ink)) 0 52%,color-mix(in srgb,var(--skin-grad-c) 78%,var(--ink)) 52% 100%)}
+:root[data-theme=dark][data-skin-style=retro] .ed-cloud-wordmark{background-image:linear-gradient(180deg,color-mix(in srgb,var(--skin-grad-a) 82%,#fff7e6) 0 52%,color-mix(in srgb,var(--skin-grad-c) 82%,#fff7e6) 52% 100%)}
+:root[data-skin-style=retro] .ed-torn-pet-img{filter:drop-shadow(3px 5px 0 color-mix(in srgb,var(--skin-grad-b) 46%,transparent)) saturate(1.08)}
+
+:root[data-skin-style=minimal] .ed-torn-banner{background:var(--paper)}
+:root[data-skin-style=minimal] .ed-cloud-wordmark{background-image:linear-gradient(90deg,color-mix(in srgb,var(--ink) 78%,var(--skin-grad-a)),color-mix(in srgb,var(--ink) 58%,var(--muted)));letter-spacing:.16em}
+:root[data-theme=dark][data-skin-style=minimal] .ed-cloud-wordmark{background-image:linear-gradient(90deg,color-mix(in srgb,var(--paper) 88%,#ffffff),color-mix(in srgb,var(--paper) 62%,var(--skin-grad-b)))}
+:root[data-skin-style=minimal] .ed-torn-pet-stage::before{opacity:.62}
+:root[data-skin-style=minimal] .ed-torn-pet-img{filter:drop-shadow(0 10px 18px color-mix(in srgb,var(--ink) 18%,transparent))}
+
+@media(max-width:768px){
+  /* 390px：护底渐变加强到 >=96% --paper，保证 masthead 文字在任意版式/皮肤下可读 */
+  :root[data-skin-style] .ed-torn-fade{
+    background:
+      linear-gradient(90deg,color-mix(in srgb,var(--paper) 97%,transparent) 0%,color-mix(in srgb,var(--paper) 92%,transparent) 54%,color-mix(in srgb,var(--paper) 36%,transparent) 76%,transparent 92%),
+      linear-gradient(180deg,transparent 58%,color-mix(in srgb,var(--paper) 78%,transparent) 86%,color-mix(in srgb,var(--paper) 98%,transparent) 100%);
+  }
+  :root[data-theme=dark][data-skin-style] .ed-torn-fade{
+    background:
+      linear-gradient(90deg,color-mix(in srgb,var(--paper) 95%,#000) 0%,color-mix(in srgb,var(--paper) 88%,#000) 54%,color-mix(in srgb,var(--paper) 34%,transparent) 76%,transparent 92%),
+      linear-gradient(180deg,transparent 54%,color-mix(in srgb,var(--paper) 74%,transparent) 86%,color-mix(in srgb,var(--paper) 97%,#000) 100%);
+  }
+  /* 桌宠舞台随宠随肤实时联动：更小但清晰，不越出横幅裁切 */
+  :root[data-skin-style] .ed-torn-pet-stage{width:104px;height:104px;right:4px;bottom:2px}
+  :root[data-skin-style] .ed-torn-pet-img{width:100%;height:100%}
+}
+
 @media print{
   #qimo-ambient-backdrop,.ed-chapter-dock,.quote-compact-bar,.quote-studio,#qimo-cinema-index,#qimo-depth-gauge,.ed-window-stage{display:none!important}
   #content .hero.study-entry.editorial-hero{display:block;border:0;box-shadow:none;background:none;padding:0}

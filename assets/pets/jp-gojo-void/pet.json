@@ -1,0 +1,58 @@
+{
+  "id": "jp-gojo-void",
+  "order": 101,
+  "category": "anime",
+  "name": "无量空处 · 苍",
+  "enName": "Jp Gojo Void",
+  "roleTag": "日漫 · 咒术回战",
+  "tagline": "放心，有我在的考前复习就是绝对领域～",
+  "recommendedSkin": "jp-jjk-gojo",
+  "symbol": "∞",
+  "auraA": "rgba(37,99,235,0.30)",
+  "auraB": "rgba(37,99,235,0.16)",
+  "orbit": "#2563EB",
+  "orbitDark": "#2563EB",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "cyber-jp-gojo-void",
+    "waveform": "square",
+    "baseHz": 570.61,
+    "scale": [
+      0,
+      3,
+      5,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.5,
+    "harmMix": 0.26,
+    "filterFreq": 3400,
+    "glide": 0.015,
+    "tempoMs": 62
+  },
+  "lines": {
+    "greetings": [
+      "放心，有我在的考前复习就是绝对领域～",
+      "无量空处 · 苍 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 无量空处 · 苍 干嘛呀，快去刷新一轮连击！",
+      "放心，有我在的考前复习就是绝对领域～"
+    ],
+    "study": [
+      "无量空处 · 苍 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "放心，有我在的考前复习就是绝对领域～"
+    ],
+    "celebrate": [
+      "全章通关！无量空处 · 苍 为你点亮满绩星章！"
+    ]
+  }
+}

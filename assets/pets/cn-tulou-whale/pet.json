@@ -1,0 +1,57 @@
+{
+  "id": "cn-tulou-whale",
+  "order": 185,
+  "category": "donghua",
+  "name": "海棠灵鲲 · 椿",
+  "enName": "Cn Tulou Whale",
+  "roleTag": "国漫 · 大鱼海棠",
+  "tagline": "所有认真背过的知识点，都会在考场重逢。",
+  "recommendedSkin": "cn-bigfish-begonia",
+  "symbol": "🐋",
+  "auraA": "rgba(200,62,43,0.30)",
+  "auraB": "rgba(200,62,43,0.16)",
+  "orbit": "#C83E2B",
+  "orbitDark": "#C83E2B",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "water-cn-tulou-whale",
+    "waveform": "triangle",
+    "baseHz": 370.0,
+    "scale": [
+      0,
+      3,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 1.5,
+    "harmMix": 0.25,
+    "filterFreq": 1600,
+    "glide": 0.055,
+    "tempoMs": 92
+  },
+  "lines": {
+    "greetings": [
+      "所有认真背过的知识点，都会在考场重逢。",
+      "海棠灵鲲 · 椿 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 海棠灵鲲 · 椿 干嘛呀，快去刷新一轮连击！",
+      "所有认真背过的知识点，都会在考场重逢。"
+    ],
+    "study": [
+      "海棠灵鲲 · 椿 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "所有认真背过的知识点，都会在考场重逢。"
+    ],
+    "celebrate": [
+      "全章通关！海棠灵鲲 · 椿 为你点亮满绩星章！"
+    ]
+  }
+}

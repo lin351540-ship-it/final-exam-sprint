@@ -1,0 +1,59 @@
+{
+  "id": "jp-jazz-cowboy",
+  "order": 109,
+  "category": "anime",
+  "name": "赏金爵士 · 史",
+  "enName": "Jp Jazz Cowboy",
+  "roleTag": "日漫 · 星际牛仔",
+  "tagline": "放轻松，伴着爵士节拍把这章轻松收掉。",
+  "recommendedSkin": "jp-cowboy-bebop",
+  "symbol": "🎷",
+  "auraA": "rgba(30,64,175,0.30)",
+  "auraB": "rgba(30,64,175,0.16)",
+  "orbit": "#1E40AF",
+  "orbitDark": "#1E40AF",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "jazz-jp-jazz-cowboy",
+    "waveform": "sine",
+    "baseHz": 311.12,
+    "scale": [
+      0,
+      3,
+      5,
+      6,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.22,
+    "filterFreq": 1800,
+    "glide": 0.04,
+    "tempoMs": 90
+  },
+  "lines": {
+    "greetings": [
+      "放轻松，伴着爵士节拍把这章轻松收掉。",
+      "赏金爵士 · 史 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 赏金爵士 · 史 干嘛呀，快去刷新一轮连击！",
+      "放轻松，伴着爵士节拍把这章轻松收掉。"
+    ],
+    "study": [
+      "赏金爵士 · 史 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "放轻松，伴着爵士节拍把这章轻松收掉。"
+    ],
+    "celebrate": [
+      "全章通关！赏金爵士 · 史 为你点亮满绩星章！"
+    ]
+  }
+}

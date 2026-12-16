@@ -1,0 +1,59 @@
+{
+  "id": "ani-aurora-fairy",
+  "order": 337,
+  "category": "mascot",
+  "name": "冰岛极光灵 · 光",
+  "enName": "Ani Aurora Fairy",
+  "roleTag": "二次元 · 冰岛极光",
+  "tagline": "极光洒在笔记本上，每个难点都变得清澈透亮。",
+  "recommendedSkin": "ani-aurora-polar",
+  "symbol": "🌌",
+  "auraA": "rgba(16,185,129,0.30)",
+  "auraB": "rgba(16,185,129,0.16)",
+  "orbit": "#10B981",
+  "orbitDark": "#10B981",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "flute-ani-aurora-fairy",
+    "waveform": "sine",
+    "baseHz": 718.93,
+    "scale": [
+      0,
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "harmRatio": 3.0,
+    "harmMix": 0.16,
+    "filterFreq": 3400,
+    "glide": 0.055,
+    "tempoMs": 96
+  },
+  "lines": {
+    "greetings": [
+      "极光洒在笔记本上，每个难点都变得清澈透亮。",
+      "冰岛极光灵 · 光 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 冰岛极光灵 · 光 干嘛呀，快去刷新一轮连击！",
+      "极光洒在笔记本上，每个难点都变得清澈透亮。"
+    ],
+    "study": [
+      "冰岛极光灵 · 光 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "极光洒在笔记本上，每个难点都变得清澈透亮。"
+    ],
+    "celebrate": [
+      "全章通关！冰岛极光灵 · 光 为你点亮满绩星章！"
+    ]
+  }
+}

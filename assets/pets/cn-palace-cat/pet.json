@@ -1,0 +1,58 @@
+{
+  "id": "cn-palace-cat",
+  "order": 205,
+  "category": "donghua",
+  "name": "故宫御猫 · 朱",
+  "enName": "Cn Palace Cat",
+  "roleTag": "国风 · 红墙金瓦",
+  "tagline": "红墙琉璃下巡考完毕，重点全部标注妥当喵！",
+  "recommendedSkin": "cn-gugong-vermilion",
+  "symbol": "🐱",
+  "auraA": "rgba(185,28,28,0.30)",
+  "auraB": "rgba(185,28,28,0.16)",
+  "orbit": "#B91C1C",
+  "orbitDark": "#B91C1C",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "koto-cn-palace-cat",
+    "waveform": "triangle",
+    "baseHz": 659.25,
+    "scale": [
+      0,
+      2,
+      3,
+      7,
+      8,
+      12
+    ],
+    "harmRatio": 2.76,
+    "harmMix": 0.27,
+    "filterFreq": 3800,
+    "glide": 0.014,
+    "tempoMs": 74
+  },
+  "lines": {
+    "greetings": [
+      "红墙琉璃下巡考完毕，重点全部标注妥当喵！",
+      "故宫御猫 · 朱 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 故宫御猫 · 朱 干嘛呀，快去刷新一轮连击！",
+      "红墙琉璃下巡考完毕，重点全部标注妥当喵！"
+    ],
+    "study": [
+      "故宫御猫 · 朱 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "红墙琉璃下巡考完毕，重点全部标注妥当喵！"
+    ],
+    "celebrate": [
+      "全章通关！故宫御猫 · 朱 为你点亮满绩星章！"
+    ]
+  }
+}

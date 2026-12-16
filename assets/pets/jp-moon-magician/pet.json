@@ -1,0 +1,59 @@
+{
+  "id": "jp-moon-magician",
+  "order": 143,
+  "category": "anime",
+  "name": "月光魔术 · 基",
+  "enName": "Jp Moon Magician",
+  "roleTag": "日漫 · 怪盗基德",
+  "tagline": "女士先生们，见证奇迹般通关的时刻到了！",
+  "recommendedSkin": "jp-detective-kaito",
+  "symbol": "🎩",
+  "auraA": "rgba(29,78,216,0.30)",
+  "auraB": "rgba(29,78,216,0.16)",
+  "orbit": "#1D4ED8",
+  "orbitDark": "#1D4ED8",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "jazz-jp-moon-magician",
+    "waveform": "sine",
+    "baseHz": 285.3,
+    "scale": [
+      0,
+      3,
+      5,
+      6,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.22,
+    "filterFreq": 1800,
+    "glide": 0.04,
+    "tempoMs": 90
+  },
+  "lines": {
+    "greetings": [
+      "女士先生们，见证奇迹般通关的时刻到了！",
+      "月光魔术 · 基 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 月光魔术 · 基 干嘛呀，快去刷新一轮连击！",
+      "女士先生们，见证奇迹般通关的时刻到了！"
+    ],
+    "study": [
+      "月光魔术 · 基 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "女士先生们，见证奇迹般通关的时刻到了！"
+    ],
+    "celebrate": [
+      "全章通关！月光魔术 · 基 为你点亮满绩星章！"
+    ]
+  }
+}

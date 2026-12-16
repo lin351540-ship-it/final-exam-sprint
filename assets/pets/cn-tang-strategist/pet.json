@@ -1,0 +1,58 @@
+{
+  "id": "cn-tang-strategist",
+  "order": 192,
+  "category": "donghua",
+  "name": "天暗玄帅 · 谋",
+  "enName": "Cn Tang Strategist",
+  "roleTag": "国漫 · 不良人",
+  "tagline": "考题虽险，尽在本帅三步推演之中。",
+  "recommendedSkin": "cn-buliangren-tang",
+  "symbol": "♟",
+  "auraA": "rgba(202,138,4,0.30)",
+  "auraB": "rgba(202,138,4,0.16)",
+  "orbit": "#CA8A04",
+  "orbitDark": "#CA8A04",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "guzheng-cn-tang-strategist",
+    "waveform": "triangle",
+    "baseHz": 440.0,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 3.0,
+    "harmMix": 0.24,
+    "filterFreq": 3200,
+    "glide": 0.02,
+    "tempoMs": 76
+  },
+  "lines": {
+    "greetings": [
+      "考题虽险，尽在本帅三步推演之中。",
+      "天暗玄帅 · 谋 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 天暗玄帅 · 谋 干嘛呀，快去刷新一轮连击！",
+      "考题虽险，尽在本帅三步推演之中。"
+    ],
+    "study": [
+      "天暗玄帅 · 谋 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "考题虽险，尽在本帅三步推演之中。"
+    ],
+    "celebrate": [
+      "全章通关！天暗玄帅 · 谋 为你点亮满绩星章！"
+    ]
+  }
+}

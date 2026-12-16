@@ -32,5 +32,28 @@
       "超级通关喵！！本哈基米宣布你已经拥有考神级上下文！"
     ]
   },
-  "category": "ai"
+  "category": "ai",
+  "sourceType": "oss-community",
+  "license": "MIT",
+  "attribution": "Repo v7.1 inspired sprite; streetwear tech-neko variant inspired by Gemini-chan community motif",
+  "originNote": "银白蓝紫电子猫耳与异色瞳的街头卫衣变体（区别于 ZipZipPipe 蓝紫星裙原画三视图）；原画请通过 Track-2 清单本地导入",
+  "sourceRef": "docs/AI_CHAN_SOURCES.md#gemini",
+  "verified": true,
+  "audioProfile": {
+    "preset": "neko-chiptune",
+    "waveform": "square",
+    "baseHz": 659.25,
+    "scale": [
+      0,
+      4,
+      7,
+      11,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.3,
+    "filterFreq": 3400,
+    "glide": 0.02,
+    "tempoMs": 70
+  }
 }

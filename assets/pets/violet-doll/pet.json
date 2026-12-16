@@ -31,5 +31,28 @@
     "celebrate": [
       "封上火漆印章！这门课的满绩信件，已为您准时寄达。"
     ]
+  },
+  "sourceType": "oss-community",
+  "license": "MIT",
+  "attribution": "Repo v7.1 original stylized anime archetype sprite",
+  "originNote": "仓内原创二次元风格致敬立绘，非第三方商业版权原图",
+  "sourceRef": "assets/pets/LICENSES.md#anime-archetypes",
+  "verified": true,
+  "audioProfile": {
+    "preset": "typewriter-bell",
+    "waveform": "triangle",
+    "baseHz": 587.33,
+    "scale": [
+      0,
+      4,
+      7,
+      11,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.2,
+    "filterFreq": 2700,
+    "glide": 0.02,
+    "tempoMs": 88
   }
 }

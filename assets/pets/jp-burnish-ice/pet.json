@@ -1,0 +1,58 @@
+{
+  "id": "jp-burnish-ice",
+  "order": 280,
+  "category": "anime",
+  "name": "救火机甲 · 加",
+  "enName": "Jp Burnish Ice",
+  "roleTag": "日漫 · 普罗米亚",
+  "tagline": "燃烧的灵魂配冷静的头脑，灭火冲刺双丰收！",
+  "recommendedSkin": "jp-promare-burnish",
+  "symbol": "🚒",
+  "auraA": "rgba(6,182,212,0.30)",
+  "auraB": "rgba(6,182,212,0.16)",
+  "orbit": "#06B6D4",
+  "orbitDark": "#06B6D4",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "cyber-jp-burnish-ice",
+    "waveform": "square",
+    "baseHz": 622.25,
+    "scale": [
+      0,
+      3,
+      5,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.5,
+    "harmMix": 0.26,
+    "filterFreq": 3400,
+    "glide": 0.015,
+    "tempoMs": 62
+  },
+  "lines": {
+    "greetings": [
+      "燃烧的灵魂配冷静的头脑，灭火冲刺双丰收！",
+      "救火机甲 · 加 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 救火机甲 · 加 干嘛呀，快去刷新一轮连击！",
+      "燃烧的灵魂配冷静的头脑，灭火冲刺双丰收！"
+    ],
+    "study": [
+      "救火机甲 · 加 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "燃烧的灵魂配冷静的头脑，灭火冲刺双丰收！"
+    ],
+    "celebrate": [
+      "全章通关！救火机甲 · 加 为你点亮满绩星章！"
+    ]
+  }
+}

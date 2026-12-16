@@ -1,0 +1,58 @@
+{
+  "id": "us-beskar-mando",
+  "order": 223,
+  "category": "us_tv",
+  "name": "贝斯卡赏金 · 曼",
+  "enName": "Us Beskar Mando",
+  "roleTag": "美剧 · 曼达洛人",
+  "tagline": "This is the Way——这就是高分之道。",
+  "recommendedSkin": "us-mandalorian",
+  "symbol": "🛡",
+  "auraA": "rgba(100,116,139,0.30)",
+  "auraB": "rgba(100,116,139,0.16)",
+  "orbit": "#64748B",
+  "orbitDark": "#64748B",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "sword-us-beskar-mando",
+    "waveform": "triangle",
+    "baseHz": 302.27,
+    "scale": [
+      0,
+      2,
+      5,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.2,
+    "harmMix": 0.26,
+    "filterFreq": 2500,
+    "glide": 0.018,
+    "tempoMs": 72
+  },
+  "lines": {
+    "greetings": [
+      "This is the Way——这就是高分之道。",
+      "贝斯卡赏金 · 曼 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 贝斯卡赏金 · 曼 干嘛呀，快去刷新一轮连击！",
+      "This is the Way——这就是高分之道。"
+    ],
+    "study": [
+      "贝斯卡赏金 · 曼 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "This is the Way——这就是高分之道。"
+    ],
+    "celebrate": [
+      "全章通关！贝斯卡赏金 · 曼 为你点亮满绩星章！"
+    ]
+  }
+}

@@ -8,6 +8,7 @@ import os
 from pathlib import Path
 
 from asset_packer import ASSETS, STUDIO_ART, convert, image_files, studio_images
+import game_art_registry
 import pet_registry
 import skin_registry
 
@@ -257,8 +258,16 @@ def build_theme_bundle(course_title, chapters=(), keywords=(), *, assets=ASSETS,
         if len(backdrops) == 4:
             break
     studio_bundles = {k: _studio_art(assets, directory) for k, directory in STUDIO_ART.items()}
-    pets = pet_registry.build_pet_bundle(assets)
-    skins = skin_registry.load_skins(assets)
+    pets = pet_registry.build_client_pet_bundle(assets)
+    skins = skin_registry.load_client_skins(assets)
+    extra_assets = {}
+    extra_assets["gameArt"] = game_art_registry.build_game_art_bundle(assets)
+    build_ai_badges = getattr(pet_registry, "build_ai_badges", None)
+    if callable(build_ai_badges):
+        extra_assets["aiBadges"] = build_ai_badges(assets)
+    load_import_catalog = getattr(pet_registry, "load_import_catalog", None)
+    if callable(load_import_catalog):
+        extra_assets["importCatalog"] = load_import_catalog(assets)
     if pets and isinstance(studio_bundles.get("studioArt"), dict):
         default_sprites = pets[0].get("sprites") or {}
         for pose in ("idle", "study", "cheer", "celebrate"):
@@ -267,4 +276,4 @@ def build_theme_bundle(course_title, chapters=(), keywords=(), *, assets=ASSETS,
     return dict(detectedDiscipline=key, themes=themes, coverDataUri=cover,
                 quoteBackdrops=backdrops, quotes=_quotes(assets),
                 skins=skins, pets=pets,
-                **studio_bundles)
+                **extra_assets, **studio_bundles)

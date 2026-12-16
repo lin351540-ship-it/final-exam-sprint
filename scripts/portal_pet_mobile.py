@@ -1,4 +1,4 @@
-"""v7.0 Pluggable Companion Pet + Rock-Solid Mobile Native App Shell:
+"""v7.2 Pluggable Companion Pet + Rock-Solid Mobile Native App Shell:
 - 10 switchable 128px anime companion pets with per-pet CSS aura/orbit variables:
   * Continuous 60fps alive animations: orbiting star particles, breathing aura ring, subtle alive sway
   * Full-screen free drag with velocity-based physics tilt sway, flying/landing reactions, viewport edge clamping,
@@ -9,6 +9,9 @@
   2) Quadruple horizontal scroll-lock (`overflow-x: clip` + `overscroll-behavior-x: none` + isolated `touch-action` on strips) so pages like Creative Workshop NEVER slide away!
   3) Full 390px adaptation for all sub-pages (Focus swipe cards, 6 Creative Workshop tabs, Quiz, Reading/Crash, Guide)
   4) Crisp mobile topbar (no overflow/wrapping) + 5-Tab frosted liquid-glass bottom dock + cinematic launch splash
+- v7.2 audio & topbar coordination: pet SFX delegate to `window.__QIMO_AUDIO__` (respects global mute), `#audio-mute-btn` stays
+  on the 390px topbar row beside `.mobile-brand`/`#theme`/`.m-topbar-pet` (zero wrap/crop/overflow), `.pg-tabs` joins the
+  `.pg-ch-strip` horizontal-swipe whitelist.
 100% offline, zero external assets, strict Hash-CSP compliant (zero static inline style attributes).
 """
 
@@ -212,6 +215,12 @@ html[data-motion3d="off"] .starpet-avatar-btn img,
 html[data-motion3d="off"] .starpet-orbit,
 html[data-motion3d="off"] .starpet-aura{animation:none}
 .starpet-avatar-btn.boing img{animation:starpet-boing .52s cubic-bezier(.16,1,.3,1)}
+.starpet-dock[data-mood="study"] .starpet-avatar-btn img{animation:starpet-study-bob 2.8s ease-in-out infinite}
+.starpet-dock[data-mood="cheer"] .starpet-avatar-btn img{animation:starpet-cheer-hop 1.4s cubic-bezier(.22,1,.36,1) infinite}
+.starpet-dock[data-mood="celebrate"] .starpet-avatar-btn img{animation:starpet-celebrate-spin 1.6s ease-in-out infinite;filter:drop-shadow(0 0 18px rgba(250,204,21,.62))}
+@keyframes starpet-study-bob{0%,100%{transform:translateY(0) rotate(-3deg) scale(1)}50%{transform:translateY(-4px) rotate(2deg) scale(1.02)}}
+@keyframes starpet-cheer-hop{0%,100%{transform:translateY(0) scale(1,1)}35%{transform:translateY(-11px) scale(.96,1.06) rotate(-3deg)}68%{transform:translateY(2px) scale(1.06,.94) rotate(2deg)}}
+@keyframes starpet-celebrate-spin{0%,100%{transform:translateY(0) scale(1) rotate(0deg)}30%{transform:translateY(-14px) scale(1.08) rotate(-8deg)}65%{transform:translateY(-8px) scale(1.05) rotate(8deg)}}
 @keyframes starpet-alive{
   0%,100%{transform:translateY(0) rotate(0deg) scale(1)}
   25%{transform:translateY(-6px) rotate(-2.2deg) scale(1.018)}
@@ -410,12 +419,24 @@ body:has(dialog[open]) .starpet-dock{visibility:hidden}
   #content img,#content svg,#content canvas{max-width:100%!important}
   #content table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
   .pg-ch-strip{touch-action:pan-x!important;overscroll-behavior-x:contain!important}
+  /* v7.2: .pg-tabs joins the horizontal-swipe whitelist (same contract as .pg-ch-strip) */
+  .pg-tabs{touch-action:pan-x!important;overscroll-behavior-x:contain!important}
 
   /* 2. Clean 52px Mobile Topbar with EXPLICIT One-Tap Dark/Light Mode Button + Companion Pet Pill */
   #topbar{padding:0 10px!important;gap:6px!important;max-width:100vw!important;overflow:hidden}
   #topbar .bar-start{min-width:0;flex:1;overflow:hidden}
   #topbar .mobile-brand{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.92rem}
-  #topbar .bar-end{flex:none;gap:5px!important;align-items:center}
+  #topbar .bar-end{flex:none;gap:5px!important;align-items:center;flex-wrap:nowrap;min-width:0}
+  /* v7.2: 390px 顶栏同排四件套（.mobile-brand / #audio-mute-btn / #theme / .m-topbar-pet）零换行、零裁切、零横向溢出，
+     #audio-mute-btn 必须不被上方通用隐藏规则藏掉 */
+  #topbar #audio-mute-btn{
+    display:inline-flex!important;flex:none!important;width:34px;height:34px;
+    align-items:center;justify-content:center;padding:0!important;border-radius:50%!important;
+  }
+  #topbar .mobile-brand{min-width:0;flex:1 1 auto}
+  #topbar #theme{min-width:0;flex:none;padding:4px 8px!important;max-width:96px;overflow:hidden;text-overflow:ellipsis}
+  #topbar .m-topbar-pet{min-width:0;flex:0 1 auto;max-width:124px;overflow:hidden}
+  #topbar .m-topbar-pet > span:not(.m-topbar-pet-crop){min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   #topbar #guide-open,#topbar #timer-open,#topbar #scratchpad-open,#topbar #settings-open,#topbar #save-html,#topbar #save-desktop,#topbar #appearance-studio-btn{
     display:none!important;
   }
@@ -896,7 +917,13 @@ JS = r"""
     '相信自己，你会闪闪发光。'
   ];
 
+  // v7.2：交互音效统一委托给全局音频引擎 window.__QIMO_AUDIO__（内置全局静音判定），引擎缺席时回退轻量 WebAudio 提示音
   function playStarChime() {
+    const audio = window.__QIMO_AUDIO__;
+    if (audio && typeof audio.play === 'function') {
+      if (audio.isMuted && audio.isMuted()) return;
+      try { audio.play('pet_poke'); return; } catch {}
+    }
     try {
       const ctx = new (window.AudioContext || window.webkitAudioContext)();
       const t0 = ctx.currentTime;
@@ -908,6 +935,14 @@ JS = r"""
       osc.connect(g).connect(ctx.destination);
       osc.start(t0); osc.stop(t0 + 0.24);
     } catch {}
+  }
+
+  function playMoodSfx(mood) {
+    const audio = window.__QIMO_AUDIO__;
+    if (!audio || typeof audio.play !== 'function') return;
+    if (audio.isMuted && audio.isMuted()) return;
+    const event = mood === 'celebrate' ? 'pet_celebrate' : mood === 'cheer' ? 'pet_cheer' : mood === 'study' ? 'pet_study' : '';
+    if (event) { try { audio.play(event); } catch {} }
   }
 
   function autoPetContext(snap) {
@@ -922,6 +957,7 @@ JS = r"""
   function setPetReaction(mood, line, durationMs = 4200) {
     petMood = mood;
     petLineOverride = line;
+    playMoodSfx(mood);
     const dock = by('starpet-dock');
     if (dock) dock.classList.add('bubble-open');
     clearTimeout(petOverrideTimer);
@@ -988,8 +1024,10 @@ JS = r"""
     if (dock) {
       const collapsed = state?.preferences?.petCollapsed?.value === true;
       dock.classList.toggle('is-collapsed', collapsed);
+      dock.dataset.mood = ctx.mood || 'idle';
       const img = by('starpet-img');
-      if (img && art[ctx.mood]) { img.src = art[ctx.mood]; img.alt = `${pName} 伴学桌宠`; }
+      const poseSrc = art[ctx.mood] || art.idle || '';
+      if (img && poseSrc) { img.src = poseSrc; img.alt = `${pName} 伴学桌宠`; }
       const tag = by('starpet-status-tag');
       const shortPet = pName.split('·')[0].trim();
       if (tag) tag.textContent = `${pSym} ${shortPet} · ${snap.overallPct}%`;
@@ -1005,7 +1043,8 @@ JS = r"""
     const pill = by('m-topbar-pet');
     if (pill) {
       const im = pill.querySelector('img');
-      if (im && art[ctx.mood]) { im.src = art[ctx.mood]; im.alt = pName; }
+      const poseSrc = art[ctx.mood] || art.idle || '';
+      if (im && poseSrc) { im.src = poseSrc; im.alt = pName; }
       const sp = pill.querySelector('.m-topbar-pet-pct');
       if (sp) sp.textContent = `${snap.overallPct}%`;
     }

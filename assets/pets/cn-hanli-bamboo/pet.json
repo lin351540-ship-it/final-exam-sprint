@@ -1,0 +1,58 @@
+{
+  "id": "cn-hanli-bamboo",
+  "order": 165,
+  "category": "donghua",
+  "name": "青竹剑修 · 韩",
+  "enName": "Cn Hanli Bamboo",
+  "roleTag": "国漫 · 凡人修仙传",
+  "tagline": "稳健行事，步步筑基，期末照样稳稳飞升！",
+  "recommendedSkin": "cn-fanren-hanli",
+  "symbol": "🎋",
+  "auraA": "rgba(13,148,136,0.30)",
+  "auraB": "rgba(13,148,136,0.16)",
+  "orbit": "#0D9488",
+  "orbitDark": "#0D9488",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "guzheng-cn-hanli-bamboo",
+    "waveform": "triangle",
+    "baseHz": 427.47,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 3.0,
+    "harmMix": 0.24,
+    "filterFreq": 3200,
+    "glide": 0.02,
+    "tempoMs": 76
+  },
+  "lines": {
+    "greetings": [
+      "稳健行事，步步筑基，期末照样稳稳飞升！",
+      "青竹剑修 · 韩 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 青竹剑修 · 韩 干嘛呀，快去刷新一轮连击！",
+      "稳健行事，步步筑基，期末照样稳稳飞升！"
+    ],
+    "study": [
+      "青竹剑修 · 韩 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "稳健行事，步步筑基，期末照样稳稳飞升！"
+    ],
+    "celebrate": [
+      "全章通关！青竹剑修 · 韩 为你点亮满绩星章！"
+    ]
+  }
+}

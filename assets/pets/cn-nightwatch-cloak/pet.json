@@ -1,0 +1,59 @@
+{
+  "id": "cn-nightwatch-cloak",
+  "order": 182,
+  "category": "donghua",
+  "name": "沧南守夜 · 七",
+  "enName": "Cn Nightwatch Cloak",
+  "roleTag": "国漫 · 斩神",
+  "tagline": "若暗夜降临，我替你守住这门课的防线。",
+  "recommendedSkin": "cn-zhanshen-night",
+  "symbol": "🌙",
+  "auraA": "rgba(190,18,60,0.30)",
+  "auraB": "rgba(190,18,60,0.16)",
+  "orbit": "#BE123C",
+  "orbitDark": "#BE123C",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "gothic-cn-nightwatch-cloak",
+    "waveform": "sawtooth",
+    "baseHz": 261.63,
+    "scale": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      8,
+      11
+    ],
+    "harmRatio": 1.5,
+    "harmMix": 0.3,
+    "filterFreq": 2000,
+    "glide": 0.02,
+    "tempoMs": 78
+  },
+  "lines": {
+    "greetings": [
+      "若暗夜降临，我替你守住这门课的防线。",
+      "沧南守夜 · 七 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 沧南守夜 · 七 干嘛呀，快去刷新一轮连击！",
+      "若暗夜降临，我替你守住这门课的防线。"
+    ],
+    "study": [
+      "沧南守夜 · 七 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "若暗夜降临，我替你守住这门课的防线。"
+    ],
+    "celebrate": [
+      "全章通关！沧南守夜 · 七 为你点亮满绩星章！"
+    ]
+  }
+}

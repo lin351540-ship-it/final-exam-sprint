@@ -1,0 +1,59 @@
+{
+  "id": "us-shire-ring",
+  "order": 239,
+  "category": "us_tv",
+  "name": "夏尔旅人 · 弗",
+  "enName": "Us Shire Ring",
+  "roleTag": "奇幻 · 指环王",
+  "tagline": "哪怕最小的一步坚持，也能改变最终绩点！",
+  "recommendedSkin": "us-lotr-shire",
+  "symbol": "💍",
+  "auraA": "rgba(21,128,61,0.30)",
+  "auraB": "rgba(21,128,61,0.16)",
+  "orbit": "#15803D",
+  "orbitDark": "#15803D",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "flute-us-shire-ring",
+    "waveform": "sine",
+    "baseHz": 678.58,
+    "scale": [
+      0,
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "harmRatio": 3.0,
+    "harmMix": 0.16,
+    "filterFreq": 3400,
+    "glide": 0.055,
+    "tempoMs": 96
+  },
+  "lines": {
+    "greetings": [
+      "哪怕最小的一步坚持，也能改变最终绩点！",
+      "夏尔旅人 · 弗 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 夏尔旅人 · 弗 干嘛呀，快去刷新一轮连击！",
+      "哪怕最小的一步坚持，也能改变最终绩点！"
+    ],
+    "study": [
+      "夏尔旅人 · 弗 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "哪怕最小的一步坚持，也能改变最终绩点！"
+    ],
+    "celebrate": [
+      "全章通关！夏尔旅人 · 弗 为你点亮满绩星章！"
+    ]
+  }
+}

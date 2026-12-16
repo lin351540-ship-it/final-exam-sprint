@@ -1,0 +1,57 @@
+{
+  "id": "cn-aobing-pearl",
+  "order": 175,
+  "category": "donghua",
+  "name": "灵珠冰龙 · 丙",
+  "enName": "Cn Aobing Pearl",
+  "roleTag": "国漫 · 哪吒魔童",
+  "tagline": "冰心映月，冷静梳理每一条定义与公式。",
+  "recommendedSkin": "cn-nezha-aobing",
+  "symbol": "❄",
+  "auraA": "rgba(2,132,199,0.30)",
+  "auraB": "rgba(2,132,199,0.16)",
+  "orbit": "#0284C7",
+  "orbitDark": "#0284C7",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "water-cn-aobing-pearl",
+    "waveform": "triangle",
+    "baseHz": 380.84,
+    "scale": [
+      0,
+      3,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 1.5,
+    "harmMix": 0.25,
+    "filterFreq": 1600,
+    "glide": 0.055,
+    "tempoMs": 92
+  },
+  "lines": {
+    "greetings": [
+      "冰心映月，冷静梳理每一条定义与公式。",
+      "灵珠冰龙 · 丙 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 灵珠冰龙 · 丙 干嘛呀，快去刷新一轮连击！",
+      "冰心映月，冷静梳理每一条定义与公式。"
+    ],
+    "study": [
+      "灵珠冰龙 · 丙 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "冰心映月，冷静梳理每一条定义与公式。"
+    ],
+    "celebrate": [
+      "全章通关！灵珠冰龙 · 丙 为你点亮满绩星章！"
+    ]
+  }
+}

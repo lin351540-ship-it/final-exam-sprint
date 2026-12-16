@@ -1,0 +1,58 @@
+{
+  "id": "ani-tarot-astro",
+  "order": 336,
+  "category": "mascot",
+  "name": "星辉占星师 · 秘",
+  "enName": "Ani Tarot Astro",
+  "roleTag": "二次元 · 星辉塔罗",
+  "tagline": "今日考运大吉：专注复习的章节命中率 +99%！",
+  "recommendedSkin": "ani-starlight-tarot",
+  "symbol": "🔮",
+  "auraA": "rgba(109,40,217,0.30)",
+  "auraB": "rgba(109,40,217,0.16)",
+  "orbit": "#6D28D9",
+  "orbitDark": "#6D28D9",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "harp-ani-tarot-astro",
+    "waveform": "triangle",
+    "baseHz": 523.25,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.22,
+    "filterFreq": 2900,
+    "glide": 0.03,
+    "tempoMs": 88
+  },
+  "lines": {
+    "greetings": [
+      "今日考运大吉：专注复习的章节命中率 +99%！",
+      "星辉占星师 · 秘 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 星辉占星师 · 秘 干嘛呀，快去刷新一轮连击！",
+      "今日考运大吉：专注复习的章节命中率 +99%！"
+    ],
+    "study": [
+      "星辉占星师 · 秘 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "今日考运大吉：专注复习的章节命中率 +99%！"
+    ],
+    "celebrate": [
+      "全章通关！星辉占星师 · 秘 为你点亮满绩星章！"
+    ]
+  }
+}

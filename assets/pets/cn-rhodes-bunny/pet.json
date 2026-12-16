@@ -1,0 +1,58 @@
+{
+  "id": "cn-rhodes-bunny",
+  "order": 295,
+  "category": "donghua",
+  "name": "罗德战术兔 · 娅",
+  "enName": "Cn Rhodes Bunny",
+  "roleTag": "国风幻想 · 罗德岛",
+  "tagline": "博士，距离考试还有时间，我们不能停下来哦！",
+  "recommendedSkin": "cn-mingri-rhodes",
+  "symbol": "🩺",
+  "auraA": "rgba(2,132,199,0.30)",
+  "auraB": "rgba(2,132,199,0.16)",
+  "orbit": "#0284C7",
+  "orbitDark": "#0284C7",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "cyber-cn-rhodes-bunny",
+    "waveform": "square",
+    "baseHz": 604.54,
+    "scale": [
+      0,
+      3,
+      5,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.5,
+    "harmMix": 0.26,
+    "filterFreq": 3400,
+    "glide": 0.015,
+    "tempoMs": 62
+  },
+  "lines": {
+    "greetings": [
+      "博士，距离考试还有时间，我们不能停下来哦！",
+      "罗德战术兔 · 娅 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 罗德战术兔 · 娅 干嘛呀，快去刷新一轮连击！",
+      "博士，距离考试还有时间，我们不能停下来哦！"
+    ],
+    "study": [
+      "罗德战术兔 · 娅 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "博士，距离考试还有时间，我们不能停下来哦！"
+    ],
+    "celebrate": [
+      "全章通关！罗德战术兔 · 娅 为你点亮满绩星章！"
+    ]
+  }
+}

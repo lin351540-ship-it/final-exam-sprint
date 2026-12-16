@@ -1,0 +1,58 @@
+{
+  "id": "jp-unit02-red",
+  "order": 136,
+  "category": "anime",
+  "name": "赤红驾驶 · 明",
+  "enName": "Jp Unit02 Red",
+  "roleTag": "日漫 · EVA",
+  "tagline": "笨蛋！这么送分的知识点怎么能漏掉，快记！",
+  "recommendedSkin": "jp-eva-asuka",
+  "symbol": "🔺",
+  "auraA": "rgba(220,38,38,0.30)",
+  "auraB": "rgba(220,38,38,0.16)",
+  "orbit": "#DC2626",
+  "orbitDark": "#DC2626",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "cyber-jp-unit02-red",
+    "waveform": "square",
+    "baseHz": 622.25,
+    "scale": [
+      0,
+      3,
+      5,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.5,
+    "harmMix": 0.26,
+    "filterFreq": 3400,
+    "glide": 0.015,
+    "tempoMs": 62
+  },
+  "lines": {
+    "greetings": [
+      "笨蛋！这么送分的知识点怎么能漏掉，快记！",
+      "赤红驾驶 · 明 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 赤红驾驶 · 明 干嘛呀，快去刷新一轮连击！",
+      "笨蛋！这么送分的知识点怎么能漏掉，快记！"
+    ],
+    "study": [
+      "赤红驾驶 · 明 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "笨蛋！这么送分的知识点怎么能漏掉，快记！"
+    ],
+    "celebrate": [
+      "全章通关！赤红驾驶 · 明 为你点亮满绩星章！"
+    ]
+  }
+}

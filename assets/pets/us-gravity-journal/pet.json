@@ -1,0 +1,57 @@
+{
+  "id": "us-gravity-journal",
+  "order": 269,
+  "category": "us_tv",
+  "name": "神秘日志少年 · 迪",
+  "enName": "Us Gravity Journal",
+  "roleTag": "美漫 · 怪诞小镇",
+  "tagline": "我把所有隐藏规律都记进第 3 本日志啦！",
+  "recommendedSkin": "us-gravity-falls",
+  "symbol": "📘",
+  "auraA": "rgba(21,128,61,0.30)",
+  "auraB": "rgba(21,128,61,0.16)",
+  "orbit": "#15803D",
+  "orbitDark": "#15803D",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "arcade-us-gravity-journal",
+    "waveform": "square",
+    "baseHz": 587.33,
+    "scale": [
+      0,
+      4,
+      7,
+      11,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.28,
+    "filterFreq": 3500,
+    "glide": 0.01,
+    "tempoMs": 58
+  },
+  "lines": {
+    "greetings": [
+      "我把所有隐藏规律都记进第 3 本日志啦！",
+      "神秘日志少年 · 迪 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 神秘日志少年 · 迪 干嘛呀，快去刷新一轮连击！",
+      "我把所有隐藏规律都记进第 3 本日志啦！"
+    ],
+    "study": [
+      "神秘日志少年 · 迪 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "我把所有隐藏规律都记进第 3 本日志啦！"
+    ],
+    "celebrate": [
+      "全章通关！神秘日志少年 · 迪 为你点亮满绩星章！"
+    ]
+  }
+}

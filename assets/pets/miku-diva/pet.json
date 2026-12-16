@@ -31,5 +31,29 @@
     "celebrate": [
       "安可！全场荧光棒为你点亮，这科满绩锁定！"
     ]
+  },
+  "sourceType": "oss-community",
+  "license": "MIT",
+  "attribution": "Repo v7.1 original stylized anime archetype sprite",
+  "originNote": "仓内原创二次元风格致敬立绘，非第三方商业版权原图",
+  "sourceRef": "assets/pets/LICENSES.md#anime-archetypes",
+  "verified": true,
+  "audioProfile": {
+    "preset": "vocaloid-lead",
+    "waveform": "sawtooth",
+    "baseHz": 698.46,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.32,
+    "filterFreq": 3600,
+    "glide": 0.045,
+    "tempoMs": 68
   }
 }

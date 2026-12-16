@@ -31,5 +31,29 @@
     "celebrate": [
       "太棒了！！这门课的所有难关都被你彻底突破了！"
     ]
+  },
+  "sourceType": "oss-community",
+  "license": "MIT",
+  "attribution": "Repo v7.1 original stylized anime archetype sprite",
+  "originNote": "仓内原创二次元风格致敬立绘，非第三方商业版权原图",
+  "sourceRef": "assets/pets/LICENSES.md#anime-archetypes",
+  "verified": true,
+  "audioProfile": {
+    "preset": "breath-taiko",
+    "waveform": "triangle",
+    "baseHz": 415.3,
+    "scale": [
+      0,
+      3,
+      5,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 1.5,
+    "harmMix": 0.3,
+    "filterFreq": 2100,
+    "glide": 0.03,
+    "tempoMs": 76
   }
 }

@@ -1,0 +1,59 @@
+{
+  "id": "jp-desert-crystal",
+  "order": 159,
+  "category": "anime",
+  "name": "翠袍旅人 · 晶",
+  "enName": "Jp Desert Crystal",
+  "roleTag": "日漫 · 异世界幻想",
+  "tagline": "步步为营积攒魔力，考场上自然游刃有余。",
+  "recommendedSkin": "jp-mushoku-jobless",
+  "symbol": "🔮",
+  "auraA": "rgba(5,150,105,0.30)",
+  "auraB": "rgba(5,150,105,0.16)",
+  "orbit": "#059669",
+  "orbitDark": "#059669",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "flute-jp-desert-crystal",
+    "waveform": "sine",
+    "baseHz": 678.58,
+    "scale": [
+      0,
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "harmRatio": 3.0,
+    "harmMix": 0.16,
+    "filterFreq": 3400,
+    "glide": 0.055,
+    "tempoMs": 96
+  },
+  "lines": {
+    "greetings": [
+      "步步为营积攒魔力，考场上自然游刃有余。",
+      "翠袍旅人 · 晶 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 翠袍旅人 · 晶 干嘛呀，快去刷新一轮连击！",
+      "步步为营积攒魔力，考场上自然游刃有余。"
+    ],
+    "study": [
+      "翠袍旅人 · 晶 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "步步为营积攒魔力，考场上自然游刃有余。"
+    ],
+    "celebrate": [
+      "全章通关！翠袍旅人 · 晶 为你点亮满绩星章！"
+    ]
+  }
+}

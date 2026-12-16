@@ -1,0 +1,57 @@
+{
+  "id": "jp-slime-ruler",
+  "order": 146,
+  "category": "anime",
+  "name": "萌王史莱姆 · 姆",
+  "enName": "Jp Slime Ruler",
+  "roleTag": "日漫 · 史莱姆",
+  "tagline": "大贤者解析完毕：把这条重点存进记忆库！",
+  "recommendedSkin": "jp-tensura-rimuru",
+  "symbol": "💧",
+  "auraA": "rgba(14,165,233,0.30)",
+  "auraB": "rgba(14,165,233,0.16)",
+  "orbit": "#0EA5E9",
+  "orbitDark": "#0EA5E9",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "water-jp-slime-ruler",
+    "waveform": "triangle",
+    "baseHz": 415.31,
+    "scale": [
+      0,
+      3,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 1.5,
+    "harmMix": 0.25,
+    "filterFreq": 1600,
+    "glide": 0.055,
+    "tempoMs": 92
+  },
+  "lines": {
+    "greetings": [
+      "大贤者解析完毕：把这条重点存进记忆库！",
+      "萌王史莱姆 · 姆 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 萌王史莱姆 · 姆 干嘛呀，快去刷新一轮连击！",
+      "大贤者解析完毕：把这条重点存进记忆库！"
+    ],
+    "study": [
+      "萌王史莱姆 · 姆 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "大贤者解析完毕：把这条重点存进记忆库！"
+    ],
+    "celebrate": [
+      "全章通关！萌王史莱姆 · 姆 为你点亮满绩星章！"
+    ]
+  }
+}

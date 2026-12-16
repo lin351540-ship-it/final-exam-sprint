@@ -1,0 +1,58 @@
+{
+  "id": "us-hogwarts-wand",
+  "order": 240,
+  "category": "us_tv",
+  "name": "学院魔杖 · 哈",
+  "enName": "Us Hogwarts Wand",
+  "roleTag": "奇幻 · 哈利波特",
+  "tagline": "荧光闪烁！照亮书本里所有高频得分点！",
+  "recommendedSkin": "us-harrypotter-hogwarts",
+  "symbol": "⚡",
+  "auraA": "rgba(153,27,27,0.30)",
+  "auraB": "rgba(153,27,27,0.16)",
+  "orbit": "#991B1B",
+  "orbitDark": "#991B1B",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "harp-us-hogwarts-wand",
+    "waveform": "triangle",
+    "baseHz": 523.25,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.22,
+    "filterFreq": 2900,
+    "glide": 0.03,
+    "tempoMs": 88
+  },
+  "lines": {
+    "greetings": [
+      "荧光闪烁！照亮书本里所有高频得分点！",
+      "学院魔杖 · 哈 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 学院魔杖 · 哈 干嘛呀，快去刷新一轮连击！",
+      "荧光闪烁！照亮书本里所有高频得分点！"
+    ],
+    "study": [
+      "学院魔杖 · 哈 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "荧光闪烁！照亮书本里所有高频得分点！"
+    ],
+    "celebrate": [
+      "全章通关！学院魔杖 · 哈 为你点亮满绩星章！"
+    ]
+  }
+}

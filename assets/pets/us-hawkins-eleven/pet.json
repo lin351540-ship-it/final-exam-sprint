@@ -1,0 +1,57 @@
+{
+  "id": "us-hawkins-eleven",
+  "order": 218,
+  "category": "us_tv",
+  "name": "霍金斯念力 · 11",
+  "enName": "Us Hawkins Eleven",
+  "roleTag": "美剧 · 怪奇物语",
+  "tagline": "朋友不会彼此隐瞒重点，念力锁死高分！",
+  "recommendedSkin": "us-stranger-things",
+  "symbol": "📻",
+  "auraA": "rgba(220,38,38,0.30)",
+  "auraB": "rgba(220,38,38,0.16)",
+  "orbit": "#DC2626",
+  "orbitDark": "#DC2626",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "arcade-us-hawkins-eleven",
+    "waveform": "square",
+    "baseHz": 538.59,
+    "scale": [
+      0,
+      4,
+      7,
+      11,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.28,
+    "filterFreq": 3500,
+    "glide": 0.01,
+    "tempoMs": 58
+  },
+  "lines": {
+    "greetings": [
+      "朋友不会彼此隐瞒重点，念力锁死高分！",
+      "霍金斯念力 · 11 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 霍金斯念力 · 11 干嘛呀，快去刷新一轮连击！",
+      "朋友不会彼此隐瞒重点，念力锁死高分！"
+    ],
+    "study": [
+      "霍金斯念力 · 11 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "朋友不会彼此隐瞒重点，念力锁死高分！"
+    ],
+    "celebrate": [
+      "全章通关！霍金斯念力 · 11 为你点亮满绩星章！"
+    ]
+  }
+}

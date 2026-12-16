@@ -1,0 +1,57 @@
+{
+  "id": "jp-hunter-green",
+  "order": 119,
+  "category": "anime",
+  "name": "鲸鱼岛猎人 · 杰",
+  "enName": "Jp Hunter Green",
+  "roleTag": "日漫 · 全职猎人",
+  "tagline": "猜猜拳——必胜！今天也要元气满满打卡！",
+  "recommendedSkin": "jp-hxh-gon",
+  "symbol": "🎣",
+  "auraA": "rgba(22,163,74,0.30)",
+  "auraB": "rgba(22,163,74,0.16)",
+  "orbit": "#16A34A",
+  "orbitDark": "#16A34A",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "arcade-jp-hunter-green",
+    "waveform": "square",
+    "baseHz": 570.61,
+    "scale": [
+      0,
+      4,
+      7,
+      11,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.28,
+    "filterFreq": 3500,
+    "glide": 0.01,
+    "tempoMs": 58
+  },
+  "lines": {
+    "greetings": [
+      "猜猜拳——必胜！今天也要元气满满打卡！",
+      "鲸鱼岛猎人 · 杰 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 鲸鱼岛猎人 · 杰 干嘛呀，快去刷新一轮连击！",
+      "猜猜拳——必胜！今天也要元气满满打卡！"
+    ],
+    "study": [
+      "鲸鱼岛猎人 · 杰 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "猜猜拳——必胜！今天也要元气满满打卡！"
+    ],
+    "celebrate": [
+      "全章通关！鲸鱼岛猎人 · 杰 为你点亮满绩星章！"
+    ]
+  }
+}

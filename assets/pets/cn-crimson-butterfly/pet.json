@@ -1,0 +1,58 @@
+{
+  "id": "cn-crimson-butterfly",
+  "order": 172,
+  "category": "donghua",
+  "name": "红伞银蝶 · 花",
+  "enName": "Cn Crimson Butterfly",
+  "roleTag": "国漫 · 天官赐福",
+  "tagline": "别慌，银蝶已经替你把高频考点全标好了。",
+  "recommendedSkin": "cn-tgcf-red",
+  "symbol": "🦋",
+  "auraA": "rgba(220,38,38,0.30)",
+  "auraB": "rgba(220,38,38,0.16)",
+  "orbit": "#DC2626",
+  "orbitDark": "#DC2626",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "guzheng-cn-crimson-butterfly",
+    "waveform": "triangle",
+    "baseHz": 452.89,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 3.0,
+    "harmMix": 0.24,
+    "filterFreq": 3200,
+    "glide": 0.02,
+    "tempoMs": 76
+  },
+  "lines": {
+    "greetings": [
+      "别慌，银蝶已经替你把高频考点全标好了。",
+      "红伞银蝶 · 花 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 红伞银蝶 · 花 干嘛呀，快去刷新一轮连击！",
+      "别慌，银蝶已经替你把高频考点全标好了。"
+    ],
+    "study": [
+      "红伞银蝶 · 花 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "别慌，银蝶已经替你把高频考点全标好了。"
+    ],
+    "celebrate": [
+      "全章通关！红伞银蝶 · 花 为你点亮满绩星章！"
+    ]
+  }
+}

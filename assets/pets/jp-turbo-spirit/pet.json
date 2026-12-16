@@ -1,0 +1,59 @@
+{
+  "id": "jp-turbo-spirit",
+  "order": 281,
+  "category": "anime",
+  "name": "极速灵异 · 厄",
+  "enName": "Jp Turbo Spirit",
+  "roleTag": "日漫 · 胆大党",
+  "tagline": "全速开启！一分钟搞定十张闪卡记忆！",
+  "recommendedSkin": "jp-dandadan-turbo",
+  "symbol": "⚡",
+  "auraA": "rgba(16,185,129,0.30)",
+  "auraB": "rgba(16,185,129,0.16)",
+  "orbit": "#10B981",
+  "orbitDark": "#10B981",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "rock-jp-turbo-spirit",
+    "waveform": "sawtooth",
+    "baseHz": 329.63,
+    "scale": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      9,
+      10
+    ],
+    "harmRatio": 1.5,
+    "harmMix": 0.31,
+    "filterFreq": 2400,
+    "glide": 0.022,
+    "tempoMs": 68
+  },
+  "lines": {
+    "greetings": [
+      "全速开启！一分钟搞定十张闪卡记忆！",
+      "极速灵异 · 厄 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 极速灵异 · 厄 干嘛呀，快去刷新一轮连击！",
+      "全速开启！一分钟搞定十张闪卡记忆！"
+    ],
+    "study": [
+      "极速灵异 · 厄 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "全速开启！一分钟搞定十张闪卡记忆！"
+    ],
+    "celebrate": [
+      "全章通关！极速灵异 · 厄 为你点亮满绩星章！"
+    ]
+  }
+}

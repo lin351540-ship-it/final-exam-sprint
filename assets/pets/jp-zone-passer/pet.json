@@ -1,0 +1,58 @@
+{
+  "id": "jp-zone-passer",
+  "order": 333,
+  "category": "anime",
+  "name": "幻影第六人 · 哲",
+  "enName": "Jp Zone Passer",
+  "roleTag": "日漫 · 黑子的篮球",
+  "tagline": "我会成为你的影子，把最精准的提示传到你手里。",
+  "recommendedSkin": "jp-kuroko-zone",
+  "symbol": "🏀",
+  "auraA": "rgba(2,132,199,0.30)",
+  "auraB": "rgba(2,132,199,0.16)",
+  "orbit": "#0284C7",
+  "orbitDark": "#0284C7",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "cyber-jp-zone-passer",
+    "waveform": "square",
+    "baseHz": 622.25,
+    "scale": [
+      0,
+      3,
+      5,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.5,
+    "harmMix": 0.26,
+    "filterFreq": 3400,
+    "glide": 0.015,
+    "tempoMs": 62
+  },
+  "lines": {
+    "greetings": [
+      "我会成为你的影子，把最精准的提示传到你手里。",
+      "幻影第六人 · 哲 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 幻影第六人 · 哲 干嘛呀，快去刷新一轮连击！",
+      "我会成为你的影子，把最精准的提示传到你手里。"
+    ],
+    "study": [
+      "幻影第六人 · 哲 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "我会成为你的影子，把最精准的提示传到你手里。"
+    ],
+    "celebrate": [
+      "全章通关！幻影第六人 · 哲 为你点亮满绩星章！"
+    ]
+  }
+}

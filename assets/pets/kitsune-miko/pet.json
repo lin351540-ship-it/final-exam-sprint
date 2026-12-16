@@ -31,5 +31,29 @@
     "celebrate": [
       "御守显灵啦！祝你考场下笔如有神，稳稳高分过关！"
     ]
+  },
+  "sourceType": "oss-community",
+  "license": "MIT",
+  "attribution": "Repo v7.1 original stylized anime archetype sprite",
+  "originNote": "仓内原创二次元风格致敬立绘，非第三方商业版权原图",
+  "sourceRef": "assets/pets/LICENSES.md#anime-archetypes",
+  "verified": true,
+  "audioProfile": {
+    "preset": "koto-suzu",
+    "waveform": "triangle",
+    "baseHz": 740.0,
+    "scale": [
+      0,
+      1,
+      5,
+      7,
+      8,
+      12
+    ],
+    "harmRatio": 3.0,
+    "harmMix": 0.28,
+    "filterFreq": 3800,
+    "glide": 0.015,
+    "tempoMs": 85
   }
 }

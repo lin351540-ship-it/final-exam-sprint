@@ -1,0 +1,58 @@
+{
+  "id": "cn-greensnake-neon",
+  "order": 187,
+  "category": "donghua",
+  "name": "修罗翠锋 · 青",
+  "enName": "Cn Greensnake Neon",
+  "roleTag": "国漫 · 青蛇劫起",
+  "tagline": "执念够强，再难的考纲也能劈出一条路！",
+  "recommendedSkin": "cn-greensnake-shura",
+  "symbol": "🗡",
+  "auraA": "rgba(16,185,129,0.30)",
+  "auraB": "rgba(16,185,129,0.16)",
+  "orbit": "#10B981",
+  "orbitDark": "#10B981",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "cyber-cn-greensnake-neon",
+    "waveform": "square",
+    "baseHz": 587.33,
+    "scale": [
+      0,
+      3,
+      5,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.5,
+    "harmMix": 0.26,
+    "filterFreq": 3400,
+    "glide": 0.015,
+    "tempoMs": 62
+  },
+  "lines": {
+    "greetings": [
+      "执念够强，再难的考纲也能劈出一条路！",
+      "修罗翠锋 · 青 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 修罗翠锋 · 青 干嘛呀，快去刷新一轮连击！",
+      "执念够强，再难的考纲也能劈出一条路！"
+    ],
+    "study": [
+      "修罗翠锋 · 青 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "执念够强，再难的考纲也能劈出一条路！"
+    ],
+    "celebrate": [
+      "全章通关！修罗翠锋 · 青 为你点亮满绩星章！"
+    ]
+  }
+}

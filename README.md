@@ -1,59 +1,65 @@
 <div align="center">
 
-# 🎓 Final Exam Sprint · 期末复习官 (Universal Agent Skill v7.1)
+# 🎓 Final Exam Sprint · 期末复习官 (Universal Agent Skill v7.3)
 
 **一套全平台通用 AI Agent Skill，把任何大学课程的杂乱资料一键编译为「单文件离线液态玻璃复习总册 HTML」+「零 Android SDK 秒签可装 APK」+「高校标准 Word 试卷双册」**
 
 [![Live Online Demo](https://img.shields.io/badge/Live_Demo-立即在线试玩_GitHub_Pages-FF4B8B?style=for-the-badge)](https://lin351540-ship-it.github.io/final-exam-sprint/)
-[![Universal Agent Skill](https://img.shields.io/badge/Agent_Skill-Universal_v7.1-2563EB?style=for-the-badge)](./SKILL.md)
+[![Universal Agent Skill](https://img.shields.io/badge/Agent_Skill-Universal_v7.3-2563EB?style=for-the-badge)](./SKILL.md)
 [![Zero-SDK APK](https://img.shields.io/badge/Android_APK-Zero_SDK_Pure_Python-059669?style=for-the-badge)](#zero-sdk-apk)
-[![Skins & Pets](https://img.shields.io/badge/Skins_%26_Pets-28%2B1_Skins_%C3%97_21%2B_Anime_Pets-7C3AED?style=for-the-badge)](#appearance-studio)
+[![Skins & Pets](https://img.shields.io/badge/Skins_%26_Pets-378%2B1_Skins_%C3%97_261_Anime_Pets-7C3AED?style=for-the-badge)](#appearance-studio)
 [![License: MIT](https://img.shields.io/badge/License-MIT-0F172A?style=for-the-badge)](./LICENSE)
 
-[🌐 免安装在线试玩（GitHub Pages）](https://lin351540-ship-it.github.io/final-exam-sprint/) · [English Docs](./README_EN.md) · [3 步快速上手](./3步上手.md) · [Skill 规范](./SKILL.md)
+[🌐 免安装在线试玩（GitHub Pages）](https://lin351540-ship-it.github.io/final-exam-sprint/) · [English Docs](./README_EN.md) · [3 步快速上手](./3步上手.md) · [Skill 规范](./SKILL.md) · [AI 娘考据来源](./docs/AI_CHAN_SOURCES.md) · [小丑牌交互拆解](./docs/DOUYIN_BALATRO_DISSECTION.md)
 
 </div>
 
 ---
 
-## ✨ v7.1 全新亮点一览
+## ✨ v7.3 商业级二次元美术重铸与 261 人物大扩充亮点
+
+- **⚔️ 商业级二次元手游美术资产 + 60fps Canvas 2D 真游戏动效引擎（`portal_game_fx.py`）**：
+  - 对标《七圣召唤 × 崩坏：星穹铁道 × Balatro》，彻底告别粗糙 CSS 盒子！仓库内置 **20 张离线精绘 WebP 游戏美术切图**（仅 `670 KB`）：4 张 16:9 电影级舞台原画（魔导占星赌桌 / 双阵营浮空战场 / 浮空学园塔防棋盘 / 星穹奇境大厅）+ 星云烫金卡背 + R/SR/SSR 三阶鎏金金属卡框 + 4 座精绘 Q 版魔导防御塔 + 4 种 Q 版考点魔物 + 4 枚魔导勋章。
+  - 独立 **60fps Canvas 2D 特效叠加层**：真实物理剑气斩击弧线、魔法光束弹道、暴击金星爆裂、物理抛物线跳字、屏幕顿帧微震、鼠标/触控 3D 立体全息倾斜反光（`.qfx-tilt-card`），以及**当前桌宠全屏奥义 Cut-in 闪现横幅**！
+- **🐾 261 个实打实高清透明底二次元人物直嵌（日漫 × 国漫 × 美剧科幻 × AI 娘 × 开源书房）+ 本地社区拉取工具**：
+  - 21 组旗舰 4 态完整帧 + **240 个全新高清透明底二次元伴学角色**（日漫 96 + 国漫风华 64 + 美剧美漫科幻 48 + 全系考据致敬 AI 娘 & 开源/书房拟人 32），采用单帧零重复编码 + 骨骼级四态动画，240 人总计仅增 `2.22 MB`！支持 7 分类筛选、48 条分页加载、实时搜索与 **🎲 手气换宠**。
+  - 双轨合规同步保留：19 枚 MIT 矢量品牌标 + 18 组全网热门 AI 娘考据清单一键去白底导入 + 附带本机专用 `scripts/fetch_community_ai_chans.py`（个人本地从公开社区源一键拉取打包真实 AI 娘原图，绝不混入 MIT 公开仓）。
 
 - **🤖 全平台通用 Agent Skill**：纯 Python 3.10+ 标准库、零第三方必需依赖，原生支持 **Claude Code / OpenAI Codex / Antigravity / Cursor / Windsurf / Hermes / OpenClaw / TeleAgent**。
 - **📱 零 Android SDK / JDK 直出签名 APK**：内置纯 Python `pure_apk.py` 引擎（二进制 AXML Manifest 改写 + 4 字节对齐 + 本地 RSA-2048 X.509 v3 + **APK Signature Scheme v1 + v2 双重签名**），无 Android Studio/Java 也能 1 秒出包，装了原生 SDK 时自动优先调用原生工具链。
-- **🎨 28+1 套真实考据渐变皮肤（全部日/夜双态 + 封面实时联动）**：
-  - **开源官方名作（4 套 · 真实官方 Hex 色表）**：Catppuccin Latte/Mocha、Tokyo Night、Rosé Pine、Kanagawa 浮世绘浪潮
-  - **番剧美学考据（8 套 · 真实经典番剧色系）**：苍穹旅途（芙莉莲蓝）、自动手记（紫罗兰邮局）、黄昏之时（你的名字粉紫）、下北泽 Livehouse（孤独摇滚撞色）、葱色音域（初音 39 歌姬）、伊甸学园（间谍过家家樱粉）、夜之城净网（赛博朋克露西）、初号机觉醒（EVA-01）
-  - **AI 宇宙（6 套）**：青芒智核（GPT）、深海大肥鱼（DeepSeek）、陶土书房（Claude）、星辉双子（Gemini）、黑曜电弧（Grok）、红绒大小姐
-  - **二次元物语（6 套）** + **极简书房（4 套）** + **8 大学科智能自动色板（1 套）**
-  - **动态封面联动**：切皮肤/切桌宠时，首页撕纸横幅底色与右侧角色立绘**实时同步切换**！
-- **🐾 21 组全网考据原创二次元桌宠 + 无限自定义扩展**：
-  - **AI 娘宇宙（6 组 · 贴合全网主流社区共识造型）**：**深海大肥鱼·鲸鱼女仆娘**（鲸鳍耳+摇摆鲸尾+女仆装+端白米饭吃 Token）、**Grok 哥特萝莉 Ani**（双马尾+黑色哥特束胸短裙）、**Gemini 哈基米科技猫娘**（蓝紫异色瞳+电子猫耳）、**Claude 宪法圣女大小姐**（黑长直+书院礼服+精装准则法典）、**GPT 全能首席秘书御姐**（高马尾+职场西装+全息平板）、**绯红大小姐**。
-  - **番剧美学灵感（10 组）**：苍穹旅人精灵法师、自动手记琥珀信使、下北泽粉毛吉他娘、葱色双马尾 39 歌姬、伊甸读心花生妹、黄昏彗星红绳少女、夜之城霓虹净网少女、碧黑棋盘剑士学徒、苍月机甲冷系驾驶员、绯樱稻荷白狐巫女。
-  - **萌宠书房（5 组）**：小星光 Lumina、麻薯奶猫、番茄骑士、猫头鹰教授、柴犬火箭。
-  - **∞ 无限自定义扩展**：外观工坊内置「**➕ 导入本地任意图片为自定义桌宠**」（离线自动压成 WebP 持久化，想加几十上百个本命角色零门槛！），同时仓库提供 [`scripts/pet_pack_builder.py`](./scripts/pet_pack_builder.py) 一键批量构建标准 4 态透明桌宠包。
-- **🎮 10 款创意工坊刷题小游戏（新增 4 款手机端专属 60fps 触控微游戏）**：
-  - 原有 6 款：🔮 学运塔罗抽查、⚔️ Boss 攻防战、🧩 极速填词、⚡ 概念配对、📮 火漆手账、🎰 急救扭蛋
-  - **v7.1 新增 4 款手机单手爽玩**：
-    1. **⚡ 真假闪电判**（Tinder 式左右滑动极速辨析真假命题，连击触发震动与桌宠欢呼）
-    2. **🧩 考点 2048 · 知识进化台**（4×4 触控滑动合成 `懵懂 → 满绩卷王`，高阶合成弹出加分问答）
-    3. **🌧️ 考点节奏雨**（3 轨道竖屏单指接住匹配释义的关键词陨石）
-    4. **🔤 术语 Wordle · 每日一词**（6 次机会猜本课核心术语，自带点击候选字盘，绿/黄/灰反馈）
+- **🎨 378+1 套多题材考据皮肤（日漫 × 国漫 × 美剧科幻 × AI × 开源 · 明暗双模 + 6 种版式变体）**：
+  - **日漫经典（158 套）**：鬼灭、咒术、进击、链锯人、命运石之门、Fate、吉卜力、新海诚、芙莉莲、紫罗兰、孤独摇滚、初音、间谍过家家、边缘行者、EVA、JoJo、海贼、火影、死神等经典名作色板
+  - **国漫风华（83 套）**：雾山五行、凡人修仙传、狐妖小红娘、一人之下、时光代理人、魔道祖师、天官赐福、罗小黑、哪吒、灵笼、刺客伍六七、长安三万里、中国奇谭、宋瓷汝窑、千里江山、敦煌壁画等
+  - **美剧与科幻（74 套）**：双城之战、蜘蛛侠纵横宇宙、绝命毒师、风骚律师、怪奇物语、人生切割术、权游、瑞克和莫蒂、曼达洛人、洛基 TVA、辐射、沙丘、银翼杀手 2049、黑客帝国、星际穿越等
+  - **AI 宇宙（21 套）+ 开源名作（20 套，含 Catppuccin/Tokyo Night/Nord/Gruvbox/Dracula/Solarized 等官方真色）+ 二次元物语（12 套）+ 极简书房（10 套）+ 学科自动（1 套）**
+  - **紧凑 CSS 引擎与 6 种版式风格**：378 套编译后 CSS 仅 ~132 KB，支持 `glass / editorial / cyber / ink / retro / minimal` 6 种版式与手气换肤，首页撕纸横幅随宠随肤实时联动！
+- **🐾 双轨合规 AI 娘与二次元桌宠宇宙 + 浏览器自动去白底导入**（详见 [AI_CHAN_SOURCES.md](./docs/AI_CHAN_SOURCES.md) & [LICENSES.md](./assets/pets/LICENSES.md)）：
+  - **Track-1 开源合规内置**：21 组透明 RGBA WebP 伴学桌宠（AI 宇宙 3 组 + 番剧灵感 10 组 + 原创书房 OC 8 组，绝不以自绘 OC 冒充真实 AI 娘）+ 19 枚 MIT `lobehub/lobe-icons` 矢量品牌徽章。
+  - **Track-2 全网 18 组热门 AI 娘考据清单 + 一键本地导入**：覆盖 DeepSeek 大肥鱼、ChatGPT 白龙娘/Dots、Claude 橘发向日葵、Gemini 双子星、Grok Ani/吸血鬼娘、Qwen 折扇大小姐、Kimi 月牙、智谱阔耳狐、豆包、文心、MiniMax 海螺、混元太极、Mistral 法棍猫、Llama 羊驼娘、Copilot Mico、Perplexity、小米 MiMo 兔娘、Neuro-sama；工坊点选卡片即可载入专属人设台词/音色并一键导入本地图片（内置 256×256 高性能边缘泛洪自动去白底）。
+- **🔊 分角色差异化 Web Audio 声学引擎（`portal_audio.py`）**：
+  - 全部内置角色与 18 组 AI 娘考据模板均配独立 DSP 音色、调式音阶与旋律动机（深海水滴、哥特合成器、8-bit 猫耳芯片、巴洛克羽管键琴、古筝铃铛、失真电吉他等），零外部音频、100% 离线与 GitHub Pages 稳定触发，顶栏一键静音。
+- **🎮 13 款动漫桌游风创意工坊玩法（现有 10 款视觉焕新 + v7.2 新增 3 款深度桌游）**：
+  - **v7.2 新增 3 款高燃动漫桌游**：
+    1. **🃏 小丑牌背考（Balatro-Inspired）**：动态变色流体牌桌、`Chips × Mult` 锯齿焰纹倍率跳动、4/5 课程小丑 Buff 槽与盲注商店、三色自评翻面牌、紫色星云卡背「看义选词」防猜词、15s 赌局/镜像速战与 6 阶卡面成长持久化。
+    2. **🎴 桌游卡斗（Auto-Battle Card Duel）**：双阵营 3 槽动漫桌游自走对战、课程概念实时生卡、可选「知识共鸣」答题充能暴击、`1x/2x`/跳过演播、连闯 3 波考官 Boss。
+    3. **🏰 桌游塔防（Strategy Tower Defense）**：6×4 响应式纯点击建塔升级棋盘、4 类防御塔（箭塔/法阵/霜塔/光环）、「灵墨充能」随时答题回蓝超频与桌宠全屏奥义。
+  - 同步升级原有 10 款游戏 UI（🔮 塔罗、⚔️ Boss 战、🧩 填词、⚡ 配对、📮 火漆、🎰 扭蛋、⚡ 闪电判、🧩 考点 2048、🌧️ `rAF` 丝滑节奏雨、🔤 术语 Wordle）与全局音效/生命周期联动。
 
 ---
 
 ## 🖼️ 实机界面预览（100% 离线开源 Demo 实拍）
 
-| 电脑端首页 · 动态封面联动与伴学桌宠 | 外观工坊 · 28+1 套真实皮肤（含 Catppuccin / 番剧色系） |
+| 外观工坊 · 261 个透明底伴学角色（7 分类分页 + 手气换宠） | 🃏 星穹奇境大厅 × 小丑牌背考商业原画赌桌 |
 | :---: | :---: |
-| ![Desktop Overview](./docs/screenshots/01_desktop_overview.png) | ![Skins Studio](./docs/screenshots/02_appearance_skins.png) |
+| ![Pets 261 Studio](./docs/screenshots/v73_01_pets_261_grid.png) | ![Workshop Hall & Balatro](./docs/screenshots/v73_02_workshop_hall_balatro.png) |
 
-| 二次元桌宠宇宙 · 21 组分类检索 + 无限本地导入 | AI 娘实景 · 深海大肥鱼鲸鱼女仆（暗夜封面联动） |
+| 🎴 桌游卡斗 · 七圣召唤风双阵营原画 × R/SR/SSR 鎏金卡框 | 🏰 桌游塔防 · 浮空学园俯视原画 × 精绘 Q 版防御塔与魔物 |
 | :---: | :---: |
-| ![Pets Studio](./docs/screenshots/03_appearance_pets.png) | ![DeepSeek Whale Dark](./docs/screenshots/04_skin_deepseek_dark.png) |
+| ![Card Duel Arena v7.3](./docs/screenshots/v73_04_cardduel_arena.png) | ![Tower Defense Battle v7.3](./docs/screenshots/v73_05_towerdef_battle.png) |
 
-| 番剧皮肤实景 · 苍穹旅途芙莉莲蓝 | 手机端 390px · 新增 4 款触控刷题小游戏 |
+| 📱 390px 手机端 · 2×2 鎏金大卡桌游卡斗零遮挡 | 📱 390px 手机端 · 浮空学园 Q 版策略塔防零溢出 |
 | :---: | :---: |
-| ![Frieren Journey](./docs/screenshots/05_skin_frieren_journey.png) | ![Mobile Mini Games](./docs/screenshots/06_mobile_games.png) |
+| ![Mobile Card Duel v7.3](./docs/screenshots/v73_07_mobile_cardduel.png) | ![Mobile Tower Defense v7.3](./docs/screenshots/v73_08_mobile_towerdef.png) |
 
 ---
 
@@ -66,7 +72,7 @@
 git clone https://github.com/lin351540-ship-it/final-exam-sprint.git
 cd final-exam-sprint
 
-# 1. 环境自检（Python、Zero-SDK APK 模板、28+1 皮肤、21 组桌宠）
+# 1. 环境自检（Python、Zero-SDK APK 模板、378+1 皮肤、双轨桌宠）
 python install.py --check
 
 # 2. 一键安装到你正在用的 AI Agent（支持全部 8 大平台）

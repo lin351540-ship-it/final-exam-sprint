@@ -1,0 +1,58 @@
+{
+  "id": "jp-ice-skater",
+  "order": 334,
+  "category": "anime",
+  "name": "银冰花滑 · 勇",
+  "enName": "Jp Ice Skater",
+  "roleTag": "日漫 · 冰上的尤里",
+  "tagline": "完成四周跳！这一轮全对连击简直完美！",
+  "recommendedSkin": "jp-yuri-ice",
+  "symbol": "⛸",
+  "auraA": "rgba(37,99,235,0.30)",
+  "auraB": "rgba(37,99,235,0.16)",
+  "orbit": "#2563EB",
+  "orbitDark": "#2563EB",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "harp-jp-ice-skater",
+    "waveform": "triangle",
+    "baseHz": 493.88,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.22,
+    "filterFreq": 2900,
+    "glide": 0.03,
+    "tempoMs": 88
+  },
+  "lines": {
+    "greetings": [
+      "完成四周跳！这一轮全对连击简直完美！",
+      "银冰花滑 · 勇 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 银冰花滑 · 勇 干嘛呀，快去刷新一轮连击！",
+      "完成四周跳！这一轮全对连击简直完美！"
+    ],
+    "study": [
+      "银冰花滑 · 勇 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "完成四周跳！这一轮全对连击简直完美！"
+    ],
+    "celebrate": [
+      "全章通关！银冰花滑 · 勇 为你点亮满绩星章！"
+    ]
+  }
+}

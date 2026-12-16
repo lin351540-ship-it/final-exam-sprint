@@ -1,0 +1,58 @@
+{
+  "id": "cn-wushan-ember",
+  "order": 164,
+  "category": "donghua",
+  "name": "雾山火行 · 墨焰",
+  "enName": "Cn Wushan Ember",
+  "roleTag": "国漫 · 雾山五行",
+  "tagline": "泼墨燃魂！这章重难点看我一拳破开！",
+  "recommendedSkin": "cn-wushan-ink",
+  "symbol": "🔥",
+  "auraA": "rgba(200,62,43,0.30)",
+  "auraB": "rgba(200,62,43,0.16)",
+  "orbit": "#C83E2B",
+  "orbitDark": "#C83E2B",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "guzheng-cn-wushan-ember",
+    "waveform": "triangle",
+    "baseHz": 415.3,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 3.0,
+    "harmMix": 0.24,
+    "filterFreq": 3200,
+    "glide": 0.02,
+    "tempoMs": 76
+  },
+  "lines": {
+    "greetings": [
+      "泼墨燃魂！这章重难点看我一拳破开！",
+      "雾山火行 · 墨焰 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 雾山火行 · 墨焰 干嘛呀，快去刷新一轮连击！",
+      "泼墨燃魂！这章重难点看我一拳破开！"
+    ],
+    "study": [
+      "雾山火行 · 墨焰 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "泼墨燃魂！这章重难点看我一拳破开！"
+    ],
+    "celebrate": [
+      "全章通关！雾山火行 · 墨焰 为你点亮满绩星章！"
+    ]
+  }
+}

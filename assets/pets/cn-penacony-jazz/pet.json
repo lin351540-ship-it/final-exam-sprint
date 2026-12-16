@@ -1,0 +1,59 @@
+{
+  "id": "cn-penacony-jazz",
+  "order": 292,
+  "category": "donghua",
+  "name": "美梦爵士歌伶 · 金",
+  "enName": "Cn Penacony Jazz",
+  "roleTag": "国风幻想 · 匹诺康尼",
+  "tagline": "欢迎来到黄金时刻，在美梦节奏里秒记考点！",
+  "recommendedSkin": "cn-hsr-penacony",
+  "symbol": "🎵",
+  "auraA": "rgba(202,138,4,0.30)",
+  "auraB": "rgba(202,138,4,0.16)",
+  "orbit": "#CA8A04",
+  "orbitDark": "#CA8A04",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "jazz-cn-penacony-jazz",
+    "waveform": "sine",
+    "baseHz": 277.18,
+    "scale": [
+      0,
+      3,
+      5,
+      6,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.22,
+    "filterFreq": 1800,
+    "glide": 0.04,
+    "tempoMs": 90
+  },
+  "lines": {
+    "greetings": [
+      "欢迎来到黄金时刻，在美梦节奏里秒记考点！",
+      "美梦爵士歌伶 · 金 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 美梦爵士歌伶 · 金 干嘛呀，快去刷新一轮连击！",
+      "欢迎来到黄金时刻，在美梦节奏里秒记考点！"
+    ],
+    "study": [
+      "美梦爵士歌伶 · 金 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "欢迎来到黄金时刻，在美梦节奏里秒记考点！"
+    ],
+    "celebrate": [
+      "全章通关！美梦爵士歌伶 · 金 为你点亮满绩星章！"
+    ]
+  }
+}

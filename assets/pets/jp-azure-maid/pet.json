@@ -1,0 +1,58 @@
+{
+  "id": "jp-azure-maid",
+  "order": 127,
+  "category": "anime",
+  "name": "水蓝晨星 · 蕾",
+  "enName": "Jp Azure Maid",
+  "roleTag": "日漫 · Re:0",
+  "tagline": "如果觉得累了，从零开始一步步巩固也没关系！",
+  "recommendedSkin": "jp-rezero-rem",
+  "symbol": "💙",
+  "auraA": "rgba(14,165,233,0.30)",
+  "auraB": "rgba(14,165,233,0.16)",
+  "orbit": "#0EA5E9",
+  "orbitDark": "#0EA5E9",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "harp-jp-azure-maid",
+    "waveform": "triangle",
+    "baseHz": 508.35,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.22,
+    "filterFreq": 2900,
+    "glide": 0.03,
+    "tempoMs": 88
+  },
+  "lines": {
+    "greetings": [
+      "如果觉得累了，从零开始一步步巩固也没关系！",
+      "水蓝晨星 · 蕾 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 水蓝晨星 · 蕾 干嘛呀，快去刷新一轮连击！",
+      "如果觉得累了，从零开始一步步巩固也没关系！"
+    ],
+    "study": [
+      "水蓝晨星 · 蕾 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "如果觉得累了，从零开始一步步巩固也没关系！"
+    ],
+    "celebrate": [
+      "全章通关！水蓝晨星 · 蕾 为你点亮满绩星章！"
+    ]
+  }
+}

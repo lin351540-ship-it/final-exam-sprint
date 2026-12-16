@@ -31,5 +31,27 @@
     "celebrate": [
       "全部考点同步完成。你已经完全准备好了。"
     ]
+  },
+  "sourceType": "oss-community",
+  "license": "MIT",
+  "attribution": "Repo v7.1 original stylized anime archetype sprite",
+  "originNote": "仓内原创二次元风格致敬立绘，非第三方商业版权原图",
+  "sourceRef": "assets/pets/LICENSES.md#anime-archetypes",
+  "verified": true,
+  "audioProfile": {
+    "preset": "mecha-chime",
+    "waveform": "sine",
+    "baseHz": 493.88,
+    "scale": [
+      0,
+      5,
+      7,
+      12
+    ],
+    "harmRatio": 2.756,
+    "harmMix": 0.26,
+    "filterFreq": 3200,
+    "glide": 0.01,
+    "tempoMs": 75
   }
 }

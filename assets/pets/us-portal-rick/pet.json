@@ -1,0 +1,58 @@
+{
+  "id": "us-portal-rick",
+  "order": 222,
+  "category": "us_tv",
+  "name": "传送门科学 · 瑞",
+  "enName": "Us Portal Rick",
+  "roleTag": "美漫 · 瑞克和莫蒂",
+  "tagline": "Wubba Lubba 刷题时间！跨维度秒懂原理！",
+  "recommendedSkin": "us-rick-morty",
+  "symbol": "🌀",
+  "auraA": "rgba(22,163,74,0.30)",
+  "auraB": "rgba(22,163,74,0.16)",
+  "orbit": "#16A34A",
+  "orbitDark": "#16A34A",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "cyber-us-portal-rick",
+    "waveform": "square",
+    "baseHz": 554.37,
+    "scale": [
+      0,
+      3,
+      5,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.5,
+    "harmMix": 0.26,
+    "filterFreq": 3400,
+    "glide": 0.015,
+    "tempoMs": 62
+  },
+  "lines": {
+    "greetings": [
+      "Wubba Lubba 刷题时间！跨维度秒懂原理！",
+      "传送门科学 · 瑞 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 传送门科学 · 瑞 干嘛呀，快去刷新一轮连击！",
+      "Wubba Lubba 刷题时间！跨维度秒懂原理！"
+    ],
+    "study": [
+      "传送门科学 · 瑞 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "Wubba Lubba 刷题时间！跨维度秒懂原理！"
+    ],
+    "celebrate": [
+      "全章通关！传送门科学 · 瑞 为你点亮满绩星章！"
+    ]
+  }
+}

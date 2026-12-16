@@ -39,5 +39,28 @@
       "汪汪大胜利！考场见真章，你绝对稳赢！"
     ]
   },
-  "category": "mascot"
+  "category": "mascot",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "Repo original companion mascot OC",
+  "originNote": "本仓库原创伴学吉祥物，随仓库以 MIT 协议开源发布",
+  "sourceRef": "assets/pets/LICENSES.md#original-mascots",
+  "verified": true,
+  "audioProfile": {
+    "preset": "rocket-arcade",
+    "waveform": "square",
+    "baseHz": 587.33,
+    "scale": [
+      0,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.3,
+    "filterFreq": 3100,
+    "glide": 0.045,
+    "tempoMs": 64
+  }
 }

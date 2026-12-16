@@ -31,5 +31,29 @@
     "celebrate": [
       "全网同步完成！这科已经 100% 写入你的长期记忆芯片。"
     ]
+  },
+  "sourceType": "oss-community",
+  "license": "MIT",
+  "attribution": "Repo v7.1 original stylized anime archetype sprite",
+  "originNote": "仓内原创二次元风格致敬立绘，非第三方商业版权原图",
+  "sourceRef": "assets/pets/LICENSES.md#anime-archetypes",
+  "verified": true,
+  "audioProfile": {
+    "preset": "cyber-fm",
+    "waveform": "sawtooth",
+    "baseHz": 440.0,
+    "scale": [
+      0,
+      3,
+      6,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.5,
+    "harmMix": 0.36,
+    "filterFreq": 2900,
+    "glide": 0.05,
+    "tempoMs": 65
   }
 }

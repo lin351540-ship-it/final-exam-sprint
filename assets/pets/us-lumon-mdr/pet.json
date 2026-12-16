@@ -1,0 +1,58 @@
+{
+  "id": "us-lumon-mdr",
+  "order": 219,
+  "category": "us_tv",
+  "name": "切割精算员 · 马克",
+  "enName": "Us Lumon Mdr",
+  "roleTag": "美剧 · 人生切割术",
+  "tagline": "请平等地对待每一道考点，完成本季 KPI！",
+  "recommendedSkin": "us-severance-lumon",
+  "symbol": "🖥",
+  "auraA": "rgba(15,118,110,0.30)",
+  "auraB": "rgba(15,118,110,0.16)",
+  "orbit": "#0F766E",
+  "orbitDark": "#0F766E",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "glass-us-lumon-mdr",
+    "waveform": "sine",
+    "baseHz": 587.33,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 2.5,
+    "harmMix": 0.2,
+    "filterFreq": 3300,
+    "glide": 0.012,
+    "tempoMs": 74
+  },
+  "lines": {
+    "greetings": [
+      "请平等地对待每一道考点，完成本季 KPI！",
+      "切割精算员 · 马克 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 切割精算员 · 马克 干嘛呀，快去刷新一轮连击！",
+      "请平等地对待每一道考点，完成本季 KPI！"
+    ],
+    "study": [
+      "切割精算员 · 马克 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "请平等地对待每一道考点，完成本季 KPI！"
+    ],
+    "celebrate": [
+      "全章通关！切割精算员 · 马克 为你点亮满绩星章！"
+    ]
+  }
+}

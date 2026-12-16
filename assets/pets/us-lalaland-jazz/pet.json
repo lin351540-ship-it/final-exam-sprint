@@ -1,0 +1,59 @@
+{
+  "id": "us-lalaland-jazz",
+  "order": 265,
+  "category": "us_tv",
+  "name": "星夜舞者 · 米",
+  "enName": "Us Lalaland Jazz",
+  "roleTag": "电影 · 爱乐之城",
+  "tagline": "敬所有熬夜复习的梦想家，星光不负赶路人！",
+  "recommendedSkin": "us-lalaland-star",
+  "symbol": "🌟",
+  "auraA": "rgba(79,70,229,0.30)",
+  "auraB": "rgba(79,70,229,0.16)",
+  "orbit": "#4F46E5",
+  "orbitDark": "#4F46E5",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "jazz-us-lalaland-jazz",
+    "waveform": "sine",
+    "baseHz": 277.18,
+    "scale": [
+      0,
+      3,
+      5,
+      6,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.22,
+    "filterFreq": 1800,
+    "glide": 0.04,
+    "tempoMs": 90
+  },
+  "lines": {
+    "greetings": [
+      "敬所有熬夜复习的梦想家，星光不负赶路人！",
+      "星夜舞者 · 米 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 星夜舞者 · 米 干嘛呀，快去刷新一轮连击！",
+      "敬所有熬夜复习的梦想家，星光不负赶路人！"
+    ],
+    "study": [
+      "星夜舞者 · 米 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "敬所有熬夜复习的梦想家，星光不负赶路人！"
+    ],
+    "celebrate": [
+      "全章通关！星夜舞者 · 米 为你点亮满绩星章！"
+    ]
+  }
+}

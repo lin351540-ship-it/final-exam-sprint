@@ -1,0 +1,58 @@
+{
+  "id": "us-chicago-chef",
+  "order": 233,
+  "category": "us_tv",
+  "name": "星级主厨 · 熊",
+  "enName": "Us Chicago Chef",
+  "roleTag": "美剧 · 熊家餐馆",
+  "tagline": "Yes, Chef! 每一秒复习都要讲究精准与节奏！",
+  "recommendedSkin": "us-thebear-chicago",
+  "symbol": "🍳",
+  "auraA": "rgba(29,78,216,0.30)",
+  "auraB": "rgba(29,78,216,0.16)",
+  "orbit": "#1D4ED8",
+  "orbitDark": "#1D4ED8",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "glass-us-chicago-chef",
+    "waveform": "sine",
+    "baseHz": 554.37,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 2.5,
+    "harmMix": 0.2,
+    "filterFreq": 3300,
+    "glide": 0.012,
+    "tempoMs": 74
+  },
+  "lines": {
+    "greetings": [
+      "Yes, Chef! 每一秒复习都要讲究精准与节奏！",
+      "星级主厨 · 熊 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 星级主厨 · 熊 干嘛呀，快去刷新一轮连击！",
+      "Yes, Chef! 每一秒复习都要讲究精准与节奏！"
+    ],
+    "study": [
+      "星级主厨 · 熊 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "Yes, Chef! 每一秒复习都要讲究精准与节奏！"
+    ],
+    "celebrate": [
+      "全章通关！星级主厨 · 熊 为你点亮满绩星章！"
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "cn-fontaine-opera",
+  "order": 293,
+  "category": "donghua",
+  "name": "蔚蓝歌剧神 · 枫",
+  "enName": "Cn Fontaine Opera",
+  "roleTag": "国风幻想 · 枫丹",
+  "tagline": "让考场变成你的华丽歌剧院，开演吧！",
+  "recommendedSkin": "cn-genshin-fontaine",
+  "symbol": "🎭",
+  "auraA": "rgba(29,78,216,0.30)",
+  "auraB": "rgba(29,78,216,0.16)",
+  "orbit": "#1D4ED8",
+  "orbitDark": "#1D4ED8",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "harp-cn-fontaine-opera",
+    "waveform": "triangle",
+    "baseHz": 508.35,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.22,
+    "filterFreq": 2900,
+    "glide": 0.03,
+    "tempoMs": 88
+  },
+  "lines": {
+    "greetings": [
+      "让考场变成你的华丽歌剧院，开演吧！",
+      "蔚蓝歌剧神 · 枫 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 蔚蓝歌剧神 · 枫 干嘛呀，快去刷新一轮连击！",
+      "让考场变成你的华丽歌剧院，开演吧！"
+    ],
+    "study": [
+      "蔚蓝歌剧神 · 枫 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "让考场变成你的华丽歌剧院，开演吧！"
+    ],
+    "celebrate": [
+      "全章通关！蔚蓝歌剧神 · 枫 为你点亮满绩星章！"
+    ]
+  }
+}

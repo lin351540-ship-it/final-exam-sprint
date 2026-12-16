@@ -338,6 +338,11 @@ function createNoiseBuffer(ctx, kind) {
   return buf;
 }
 function startAmbientAudio() {
+  if (window.__QIMO_AUDIO__?.isMuted?.()) {
+    if (typeof notice==='function') notice('全局静音已开启，请先解除静音再开启伴学白噪音。');
+    paintAmbientUI();
+    return;
+  }
   try {
     ambCtx=ambCtx||new (window.AudioContext||window.webkitAudioContext)();
     if (ambCtx.state==='suspended') ambCtx.resume().catch(()=>{});
@@ -362,6 +367,9 @@ function stopAmbientAudio() {
   ambRunning=false;
   if (ambNodes&&ambCtx) {
     for (const g of Object.values(ambNodes)) g.gain.setTargetAtTime(0,ambCtx.currentTime,0.08);
+  }
+  if (ambCtx&&ambCtx.state==='running'&&window.__QIMO_AUDIO__?.isMuted?.()) {
+    ambCtx.suspend().catch(()=>{});
   }
   paintAmbientUI();
 }
@@ -489,6 +497,7 @@ function formatTimer(ms) {
   return String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0');
 }
 function playTimerTone() {
+  if (window.__QIMO_AUDIO__?.isMuted?.()) return;
   if (!preference('timerSound')||timerAudio?.state!=='running') return;
   for (const [delay,pitch] of [[0,523.25],[.22,659.25]]) {
     const start=timerAudio.currentTime+delay;
@@ -538,7 +547,7 @@ function tickTimer(now=Date.now()) {
 }
 function resetTimer(phase=timerPhase) {mockTimerIds=null;timerDeadline=0;timerRemaining=null;pomoCelebrateUntil=0;timerPhase=phase;tickTimer();}
 function unlockTimerTone() {
-  if (!preference('timerSound')) return;
+  if (!preference('timerSound')||window.__QIMO_AUDIO__?.isMuted?.()) return;
   try {
     timerAudio??=new AudioContext();
     if (timerAudio.state==='suspended') timerAudio.resume().catch(()=>{});
@@ -653,6 +662,14 @@ function initStudyTools() {
   };
   themeMedia.addEventListener('change',()=>{if(preference('theme')==='system') updateTheme();});
   document.addEventListener('visibilitychange',()=>{if(!document.hidden){tickTimer();timerStats();}});
+  window.addEventListener('qimo:audio-mute-changed',(ev)=>{
+    const muted=Boolean(ev?.detail?.muted??window.__QIMO_AUDIO__?.isMuted?.());
+    if (muted) {
+      if (ambRunning) stopAmbientAudio();
+      else if (ambCtx&&ambCtx.state==='running') ambCtx.suspend().catch(()=>{});
+      if (timerAudio&&timerAudio.state==='running') timerAudio.suspend().catch(()=>{});
+    }
+  });
   setInterval(()=>{if(timerDeadline||pomoCelebrateUntil) tickTimer();},250);
   paintPreferences();
 }

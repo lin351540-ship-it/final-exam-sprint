@@ -1,0 +1,59 @@
+{
+  "id": "oss-gruvbox-craft",
+  "order": 317,
+  "category": "mascot",
+  "name": "暖棕键帽匠 · 暖",
+  "enName": "Oss Gruvbox Craft",
+  "roleTag": "开源名作 · Gruvbox",
+  "tagline": "复古暖棕书桌感，越读越沉得下心来。",
+  "recommendedSkin": "oss-gruvbox-warm",
+  "symbol": "⌨",
+  "auraA": "rgba(215,153,33,0.30)",
+  "auraB": "rgba(215,153,33,0.16)",
+  "orbit": "#D79921",
+  "orbitDark": "#D79921",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "jazz-oss-gruvbox-craft",
+    "waveform": "sine",
+    "baseHz": 311.12,
+    "scale": [
+      0,
+      3,
+      5,
+      6,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.22,
+    "filterFreq": 1800,
+    "glide": 0.04,
+    "tempoMs": 90
+  },
+  "lines": {
+    "greetings": [
+      "复古暖棕书桌感，越读越沉得下心来。",
+      "暖棕键帽匠 · 暖 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 暖棕键帽匠 · 暖 干嘛呀，快去刷新一轮连击！",
+      "复古暖棕书桌感，越读越沉得下心来。"
+    ],
+    "study": [
+      "暖棕键帽匠 · 暖 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "复古暖棕书桌感，越读越沉得下心来。"
+    ],
+    "celebrate": [
+      "全章通关！暖棕键帽匠 · 暖 为你点亮满绩星章！"
+    ]
+  }
+}

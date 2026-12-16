@@ -1,0 +1,58 @@
+{
+  "id": "jp-witch-courier",
+  "order": 149,
+  "category": "anime",
+  "name": "红结魔女 · 琪",
+  "enName": "Jp Witch Courier",
+  "roleTag": "日漫 · 魔女宅急便",
+  "tagline": "骑上扫帚把知识快递准时送进大脑！",
+  "recommendedSkin": "jp-ghibli-kiki",
+  "symbol": "🧹",
+  "auraA": "rgba(220,38,38,0.30)",
+  "auraB": "rgba(220,38,38,0.16)",
+  "orbit": "#DC2626",
+  "orbitDark": "#DC2626",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "harp-jp-witch-courier",
+    "waveform": "triangle",
+    "baseHz": 508.35,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.22,
+    "filterFreq": 2900,
+    "glide": 0.03,
+    "tempoMs": 88
+  },
+  "lines": {
+    "greetings": [
+      "骑上扫帚把知识快递准时送进大脑！",
+      "红结魔女 · 琪 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 红结魔女 · 琪 干嘛呀，快去刷新一轮连击！",
+      "骑上扫帚把知识快递准时送进大脑！"
+    ],
+    "study": [
+      "红结魔女 · 琪 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "骑上扫帚把知识快递准时送进大脑！"
+    ],
+    "celebrate": [
+      "全章通关！红结魔女 · 琪 为你点亮满绩星章！"
+    ]
+  }
+}

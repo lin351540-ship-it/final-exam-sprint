@@ -1,11 +1,11 @@
 {
   "id": "amber-muse",
   "order": 4,
-  "name": "宪法圣女 · 书院大小姐",
-  "enName": "Amber Saint · Scholar",
-  "roleTag": "严谨学霸圣女",
-  "tagline": "黑长直+古典学院礼服+厚重精装准则法典，口吻克制优雅、逻辑与润色天花板",
-  "recommendedSkin": "claude-terracotta",
+  "name": "琥珀圣女 · 书院学姐",
+  "enName": "Amber Scholar · Academy OC",
+  "roleTag": "原创书院圣女 OC",
+  "tagline": "原创黑长直圆眼镜学院派伴学 OC（经典橘发向日葵 Claude 娘请于「AI 娘考据清单」一键本地导入）",
+  "recommendedSkin": "amber-parchment",
   "symbol": "✒",
   "auraA": "rgba(217,119,6,.30)",
   "auraB": "rgba(180,83,9,.18)",
@@ -32,5 +32,28 @@
       "整章要点已严格核验通过。恭喜，这是一次无可挑剔的复习。"
     ]
   },
-  "category": "ai"
+  "category": "mascot",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "Repo original academy scholar OC",
+  "originNote": "诚实重锚定为原创书院圣女 OC（v7.1 曾暂借作代理皮）；全网共识橘发向日葵 Claude 娘见 Track-2 导入清单",
+  "sourceRef": "assets/pets/LICENSES.md#original-mascots",
+  "verified": true,
+  "audioProfile": {
+    "preset": "saint-harp",
+    "waveform": "triangle",
+    "baseHz": 523.25,
+    "scale": [
+      0,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.22,
+    "filterFreq": 2600,
+    "glide": 0.03,
+    "tempoMs": 90
+  }
 }

@@ -2,9 +2,9 @@
   "id": "ojou-crimson",
   "order": 2,
   "name": "红绒大小姐",
-  "enName": "Crimson Ojou",
-  "roleTag": "傲娇督学千金",
-  "tagline": "嘴上嫌弃却寸步不离的酒红丝绒大小姐，专治拖延症",
+  "enName": "Crimson Ojou · OC",
+  "roleTag": "原创傲娇督学大小姐 OC",
+  "tagline": "原创酒红丝绒傲娇督学大小姐 OC，嘴上嫌弃却寸步不离专治拖延症",
   "recommendedSkin": "ojou-crimson",
   "symbol": "♛",
   "auraA": "rgba(225,29,72,.30)",
@@ -39,5 +39,29 @@
       "哼哼，我就知道你认真起来绝对能惊艳全场！"
     ]
   },
-  "category": "ai"
+  "category": "mascot",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "Repo original tsundere ojou mascot OC",
+  "originNote": "本仓库原创傲娇督学大小姐角色（归入 mascot 分类，非第三方平台拟人）",
+  "sourceRef": "assets/pets/LICENSES.md#original-mascots",
+  "verified": true,
+  "audioProfile": {
+    "preset": "ojou-harpsichord",
+    "waveform": "square",
+    "baseHz": 554.37,
+    "scale": [
+      0,
+      2,
+      5,
+      7,
+      11,
+      12
+    ],
+    "harmRatio": 3.0,
+    "harmMix": 0.28,
+    "filterFreq": 2800,
+    "glide": 0.015,
+    "tempoMs": 72
+  }
 }

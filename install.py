@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Universal cross-agent installer for Final Exam Sprint Skill (v7.0).
+"""Universal cross-agent installer for Final Exam Sprint Skill (v7.2.0).
 
 Supports Claude Code, OpenAI Codex, Antigravity, Cursor, Windsurf, Hermes, OpenClaw, and TeleAgent.
 Pure Python 3.10+ standard library — zero external dependencies.
@@ -8,6 +8,7 @@ Pure Python 3.10+ standard library — zero external dependencies.
 from __future__ import annotations
 
 import argparse
+import json
 from pathlib import Path
 import shutil
 import sys
@@ -96,7 +97,15 @@ def uninstall_from(dest_root: Path) -> bool:
 def check_environment(home: Path | None = None) -> dict:
     py_ok = sys.version_info >= (3, 10)
     apk_template = (REPO_ROOT / "android" / "base-shell.apk").is_file()
-    skins_ok = (REPO_ROOT / "assets" / "skins" / "skins_registry.json").is_file()
+    skins_file = REPO_ROOT / "assets" / "skins" / "skins_registry.json"
+    skins_ok = skins_file.is_file()
+    skins_count = 0
+    if skins_ok:
+        try:
+            raw_skins = json.loads(skins_file.read_text(encoding="utf-8-sig"))
+            skins_count = len(raw_skins.get("skins", [])) if isinstance(raw_skins, dict) else 0
+        except (OSError, ValueError):
+            skins_count = 0
     pets_dir = REPO_ROOT / "assets" / "pets"
     pet_count = sum(1 for p in pets_dir.iterdir() if p.is_dir() and (p / "pet.json").is_file()) if pets_dir.is_dir() else 0
     agents = default_agent_dirs(home)
@@ -106,6 +115,7 @@ def check_environment(home: Path | None = None) -> dict:
         "python_ok": py_ok,
         "zero_sdk_apk_ready": apk_template,
         "skins_registry_ready": skins_ok,
+        "skins_count": skins_count,
         "pet_packs": pet_count,
         "installed_agents": installed,
     }
@@ -116,7 +126,7 @@ def main(argv: list[str] | None = None) -> int:
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     agents = default_agent_dirs()
     parser = argparse.ArgumentParser(
-        description="Install Final Exam Sprint Universal Agent Skill (v7.0) into any AI Agent."
+        description="Install Final Exam Sprint Universal Agent Skill (v7.2.0) into any AI Agent."
     )
     parser.add_argument(
         "--agent",
@@ -141,10 +151,10 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.check:
         info = check_environment()
-        print("Final Exam Sprint Universal Skill v7.0 — Environment Check")
+        print("Final Exam Sprint Universal Skill v7.2.0 — Environment Check")
         print(f"  Python        : {info['python_version']} ({'OK' if info['python_ok'] else 'NEED >=3.10'})")
         print(f"  Zero-SDK APK  : {'READY' if info['zero_sdk_apk_ready'] else 'MISSING android/base-shell.apk'}")
-        print(f"  Skins Registry: {'READY' if info['skins_registry_ready'] else 'MISSING'}")
+        print(f"  Skins Registry: {'READY' if info['skins_registry_ready'] else 'MISSING'} ({info['skins_count']} skins)")
         print(f"  Pet Packs     : {info['pet_packs']} installed in repo")
         print("  Agent Status  :")
         for name, present in info["installed_agents"].items():

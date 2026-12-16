@@ -1,0 +1,59 @@
+{
+  "id": "ai-gothic-blonde",
+  "order": 248,
+  "category": "ai",
+  "name": "哥特金发娘 · 夜",
+  "enName": "Ai Gothic Blonde",
+  "roleTag": "AI 宇宙 · 考据致敬",
+  "tagline": "别怕犀利点评，我帮你把最容易踩的坑全挖出来！",
+  "recommendedSkin": "grok-obsidian",
+  "symbol": "🦇",
+  "auraA": "rgba(79,70,229,0.30)",
+  "auraB": "rgba(79,70,229,0.16)",
+  "orbit": "#4F46E5",
+  "orbitDark": "#4F46E5",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "gothic-ai-gothic-blonde",
+    "waveform": "sawtooth",
+    "baseHz": 277.19,
+    "scale": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      8,
+      11
+    ],
+    "harmRatio": 1.5,
+    "harmMix": 0.3,
+    "filterFreq": 2000,
+    "glide": 0.02,
+    "tempoMs": 78
+  },
+  "lines": {
+    "greetings": [
+      "别怕犀利点评，我帮你把最容易踩的坑全挖出来！",
+      "哥特金发娘 · 夜 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 哥特金发娘 · 夜 干嘛呀，快去刷新一轮连击！",
+      "别怕犀利点评，我帮你把最容易踩的坑全挖出来！"
+    ],
+    "study": [
+      "哥特金发娘 · 夜 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "别怕犀利点评，我帮你把最容易踩的坑全挖出来！"
+    ],
+    "celebrate": [
+      "全章通关！哥特金发娘 · 夜 为你点亮满绩星章！"
+    ]
+  }
+}

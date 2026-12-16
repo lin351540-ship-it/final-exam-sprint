@@ -1,0 +1,57 @@
+{
+  "id": "cn-calabash-hero",
+  "order": 300,
+  "category": "donghua",
+  "name": "葫芦七侠 · 娃",
+  "enName": "Cn Calabash Hero",
+  "roleTag": "国漫 · 葫芦兄弟",
+  "tagline": "金刚不坏记忆力！错题妖精统统收进葫芦！",
+  "recommendedSkin": "cn-calabash-bros",
+  "symbol": "🏮",
+  "auraA": "rgba(220,38,38,0.30)",
+  "auraB": "rgba(220,38,38,0.16)",
+  "orbit": "#DC2626",
+  "orbitDark": "#DC2626",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "arcade-cn-calabash-hero",
+    "waveform": "square",
+    "baseHz": 570.61,
+    "scale": [
+      0,
+      4,
+      7,
+      11,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.28,
+    "filterFreq": 3500,
+    "glide": 0.01,
+    "tempoMs": 58
+  },
+  "lines": {
+    "greetings": [
+      "金刚不坏记忆力！错题妖精统统收进葫芦！",
+      "葫芦七侠 · 娃 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 葫芦七侠 · 娃 干嘛呀，快去刷新一轮连击！",
+      "金刚不坏记忆力！错题妖精统统收进葫芦！"
+    ],
+    "study": [
+      "葫芦七侠 · 娃 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "金刚不坏记忆力！错题妖精统统收进葫芦！"
+    ],
+    "celebrate": [
+      "全章通关！葫芦七侠 · 娃 为你点亮满绩星章！"
+    ]
+  }
+}

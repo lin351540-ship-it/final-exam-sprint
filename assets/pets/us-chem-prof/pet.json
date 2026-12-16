@@ -1,0 +1,59 @@
+{
+  "id": "us-chem-prof",
+  "order": 216,
+  "category": "us_tv",
+  "name": "化学大师 · 怀",
+  "enName": "Us Chem Prof",
+  "roleTag": "美剧 · 绝命毒师",
+  "tagline": "纯度 99.1% 的高密度考点，一条不掺水！",
+  "recommendedSkin": "us-breaking-bad",
+  "symbol": "🧪",
+  "auraA": "rgba(21,128,61,0.30)",
+  "auraB": "rgba(21,128,61,0.16)",
+  "orbit": "#15803D",
+  "orbitDark": "#15803D",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "jazz-us-chem-prof",
+    "waveform": "sine",
+    "baseHz": 311.12,
+    "scale": [
+      0,
+      3,
+      5,
+      6,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.22,
+    "filterFreq": 1800,
+    "glide": 0.04,
+    "tempoMs": 90
+  },
+  "lines": {
+    "greetings": [
+      "纯度 99.1% 的高密度考点，一条不掺水！",
+      "化学大师 · 怀 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 化学大师 · 怀 干嘛呀，快去刷新一轮连击！",
+      "纯度 99.1% 的高密度考点，一条不掺水！"
+    ],
+    "study": [
+      "化学大师 · 怀 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "纯度 99.1% 的高密度考点，一条不掺水！"
+    ],
+    "celebrate": [
+      "全章通关！化学大师 · 怀 为你点亮满绩星章！"
+    ]
+  }
+}

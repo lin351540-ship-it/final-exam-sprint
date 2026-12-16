@@ -1,0 +1,58 @@
+{
+  "id": "cn-qin-sword",
+  "order": 193,
+  "category": "donghua",
+  "name": "百步飞剑 · 渊",
+  "enName": "Cn Qin Sword",
+  "roleTag": "国漫 · 秦时明月",
+  "tagline": "剑出无回，精准命中名词解释每一个关键词。",
+  "recommendedSkin": "cn-qinshi-moon",
+  "symbol": "🗡",
+  "auraA": "rgba(15,118,110,0.30)",
+  "auraB": "rgba(15,118,110,0.16)",
+  "orbit": "#0F766E",
+  "orbitDark": "#0F766E",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "sword-cn-qin-sword",
+    "waveform": "triangle",
+    "baseHz": 320.25,
+    "scale": [
+      0,
+      2,
+      5,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.2,
+    "harmMix": 0.26,
+    "filterFreq": 2500,
+    "glide": 0.018,
+    "tempoMs": 72
+  },
+  "lines": {
+    "greetings": [
+      "剑出无回，精准命中名词解释每一个关键词。",
+      "百步飞剑 · 渊 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 百步飞剑 · 渊 干嘛呀，快去刷新一轮连击！",
+      "剑出无回，精准命中名词解释每一个关键词。"
+    ],
+    "study": [
+      "百步飞剑 · 渊 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "剑出无回，精准命中名词解释每一个关键词。"
+    ],
+    "celebrate": [
+      "全章通关！百步飞剑 · 渊 为你点亮满绩星章！"
+    ]
+  }
+}

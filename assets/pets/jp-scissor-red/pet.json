@@ -1,0 +1,59 @@
+{
+  "id": "jp-scissor-red",
+  "order": 279,
+  "category": "anime",
+  "name": "鲜血双剪 · 缠",
+  "enName": "Jp Scissor Red",
+  "roleTag": "日漫 · 双斩少女",
+  "tagline": "人衣一体专注拉满，剪断一切知识盲区！",
+  "recommendedSkin": "jp-killlakill-senketsu",
+  "symbol": "✂",
+  "auraA": "rgba(220,38,38,0.30)",
+  "auraB": "rgba(220,38,38,0.16)",
+  "orbit": "#DC2626",
+  "orbitDark": "#DC2626",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "rock-jp-scissor-red",
+    "waveform": "sawtooth",
+    "baseHz": 359.46,
+    "scale": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      9,
+      10
+    ],
+    "harmRatio": 1.5,
+    "harmMix": 0.31,
+    "filterFreq": 2400,
+    "glide": 0.022,
+    "tempoMs": 68
+  },
+  "lines": {
+    "greetings": [
+      "人衣一体专注拉满，剪断一切知识盲区！",
+      "鲜血双剪 · 缠 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 鲜血双剪 · 缠 干嘛呀，快去刷新一轮连击！",
+      "人衣一体专注拉满，剪断一切知识盲区！"
+    ],
+    "study": [
+      "鲜血双剪 · 缠 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "人衣一体专注拉满，剪断一切知识盲区！"
+    ],
+    "celebrate": [
+      "全章通关！鲜血双剪 · 缠 为你点亮满绩星章！"
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "us-nevermore-wed",
+  "order": 232,
+  "category": "us_tv",
+  "name": "奈弗莫尔 · 三",
+  "enName": "Us Nevermore Wed",
+  "roleTag": "美剧 · 星期三",
+  "tagline": "我对平庸过敏。把错题全部冷酷清理掉吧。",
+  "recommendedSkin": "us-wednesday-nevermore",
+  "symbol": "🕷",
+  "auraA": "rgba(109,40,217,0.30)",
+  "auraB": "rgba(109,40,217,0.16)",
+  "orbit": "#6D28D9",
+  "orbitDark": "#6D28D9",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "gothic-us-nevermore-wed",
+    "waveform": "sawtooth",
+    "baseHz": 277.19,
+    "scale": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      8,
+      11
+    ],
+    "harmRatio": 1.5,
+    "harmMix": 0.3,
+    "filterFreq": 2000,
+    "glide": 0.02,
+    "tempoMs": 78
+  },
+  "lines": {
+    "greetings": [
+      "我对平庸过敏。把错题全部冷酷清理掉吧。",
+      "奈弗莫尔 · 三 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 奈弗莫尔 · 三 干嘛呀，快去刷新一轮连击！",
+      "我对平庸过敏。把错题全部冷酷清理掉吧。"
+    ],
+    "study": [
+      "奈弗莫尔 · 三 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "我对平庸过敏。把错题全部冷酷清理掉吧。"
+    ],
+    "celebrate": [
+      "全章通关！奈弗莫尔 · 三 为你点亮满绩星章！"
+    ]
+  }
+}

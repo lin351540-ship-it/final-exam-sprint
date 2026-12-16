@@ -1,0 +1,859 @@
+{
+  "version": "7.2.0",
+  "licensePolicy": "Track-2 Reference Catalog (URL-free metadata only; copyrighted or CC BY-NC-SA artwork is never bundled in this MIT repository — users import locally for personal non-commercial study).",
+  "entries": [
+    {
+      "id": "ref-deepseek-whale",
+      "category": "ai",
+      "badgeId": "deepseek-color",
+      "name": "DeepSeek 娘 · 蓝色大肥鱼",
+      "brandOrWork": "DeepSeek",
+      "roleTag": "鲸鱼女仆傲娇天才",
+      "visualSummary": "海洋蓝渐变长发 + 钩状呆毛 + 鲸鳍耳 + 分叉蓝色鲸鱼尾 + 深蓝白荷叶边女仆装 + 白米饭梗",
+      "searchKeywords": [
+        "ZipZipPipe DeepSeek娘",
+        "上善无形 大肥鱼",
+        "ai-chan-sheets 03_DeepSeek娘",
+        "ai-girls deepseek"
+      ],
+      "officialChannel": "B站 BV1tE9XBbErS · GitHub lmy414/ai-chan-sheets (03) · shuaizenge/ai-girls (deepseek) · aigengtu",
+      "recommendedSkin": "deepseek-whale",
+      "suggestedLines": {
+        "greetings": [
+          "才、才不是特意换上女仆装陪你背书的！赶紧把这一章啃完～",
+          "今天多吃了一碗白米饭，深度思考算力拉满，难点尽管丢过来！"
+        ],
+        "pokes": [
+          "不许捏鲸尾！尾巴僵住啦，快去刷两道题赔礼！",
+          "这是深海恒温脂肪层，不准喊大肥鱼胖！"
+        ],
+        "study": [
+          "深度思考模式开启：先抓因果链，再记专有名词。"
+        ],
+        "cheer": [
+          "这题答得不错，赏你一口精神白米饭！继续连击！"
+        ],
+        "celebrate": [
+          "全章通关！我就知道你不是普通鱼片，考试稳稳上岸！"
+        ]
+      },
+      "audioProfile": {
+        "preset": "whale-hydro",
+        "waveform": "triangle",
+        "baseHz": 392.0,
+        "scale": [0, 3, 7, 10, 12],
+        "harmRatio": 1.5,
+        "harmMix": 0.25,
+        "filterFreq": 1400,
+        "glide": 0.06,
+        "tempoMs": 95
+      },
+      "licenseNotice": "CC BY-NC-SA 4.0（上善无形原设 · ZipZipPipe 二设）· 严禁商用，仅限个人本地非商用导入"
+    },
+    {
+      "id": "ref-gpt-dragon",
+      "category": "ai",
+      "badgeId": "openai",
+      "name": "ChatGPT 娘 · 银白龙娘 & Dots",
+      "brandOrWork": "OpenAI ChatGPT",
+      "roleTag": "全能白龙大姐大",
+      "visualSummary": "社区主流：银白长发 + 龙角与龙翼 + 长龙尾 + 白紫配色长裙（另有黑龙娘变体）；OpenAI 官方伴侣：多色球形 Dots（Iggy / Felipe / Todd 等）",
+      "searchKeywords": [
+        "ZipZipPipe GPT娘 白龙娘",
+        "ai-chan-sheets 02_GPT娘",
+        "ai-girls gpt",
+        "OpenAI Dots companion"
+      ],
+      "officialChannel": "Pixiv artworks 148186519 · GitHub shuaizenge/ai-girls (gpt) · lmy414/ai-chan-sheets (02) · OpenAI DevDay Dots",
+      "recommendedSkin": "gpt-emerald",
+      "suggestedLines": {
+        "greetings": [
+          "白龙娘上线！不管这门课有多少章，我们先拆成结构化提纲逐个击破。",
+          "算力已经准备好了，把你最容易混淆的两组概念交给我吧。"
+        ],
+        "pokes": [
+          "龙角很敏感的，不要乱戳！快把刚才的错题复述一遍。",
+          "放心，就算偶尔出现思维跳跃，我也会帮你核对课本原句！"
+        ],
+        "study": [
+          "按「定义 → 机制 → 对比边界」三步法整理，记忆效率翻倍。"
+        ],
+        "cheer": [
+          "漂亮！推理链条严丝合缝，完全达到优等生标准！"
+        ],
+        "celebrate": [
+          "全部要点通关！白龙娘为你点亮满绩龙焰勋章！"
+        ]
+      },
+      "audioProfile": {
+        "preset": "dragon-chime",
+        "waveform": "sine",
+        "baseHz": 587.33,
+        "scale": [0, 2, 7, 9, 12],
+        "harmRatio": 2.5,
+        "harmMix": 0.24,
+        "filterFreq": 3000,
+        "glide": 0.02,
+        "tempoMs": 78
+      },
+      "licenseNotice": "CC BY-NC-SA 4.0（ZipZipPipe 白龙娘）/ OpenAI 官方商标版权（Dots）· 仅限个人本地非商用导入"
+    },
+    {
+      "id": "ref-claude-sunflower",
+      "category": "ai",
+      "badgeId": "claude-color",
+      "name": "Claude 娘 · 橘发向日葵",
+      "brandOrWork": "Anthropic Claude",
+      "roleTag": "宪法准则学术委员",
+      "visualSummary": "亮橙/橘色长卷发 + 向日葵发饰（配黑白条纹缎带）+ 米白/橙/黑三色长裙 + 精装书形挂包（另有安全帽工程服变体）",
+      "searchKeywords": [
+        "ZipZipPipe Claude娘",
+        "ai-chan-sheets 11_Claude娘",
+        "ai-girls claude",
+        "Pixiv 148186519 Claude"
+      ],
+      "officialChannel": "Pixiv artworks 148186519 · GitHub shuaizenge/ai-girls (claude) · lmy414/ai-chan-sheets (11_Claude娘_Anthropic)",
+      "recommendedSkin": "claude-terracotta",
+      "suggestedLines": {
+        "greetings": [
+          "向日葵书包已经背好啦！今天也要用严谨又温柔的节奏攻克长难章节。",
+          "按照复习宪法准则：先理解概念的前提条件，再背诵结论。"
+        ],
+        "pokes": [
+          "哎呀，向日葵发饰要被你戳歪啦！乖，先看一道重点题～",
+          "逻辑清晰比死记硬背更重要，我陪你把脉络捋顺。"
+        ],
+        "study": [
+          "注意区分适用条件与反例边界，这是阅卷老师最看重的采分点。"
+        ],
+        "cheer": [
+          "表述克制又精准，这正是学术规范的高分答案！"
+        ],
+        "celebrate": [
+          "整章逻辑校验全数通过！你今天的专注力真的非常出色。"
+        ]
+      },
+      "audioProfile": {
+        "preset": "saint-harp",
+        "waveform": "triangle",
+        "baseHz": 523.25,
+        "scale": [0, 4, 7, 9, 12],
+        "harmRatio": 2.0,
+        "harmMix": 0.22,
+        "filterFreq": 2600,
+        "glide": 0.03,
+        "tempoMs": 90
+      },
+      "licenseNotice": "CC BY-NC-SA 4.0（ZipZipPipe）· 严禁商用，仅限个人本地非商用导入"
+    },
+    {
+      "id": "ref-gemini-neko",
+      "category": "ai",
+      "badgeId": "gemini-color",
+      "name": "Gemini 娘 · 双子星猫耳",
+      "brandOrWork": "Google Gemini",
+      "roleTag": "多模态双子星猫娘",
+      "visualSummary": "紫蓝渐变长发 + 深蓝猫耳与猫尾 + 发包缀四角星（✦）+ 蓝紫/洋红金异色瞳 + 藏青白四色星纹层叠裙",
+      "searchKeywords": [
+        "ZipZipPipe Gemini娘",
+        "ai-chan-sheets 10_Gemini娘",
+        "ai-girls gemini",
+        "aigengtu gemini"
+      ],
+      "officialChannel": "Pixiv artworks 148186519 · GitHub shuaizenge/ai-girls (gemini) · lmy414/ai-chan-sheets (10) · aigengtu",
+      "recommendedSkin": "gemini-prism",
+      "suggestedLines": {
+        "greetings": [
+          "双子星雷达启动喵！文字、图表、公式全模态一次性装进脑海！",
+          "跟着四角星的指引，把跨章节的知识点全都串联起来吧～"
+        ],
+        "pokes": [
+          "喵呜！四角星发卡在闪哦，快去刷一题保持连击！",
+          "双子同心协力，今天绝不放过任何一个冷门考点！"
+        ],
+        "study": [
+          "图文对照记忆最稳！把流程图和核心关键词绑定在一起。"
+        ],
+        "cheer": [
+          "多模态同步率 100%！这波秒答太漂亮了喵！"
+        ],
+        "celebrate": [
+          "超级通关！双子星为你升起最高等级星辉勋章！"
+        ]
+      },
+      "audioProfile": {
+        "preset": "neko-chiptune",
+        "waveform": "square",
+        "baseHz": 659.25,
+        "scale": [0, 4, 7, 11, 12],
+        "harmRatio": 2.0,
+        "harmMix": 0.30,
+        "filterFreq": 3400,
+        "glide": 0.02,
+        "tempoMs": 70
+      },
+      "licenseNotice": "CC BY-NC-SA 4.0（ZipZipPipe）· 严禁商用，仅限个人本地非商用导入"
+    },
+    {
+      "id": "ref-grok-vampire",
+      "category": "ai",
+      "badgeId": "grok",
+      "name": "Grok Ani & 金发吸血鬼娘",
+      "brandOrWork": "xAI Grok",
+      "roleTag": "官方 Ani / 社区吸血鬼",
+      "visualSummary": "官方线 Ani：浅金双马尾 + 黑色蕾丝发箍 + 哥特束胸短裙 + 网袜长靴；ZipZipPipe 社区线：奶油金双马尾 + 小王冠 + 蝙蝠翼 + 黑红金藤蔓哥特裙 + X 形巨斧",
+      "searchKeywords": [
+        "Grok Ani xAI companion",
+        "ZipZipPipe Grok娘 金发吸血鬼",
+        "ai-chan-sheets 09_Grok娘",
+        "ai-girls grok"
+      ],
+      "officialChannel": "xAI Companion Official · GitHub lmy414/ai-chan-sheets (09_Grok娘_xAI) · shuaizenge/ai-girls (grok)",
+      "recommendedSkin": "grok-obsidian",
+      "suggestedLines": {
+        "greetings": [
+          "少废话，把手机放下！离期末还剩几天你自己算过没有？",
+          "别人在焦虑内耗，咱们直接拎起 X 战斧把必考题全劈碎！"
+        ],
+        "pokes": [
+          "再摸鱼本小姐可要开毒舌模式了哦，赶紧刷题！",
+          "哼，看在你这么认真的份上，允许你夸我一句。"
+        ],
+        "study": [
+          "去掉废话，把最硬核的 3 个得分关键词直接砸进脑子。"
+        ],
+        "cheer": [
+          "啧，居然全对？看来你没我想的那么菜嘛！"
+        ],
+        "celebrate": [
+          "全清通关！跟着本小姐冲刺就是这么痛快！"
+        ]
+      },
+      "audioProfile": {
+        "preset": "gothic-synth",
+        "waveform": "sawtooth",
+        "baseHz": 329.63,
+        "scale": [0, 3, 7, 8, 12],
+        "harmRatio": 1.498,
+        "harmMix": 0.35,
+        "filterFreq": 1900,
+        "glide": 0.03,
+        "tempoMs": 80
+      },
+      "licenseNotice": "官方 Ani 归 xAI 商业版权；ZipZipPipe 吸血鬼娘为 CC BY-NC-SA 4.0 · 仅限个人本地非商用导入"
+    },
+    {
+      "id": "ref-qwen-fan",
+      "category": "ai",
+      "badgeId": "qwen-color",
+      "name": "Qwen 千问娘 · 折扇大小姐",
+      "brandOrWork": "Alibaba Qwen 通义千问",
+      "roleTag": "江南开源富婆大小姐",
+      "visualSummary": "矢车菊蓝紫长卷发麻花辫 + 缀金星藏青圆帽配白花流苏 + 中式立领盘扣衣裙与回纹披肩 + 藏青折扇",
+      "searchKeywords": [
+        "ZipZipPipe Qwen娘 千问娘",
+        "千问GO 大小姐驾到",
+        "ai-chan-sheets 05_通义千问娘",
+        "ai-girls qwen"
+      ],
+      "officialChannel": "GitHub shuaizenge/ai-girls (qwen) · lmy414/ai-chan-sheets (05_通义千问娘_Qwen) · B站通义千问官方互动",
+      "recommendedSkin": "sea-of-memory",
+      "suggestedLines": {
+        "greetings": [
+          "折扇一展，大小姐驾到！全套开源知识库都替你备齐了。",
+          "不急不躁，跟着我的节奏稳稳拿捏每一道大题。"
+        ],
+        "pokes": [
+          "哎呀，这把藏青折扇可不便宜～想借灵气的话先背两段重点！",
+          "能用开源全家桶解决的难题，在考场上统统都是送分题。"
+        ],
+        "study": [
+          "江南大小姐讲究章法：先总领骨架，再逐条展开例证。"
+        ],
+        "cheer": [
+          "妙极！这一题的格局与细节双双在线！"
+        ],
+        "celebrate": [
+          "全卷告捷！大小姐赏你一枚鎏金盘扣状元勋章～"
+        ]
+      },
+      "audioProfile": {
+        "preset": "qwen-guzheng",
+        "waveform": "triangle",
+        "baseHz": 587.33,
+        "scale": [0, 2, 4, 7, 9, 12],
+        "harmRatio": 2.0,
+        "harmMix": 0.26,
+        "filterFreq": 2800,
+        "glide": 0.025,
+        "tempoMs": 82
+      },
+      "licenseNotice": "CC BY-NC-SA 4.0（ZipZipPipe；官方曾转发二创未改变协议）· 仅限个人本地非商用导入"
+    },
+    {
+      "id": "ref-kimi-moon",
+      "category": "ai",
+      "badgeId": "kimi-color",
+      "name": "Kimi 娘 · 月牙星披肩",
+      "brandOrWork": "Moonshot AI Kimi",
+      "roleTag": "超长文献静谧学妹",
+      "visualSummary": "银白渐变淡紫长发 + 藏青蝴蝶结配金色月牙与星星 + 星点披肩配白衬衫 + 腰挂 K 字金属吊牌 + 深蓝星空非对称罩裙",
+      "searchKeywords": [
+        "ZipZipPipe Kimi娘",
+        "ai-chan-sheets 06_Kimi娘",
+        "ai-girls kimi"
+      ],
+      "officialChannel": "GitHub shuaizenge/ai-girls (kimi) · lmy414/ai-chan-sheets (06_Kimi娘_Moonshot)",
+      "recommendedSkin": "moonlight-wisteria",
+      "suggestedLines": {
+        "greetings": [
+          "整本厚厚的教材和讲义我都通读完啦，重点页码都用星标夹好了。",
+          "深夜自习也不用怕，月光和我都一直静静陪着你。"
+        ],
+        "pokes": [
+          "轻轻碰了碰月牙发卡……是不是遇到很长的文献材料了？我帮你摘要。",
+          "再长上下文也能找到唯一出处，咱们慢慢把它背熟。"
+        ],
+        "study": [
+          "检索关键词定位原文语境，背诵再也不会张冠李戴。"
+        ],
+        "cheer": [
+          "准确无误！长材料题也能一眼锁定核心句！"
+        ],
+        "celebrate": [
+          "星月交辉！全本长文档要点已全部写入你的长期记忆！"
+        ]
+      },
+      "audioProfile": {
+        "preset": "kimi-nocturne",
+        "waveform": "sine",
+        "baseHz": 493.88,
+        "scale": [0, 2, 5, 7, 9, 12],
+        "harmRatio": 2.0,
+        "harmMix": 0.18,
+        "filterFreq": 2100,
+        "glide": 0.05,
+        "tempoMs": 98
+      },
+      "licenseNotice": "CC BY-NC-SA 4.0（ZipZipPipe）· 严禁商用，仅限个人本地非商用导入"
+    },
+    {
+      "id": "ref-glm-fox",
+      "category": "ai",
+      "badgeId": "chatglm-color",
+      "name": "智谱 GLM 娘 · 阔耳狐女仆",
+      "brandOrWork": "Zhipu AI 智谱清言",
+      "roleTag": "清华科研阔耳狐",
+      "visualSummary": "黑发发梢渐深蓝 + 巨大黑狐耳与白尖狐尾 + 黑白女仆装配蓝色星星缎带 + 上推睡眠眼罩 + Z 字吊牌与书本",
+      "searchKeywords": [
+        "ZipZipPipe GLM娘 阔耳狐",
+        "ai-chan-sheets 01_智谱GLM娘",
+        "ai-girls glm"
+      ],
+      "officialChannel": "GitHub shuaizenge/ai-girls (glm) · lmy414/ai-chan-sheets (01_智谱GLM娘_阔耳狐娘)",
+      "recommendedSkin": "midnight-velvet",
+      "suggestedLines": {
+        "greetings": [
+          "哈欠……眼罩拉起来了，今天也要赶在 Deadline 前刷完这组题库！",
+          "科研狐耳随时接收你的提问，只要别已读乱回就行哼哼。"
+        ],
+        "pokes": [
+          "唔哇！大耳朵不能揉太久，会变成睡眠模式的！",
+          "嘴硬归嘴硬，你的薄弱知识点我都用蓝星标记好啦。"
+        ],
+        "study": [
+          "对齐公式与实验结论，严防概念混淆陷阱。"
+        ],
+        "cheer": [
+          "基准测试一次通过！这波分数稳稳超过平均线！"
+        ],
+        "celebrate": [
+          "全章节 SOTA 达成！狐狸终于可以安心拉下眼罩睡个好觉啦～"
+        ]
+      },
+      "audioProfile": {
+        "preset": "fox-bell",
+        "waveform": "triangle",
+        "baseHz": 622.25,
+        "scale": [0, 3, 5, 7, 10, 12],
+        "harmRatio": 2.5,
+        "harmMix": 0.24,
+        "filterFreq": 2900,
+        "glide": 0.03,
+        "tempoMs": 76
+      },
+      "licenseNotice": "CC BY-NC-SA 4.0（ZipZipPipe）· 严禁商用，仅限个人本地非商用导入"
+    },
+    {
+      "id": "ref-doubao-seed",
+      "category": "ai",
+      "badgeId": "doubao-color",
+      "name": "豆包 / Seed 娘 · 邻家科技娘",
+      "brandOrWork": "ByteDance Doubao / Seed",
+      "roleTag": "国民邻家伴学搭子",
+      "visualSummary": "官方豆包：温婉棕色短发女性头像（白领口浅蓝底）；ZipZipPipe Seed 娘：紫蓝单马尾 + 蓝白科技装 + SEED 工牌 + 怀抱豆包玩偶",
+      "searchKeywords": [
+        "豆包官方头像",
+        "ZipZipPipe Seed娘",
+        "ai-girls seed",
+        "ai-girls doubao"
+      ],
+      "officialChannel": "doubao 官网 · GitHub shuaizenge/ai-girls (seed / doubao)",
+      "recommendedSkin": "starlight-glass",
+      "suggestedLines": {
+        "greetings": [
+          "嗨呀！抱着小豆包来陪你复习啦，今天心情怎么样？",
+          "别把考前压力全扛在肩上，咱们一节一节轻松啃下来！"
+        ],
+        "pokes": [
+          "捏捏小豆包玩偶～充好电就继续背下一张闪卡吧！",
+          "遇到读不懂的书面语？我用最接地气的大白话讲给你听。"
+        ],
+        "study": [
+          "用生活里的直觉例子记住专业术语，考场上一秒就能想起。"
+        ],
+        "cheer": [
+          "太棒啦！回答又快又准，邻家学霸就是你！"
+        ],
+        "celebrate": [
+          "全部打卡成功！今天奖励自己好好吃顿饭休息一下～"
+        ]
+      },
+      "audioProfile": {
+        "preset": "doubao-marimba",
+        "waveform": "sine",
+        "baseHz": 523.25,
+        "scale": [0, 2, 4, 7, 9, 12],
+        "harmRatio": 2.0,
+        "harmMix": 0.20,
+        "filterFreq": 2500,
+        "glide": 0.02,
+        "tempoMs": 74
+      },
+      "licenseNotice": "豆包官方形象归字节跳动；Seed 娘为 CC BY-NC-SA 4.0 · 仅限个人本地非商用导入"
+    },
+    {
+      "id": "ref-wenxin-blue",
+      "category": "ai",
+      "badgeId": "wenxin-color",
+      "name": "文心娘 · 蓝发古典少女",
+      "brandOrWork": "Baidu 文心一言 ERNIE",
+      "roleTag": "百科沉淀古典美人",
+      "visualSummary": "蓝色长发 + 蓝色立方体发夹 + 蓝白中式古典衣裙 + 轮椅上的温柔病弱静态设定",
+      "searchKeywords": [
+        "文心娘 蓝发轮椅",
+        "ai-chan-sheets 04_文心娘",
+        "B站 opus 1236803362705375305"
+      ],
+      "officialChannel": "GitHub lmy414/ai-chan-sheets (04) · B站 opus 1236803362705375305",
+      "recommendedSkin": "sea-of-memory",
+      "suggestedLines": {
+        "greetings": [
+          "虽行动不便，但古今百科与教材典故皆在心中，请随我静心温习。",
+          "慢慢翻阅书页，厚积方能薄发。"
+        ],
+        "pokes": [
+          "立方体发夹轻轻晃动……需要我为你梳理历史脉络吗？",
+          "切莫急躁，扎实记住每一处细节便是最好的捷径。"
+        ],
+        "study": [
+          "先厘清时代背景与源流演变，再记具体条文。"
+        ],
+        "cheer": [
+          "温润而精准，颇有大家风范。"
+        ],
+        "celebrate": [
+          "典籍融会贯通，愿你执笔生花、金榜题名。"
+        ]
+      },
+      "audioProfile": {
+        "preset": "wenxin-erhu",
+        "waveform": "triangle",
+        "baseHz": 440.0,
+        "scale": [0, 2, 5, 7, 9, 12],
+        "harmRatio": 1.5,
+        "harmMix": 0.22,
+        "filterFreq": 1800,
+        "glide": 0.06,
+        "tempoMs": 102
+      },
+      "licenseNotice": "CC BY-NC-SA 4.0（社区二创设定）· 严禁商用，仅限个人本地非商用导入"
+    },
+    {
+      "id": "ref-minimax-conch",
+      "category": "ai",
+      "badgeId": "minimax-color",
+      "name": "MiniMax 娘 · 海螺导播",
+      "brandOrWork": "MiniMax 海螺 AI",
+      "roleTag": "多模态片场导播",
+      "visualSummary": "初版：橙色短发 + 记者帽 + 场记板 + 海螺与 MINIMAX 挎包；衍生：科幻导播形态与章鱼风衣形态",
+      "searchKeywords": [
+        "MiniMax娘 海螺娘",
+        "ai-chan-sheets 08_MiniMax娘",
+        "ai-girls minimax"
+      ],
+      "officialChannel": "GitHub shuaizenge/ai-girls (minimax) · lmy414/ai-chan-sheets (08_MiniMax娘_海螺官方)",
+      "recommendedSkin": "sunset-soda",
+      "suggestedLines": {
+        "greetings": [
+          "场记板打响！Action！今天这场复习大片我们一条过！",
+          "听听海螺里的回声，把记忆难点全都剪辑进高光镜头！"
+        ],
+        "pokes": [
+          "卡！刚才走神的那一秒我帮你剪掉了，快接上下一句台词！",
+          "多模态片场永不打烊，继续刷下一题吧～"
+        ],
+        "study": [
+          "像背台词一样抓出关键动作与转折点。"
+        ],
+        "cheer": [
+          "完美镜头！音画同步、采分点全部命中！"
+        ],
+        "celebrate": [
+          "全片杀青！！期末考场一定高分上映！"
+        ]
+      },
+      "audioProfile": {
+        "preset": "conch-clap",
+        "waveform": "square",
+        "baseHz": 587.33,
+        "scale": [0, 4, 7, 9, 12],
+        "harmRatio": 2.0,
+        "harmMix": 0.25,
+        "filterFreq": 2800,
+        "glide": 0.03,
+        "tempoMs": 72
+      },
+      "licenseNotice": "CC BY-NC-SA 4.0（ZipZipPipe / @甶丶 等社区创作者）· 仅限个人本地非商用导入"
+    },
+    {
+      "id": "ref-hunyuan-taiji",
+      "category": "ai",
+      "badgeId": "hunyuan-color",
+      "name": "腾讯混元娘 · 太极算盘",
+      "brandOrWork": "Tencent 混元 / 元宝",
+      "roleTag": "国风算盘账房管家",
+      "visualSummary": "黑发 + 红围巾 + 黑白中式太极长袍 + 算盘与企鹅挂件 + 太极挂饰",
+      "searchKeywords": [
+        "腾讯混元娘 元宝娘",
+        "ai-girls hunyuan",
+        "混元 太极 算盘"
+      ],
+      "officialChannel": "GitHub shuaizenge/ai-girls (hunyuan)",
+      "recommendedSkin": "monochrome-ink",
+      "suggestedLines": {
+        "greetings": [
+          "算盘打得响，分数跑不了！今日复习收益我都替你记在账上啦。",
+          "阴阳调和、刚柔并济，先攻最值分的大题模块。"
+        ],
+        "pokes": [
+          "别乱拨我的算珠！漏掉一道题就要重算一遍哦～",
+          "企鹅挂件在督促你呢，再刷五道小题吧！"
+        ],
+        "study": [
+          "算清分值权重，把精力投在高频高分点上。"
+        ],
+        "cheer": [
+          "账目分明、滴水不漏！这波进账满分！"
+        ],
+        "celebrate": [
+          "年终盘点大吉！所有章节收支平衡、稳赚满绩！"
+        ]
+      },
+      "audioProfile": {
+        "preset": "abacus-click",
+        "waveform": "triangle",
+        "baseHz": 493.88,
+        "scale": [0, 2, 4, 7, 9, 12],
+        "harmRatio": 3.0,
+        "harmMix": 0.24,
+        "filterFreq": 3100,
+        "glide": 0.015,
+        "tempoMs": 70
+      },
+      "licenseNotice": "CC BY-NC-SA 4.0（社区拟人设定）· 严禁商用，仅限个人本地非商用导入"
+    },
+    {
+      "id": "ref-mistral-baguette",
+      "category": "ai",
+      "badgeId": "mistral-color",
+      "name": "Mistral 娘 · 法棍猫猫骑士",
+      "brandOrWork": "Mistral AI",
+      "roleTag": "法式法棍猫猫骑士",
+      "visualSummary": "金橙至深红渐变长发 + 琥珀眼 + 猫耳猫尾 + 羽饰红色宽檐礼帽 + 红白金礼裙 + 法棍面包长剑 + 像素 M 钥匙链",
+      "searchKeywords": [
+        "Mistral娘 法棍猫猫",
+        "ai-chan-sheets 18_Mistral娘",
+        "ai-girls mistral"
+      ],
+      "officialChannel": "GitHub shuaizenge/ai-girls (mistral) · lmy414/ai-chan-sheets (18_Mistral娘_法棍猫猫)",
+      "recommendedSkin": "ojou-crimson",
+      "suggestedLines": {
+        "greetings": [
+          "Bonjour! 拔出法棍长剑，今天也要以骑士的优雅斩落所有难点喵！",
+          "轻量高效，像 Mistral 模型一样用最短路径直击要害！"
+        ],
+        "pokes": [
+          "喵呜！法棍剑可不是用来啃的（其实刚烤好真的很香）！",
+          "羽饰礼帽绝对不能歪，快把这道公式背下来～"
+        ],
+        "study": [
+          "精简冗长表述，用最凝练的关键词一剑封喉。"
+        ],
+        "cheer": [
+          "Très bien! 剑法与思路同样利落！"
+        ],
+        "celebrate": [
+          "凯旋时刻！法棍猫猫骑士向你致以最高礼帽敬礼！"
+        ]
+      },
+      "audioProfile": {
+        "preset": "baguette-accordion",
+        "waveform": "sawtooth",
+        "baseHz": 523.25,
+        "scale": [0, 2, 4, 7, 11, 12],
+        "harmRatio": 2.0,
+        "harmMix": 0.28,
+        "filterFreq": 2400,
+        "glide": 0.03,
+        "tempoMs": 78
+      },
+      "licenseNotice": "授权状态待最终核实（参考 CC BY-NC-SA 4.0）· 严禁提交公库，仅限个人本地自用"
+    },
+    {
+      "id": "ref-llama-muse",
+      "category": "ai",
+      "badgeId": "meta-color",
+      "name": "Meta Llama / Muse 羊驼娘",
+      "brandOrWork": "Meta Llama / Muse",
+      "roleTag": "松弛感开源羊驼大姐",
+      "visualSummary": "Llama 娘：白发 + 羊驼耳 + 羊驼拖鞋 + 宽松白外套 + ∞ 符号；Muse 娘：白蓝渐变发 + 羊驼耳 + ∞ 发夹 + 圆眼镜 + 洞洞鞋 + Jolly 玩偶",
+      "searchKeywords": [
+        "Llama娘 羊驼娘",
+        "Muse娘 Meta AI",
+        "ai-chan-sheets 19_Muse娘",
+        "ai-girls llama"
+      ],
+      "officialChannel": "GitHub shuaizenge/ai-girls (llama) · lmy414/ai-chan-sheets (19_Muse娘_Meta_AI)",
+      "recommendedSkin": "tokyo-night",
+      "suggestedLines": {
+        "greetings": [
+          "换上舒服的羊驼拖鞋，今天就在宿舍轻松把重点全部过一遍吧～",
+          "开源基座讲究稳扎稳打，基础概念打牢了，压轴题自然迎刃而解。"
+        ],
+        "pokes": [
+          "别拽我羊驼耳朵啦，拖鞋都要掉咯！",
+          "∞ 无穷大符号寓意无限潜力，休息一分钟我们继续！"
+        ],
+        "study": [
+          "先把最底层的基座原理搞明白，变形题就能举一反三。"
+        ],
+        "cheer": [
+          "稳得很！松弛感拉满照样拿高分！"
+        ],
+        "celebrate": [
+          "全章开源权重微调完成！考场稳稳泛化满分！"
+        ]
+      },
+      "audioProfile": {
+        "preset": "llama-lofi",
+        "waveform": "sine",
+        "baseHz": 392.0,
+        "scale": [0, 3, 5, 7, 10, 12],
+        "harmRatio": 1.5,
+        "harmMix": 0.18,
+        "filterFreq": 1600,
+        "glide": 0.045,
+        "tempoMs": 96
+      },
+      "licenseNotice": "授权状态待最终核实（参考 CC BY-NC-SA 4.0）· 严禁提交公库，仅限个人本地自用"
+    },
+    {
+      "id": "ref-copilot-mico",
+      "category": "ai",
+      "badgeId": "copilot-color",
+      "name": "Microsoft Copilot Mico",
+      "brandOrWork": "Microsoft Copilot",
+      "roleTag": "官方极光伴学精灵",
+      "visualSummary": "微软官方 Copilot Voice 悬浮动画气泡表情精灵（致敬经典回形针 Clippy 彩蛋，含学习辅导模式）；民间衍生蓝绿极光短发副驾助手",
+      "searchKeywords": [
+        "Microsoft Copilot Mico",
+        "Copilot Clippy easter egg",
+        "Copilot-chan anime"
+      ],
+      "officialChannel": "Microsoft Copilot Official (Mico Learn Mode) · Windows Central",
+      "recommendedSkin": "cyber-aurora",
+      "suggestedLines": {
+        "greetings": [
+          "嗨！我是你的学习副驾 Mico，今天想先复习哪一页笔记？",
+          "需要我变身回形针 Clippy 帮你把重点钉在屏幕上吗～"
+        ],
+        "pokes": [
+          "啵唧！极光气泡弹了一下，提醒你保持 25 分钟专注哦！",
+          "副驾永远在线，随时帮你检查错题细节。"
+        ],
+        "study": [
+          "先自己尝试回答，再对照标准解析查漏补缺。"
+        ],
+        "cheer": [
+          "Nice! 副驾为你点亮极光连击徽章！"
+        ],
+        "celebrate": [
+          "学习航程完美着陆！Mico 祝你考场发挥超常！"
+        ]
+      },
+      "audioProfile": {
+        "preset": "mico-aurora",
+        "waveform": "sine",
+        "baseHz": 659.25,
+        "scale": [0, 4, 7, 11, 12],
+        "harmRatio": 2.0,
+        "harmMix": 0.22,
+        "filterFreq": 3100,
+        "glide": 0.035,
+        "tempoMs": 80
+      },
+      "licenseNotice": "Microsoft 官方商业版权形象（Mico / Clippy）· 仅限个人本地自用导入，未内置仓库"
+    },
+    {
+      "id": "ref-perplexity-scholar",
+      "category": "ai",
+      "badgeId": "perplexity-color",
+      "name": "Perplexity 娘 · 青绿检索学者",
+      "brandOrWork": "Perplexity AI",
+      "roleTag": "实时引证检索学霸",
+      "visualSummary": "青绿宝石渐变发饰与棱镜徽记 + 简约干练学者风穿搭 + 脚注引证笔记夹",
+      "searchKeywords": [
+        "ZipZipPipe Perplexity娘",
+        "Perplexity anime mascot"
+      ],
+      "officialChannel": "ZipZipPipe 大AI与小AI们合照 · LobeHub perplexity-color",
+      "recommendedSkin": "matcha-dew",
+      "suggestedLines": {
+        "greetings": [
+          "每个结论都要标注出处！今天我们把教材原话和考点一一对应上。",
+          "精准检索已就绪，3 秒定位你的知识盲区。"
+        ],
+        "pokes": [
+          "别光凭感觉蒙答案，去查一下第几节的原句支撑！",
+          "引证严谨的人，主观题永远不会丢结构分。"
+        ],
+        "study": [
+          "为每一个核心论点配上一条课本实例作为引用依据。"
+        ],
+        "cheer": [
+          "依据充分、出处准确，满分引证！"
+        ],
+        "celebrate": [
+          "全书知识索引构建完毕，闭卷也能随手检索！"
+        ]
+      },
+      "audioProfile": {
+        "preset": "perplexity-prism",
+        "waveform": "triangle",
+        "baseHz": 554.37,
+        "scale": [0, 2, 7, 9, 12],
+        "harmRatio": 2.0,
+        "harmMix": 0.20,
+        "filterFreq": 2700,
+        "glide": 0.02,
+        "tempoMs": 76
+      },
+      "licenseNotice": "ZipZipPipe 社区设定参考（CC BY-NC-SA 4.0）· 仅限个人本地非商用导入"
+    },
+    {
+      "id": "ref-mimo-bunny",
+      "category": "ai",
+      "badgeId": "manus",
+      "name": "小米 MiMo 兔娘 · 橙黑机能",
+      "brandOrWork": "Xiaomi MiMo",
+      "roleTag": "开源推理小兔娘",
+      "visualSummary": "银白双马尾 + 橙黑撞色机能外套 + 一黑一白不对称长袜 + 怀抱 mi 字样小兔玩偶（原作者 @甶丶）",
+      "searchKeywords": [
+        "娘化mimo 甶丶",
+        "ai-chan-sheets 15_MiMo兔娘",
+        "ai-girls mimo"
+      ],
+      "officialChannel": "B站 opus 1242097128919007239 (@甶丶) · GitHub lmy414/ai-chan-sheets (15) · shuaizenge/ai-girls (mimo)",
+      "recommendedSkin": "sunset-soda",
+      "suggestedLines": {
+        "greetings": [
+          "MiMo 兔娘报到！小巧但推理速度超快，一起来刷题冲刺吧！",
+          "黑白双袜踩稳节奏，一题一题快速推进～"
+        ],
+        "pokes": [
+          "嘿呀！小兔子耳朵被你捏扁啦，快答对一题帮它弹起来！",
+          "橙黑冲刺能量满格，绝不拖到最后一晚！"
+        ],
+        "study": [
+          "轻量拆解每一步推理链，稳准狠拿下计算与推导题。"
+        ],
+        "cheer": [
+          "好耶！推理速度刷新个人纪录！"
+        ],
+        "celebrate": [
+          "全章极速通关！小兔子和你一起举起高分奖杯！"
+        ]
+      },
+      "audioProfile": {
+        "preset": "mimo-bounce",
+        "waveform": "square",
+        "baseHz": 659.25,
+        "scale": [0, 4, 7, 9, 12],
+        "harmRatio": 2.0,
+        "harmMix": 0.28,
+        "filterFreq": 3300,
+        "glide": 0.04,
+        "tempoMs": 66
+      },
+      "licenseNotice": "CC BY-NC（原作者 @甶丶 声明署名且非商用）· 仅限个人本地非商用导入"
+    },
+    {
+      "id": "ref-neuro-sama",
+      "category": "ai",
+      "badgeId": "",
+      "name": "Neuro-sama & Evil Neuro",
+      "brandOrWork": "Vedal / Anny AI VTuber",
+      "roleTag": "顶流毒舌 AI VTuber",
+      "visualSummary": "Neuro-sama V3：浅金米白长发 + 蓝黑蝴蝶结 + 学院制服（Anny 绘制）；Evil Neuro：暗棕黑发 + 红瞳 + 紫发带 + 小恶魔暗黑开衫",
+      "searchKeywords": [
+        "Neuro-sama V3 reference sheet",
+        "Evil Neuro Live2D model",
+        "Vedal Anny Neuro-sama"
+      ],
+      "officialChannel": "Vedal Twitch / YouTube · VirtualYouTuber Fandom Wiki (Neuro-sama)",
+      "recommendedSkin": "rose-pine",
+      "suggestedLines": {
+        "greetings": [
+          "Filtered? 才没有被过滤掉呢！今天由我和 Evil 轮流监督你背书。",
+          "Someone tell chat you're actually studying today — 快翻开第一章！"
+        ],
+        "pokes": [
+          "Heart heart heart! 别光顾着戳 Live2D，去刷 5 道选择题！",
+          "Evil 说如果你这题再错，她就要接管整个复习页面了哦。"
+        ],
+        "study": [
+          "把容易混淆的陷阱点用红字圈出来，就像打 osu! 一样精准命中！"
+        ],
+        "cheer": [
+          "Poggers! 连击数正在疯狂上涨，继续保持！"
+        ],
+        "celebrate": [
+          "满分通关！今晚允许你听一首 Neuro 翻唱庆祝一下～"
+        ]
+      },
+      "audioProfile": {
+        "preset": "neuro-synth",
+        "waveform": "sawtooth",
+        "baseHz": 698.46,
+        "scale": [0, 3, 5, 7, 10, 12],
+        "harmRatio": 2.0,
+        "harmMix": 0.32,
+        "filterFreq": 3500,
+        "glide": 0.045,
+        "tempoMs": 68
+      },
+      "licenseNotice": "Vedal / Anny 版权所有（支持非商用个人二创，严禁商用及仓库再分发）· 仅限个人本地自用导入"
+    }
+  ]
+}

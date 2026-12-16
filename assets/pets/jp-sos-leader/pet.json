@@ -1,0 +1,58 @@
+{
+  "id": "jp-sos-leader",
+  "order": 141,
+  "category": "anime",
+  "name": "团长指挥 · 春",
+  "enName": "Jp Sos Leader",
+  "roleTag": "日漫 · 凉宫春日",
+  "tagline": "我对普通及格没兴趣，目标是全班前排！",
+  "recommendedSkin": "jp-haruhi-sos",
+  "symbol": "📣",
+  "auraA": "rgba(202,138,4,0.30)",
+  "auraB": "rgba(202,138,4,0.16)",
+  "orbit": "#CA8A04",
+  "orbitDark": "#CA8A04",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "idol-jp-sos-leader",
+    "waveform": "sine",
+    "baseHz": 698.45,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.26,
+    "filterFreq": 3600,
+    "glide": 0.035,
+    "tempoMs": 72
+  },
+  "lines": {
+    "greetings": [
+      "我对普通及格没兴趣，目标是全班前排！",
+      "团长指挥 · 春 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 团长指挥 · 春 干嘛呀，快去刷新一轮连击！",
+      "我对普通及格没兴趣，目标是全班前排！"
+    ],
+    "study": [
+      "团长指挥 · 春 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "我对普通及格没兴趣，目标是全班前排！"
+    ],
+    "celebrate": [
+      "全章通关！团长指挥 · 春 为你点亮满绩星章！"
+    ]
+  }
+}

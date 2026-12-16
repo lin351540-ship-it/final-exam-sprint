@@ -1,0 +1,58 @@
+{
+  "id": "cn-snow-blade",
+  "order": 191,
+  "category": "donghua",
+  "name": "雪夜枕刀 · 歌",
+  "enName": "Cn Snow Blade",
+  "roleTag": "国漫 · 枕刀歌",
+  "tagline": "风雪夜静读，刀刀见真章，题题落得分点。",
+  "recommendedSkin": "cn-zhendaoge-blade",
+  "symbol": "❄",
+  "auraA": "rgba(15,118,110,0.30)",
+  "auraB": "rgba(15,118,110,0.16)",
+  "orbit": "#0F766E",
+  "orbitDark": "#0F766E",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "sword-cn-snow-blade",
+    "waveform": "triangle",
+    "baseHz": 302.27,
+    "scale": [
+      0,
+      2,
+      5,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.2,
+    "harmMix": 0.26,
+    "filterFreq": 2500,
+    "glide": 0.018,
+    "tempoMs": 72
+  },
+  "lines": {
+    "greetings": [
+      "风雪夜静读，刀刀见真章，题题落得分点。",
+      "雪夜枕刀 · 歌 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 雪夜枕刀 · 歌 干嘛呀，快去刷新一轮连击！",
+      "风雪夜静读，刀刀见真章，题题落得分点。"
+    ],
+    "study": [
+      "雪夜枕刀 · 歌 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "风雪夜静读，刀刀见真章，题题落得分点。"
+    ],
+    "celebrate": [
+      "全章通关！雪夜枕刀 · 歌 为你点亮满绩星章！"
+    ]
+  }
+}

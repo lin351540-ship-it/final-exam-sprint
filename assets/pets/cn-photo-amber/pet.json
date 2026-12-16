@@ -1,0 +1,58 @@
+{
+  "id": "cn-photo-amber",
+  "order": 168,
+  "category": "donghua",
+  "name": "时光快门 · 程",
+  "enName": "Cn Photo Amber",
+  "roleTag": "国漫 · 时光代理人",
+  "tagline": "拍手定格这一页重点，考场直接回放画面！",
+  "recommendedSkin": "cn-linkclick-time",
+  "symbol": "📷",
+  "auraA": "rgba(217,119,6,0.30)",
+  "auraB": "rgba(217,119,6,0.16)",
+  "orbit": "#D97706",
+  "orbitDark": "#D97706",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "cyber-cn-photo-amber",
+    "waveform": "square",
+    "baseHz": 622.25,
+    "scale": [
+      0,
+      3,
+      5,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.5,
+    "harmMix": 0.26,
+    "filterFreq": 3400,
+    "glide": 0.015,
+    "tempoMs": 62
+  },
+  "lines": {
+    "greetings": [
+      "拍手定格这一页重点，考场直接回放画面！",
+      "时光快门 · 程 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 时光快门 · 程 干嘛呀，快去刷新一轮连击！",
+      "拍手定格这一页重点，考场直接回放画面！"
+    ],
+    "study": [
+      "时光快门 · 程 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "拍手定格这一页重点，考场直接回放画面！"
+    ],
+    "celebrate": [
+      "全章通关！时光快门 · 程 为你点亮满绩星章！"
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "jp-survey-scout",
+  "order": 104,
+  "category": "anime",
+  "name": "自由之翼 · 兵",
+  "enName": "Jp Survey Scout",
+  "roleTag": "日漫 · 进击的巨人",
+  "tagline": "献出专注力！突破高墙拿下高分！",
+  "recommendedSkin": "jp-aot-survey",
+  "symbol": "⚔",
+  "auraA": "rgba(47,94,78,0.30)",
+  "auraB": "rgba(47,94,78,0.16)",
+  "orbit": "#2F5E4E",
+  "orbitDark": "#2F5E4E",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "sword-jp-survey-scout",
+    "waveform": "triangle",
+    "baseHz": 329.63,
+    "scale": [
+      0,
+      2,
+      5,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.2,
+    "harmMix": 0.26,
+    "filterFreq": 2500,
+    "glide": 0.018,
+    "tempoMs": 72
+  },
+  "lines": {
+    "greetings": [
+      "献出专注力！突破高墙拿下高分！",
+      "自由之翼 · 兵 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 自由之翼 · 兵 干嘛呀，快去刷新一轮连击！",
+      "献出专注力！突破高墙拿下高分！"
+    ],
+    "study": [
+      "自由之翼 · 兵 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "献出专注力！突破高墙拿下高分！"
+    ],
+    "celebrate": [
+      "全章通关！自由之翼 · 兵 为你点亮满绩星章！"
+    ]
+  }
+}

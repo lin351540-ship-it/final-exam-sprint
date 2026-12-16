@@ -1,0 +1,58 @@
+{
+  "id": "us-gargantua-astro",
+  "order": 229,
+  "category": "us_tv",
+  "name": "星际宇航 · 墨",
+  "enName": "Us Gargantua Astro",
+  "roleTag": "科幻 · 星际穿越",
+  "tagline": "不要温和地走进那场考试，用高分燃烧！",
+  "recommendedSkin": "us-interstellar-gargantua",
+  "symbol": "🪐",
+  "auraA": "rgba(217,119,6,0.30)",
+  "auraB": "rgba(217,119,6,0.16)",
+  "orbit": "#D97706",
+  "orbitDark": "#D97706",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "harp-us-gargantua-astro",
+    "waveform": "triangle",
+    "baseHz": 508.35,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.22,
+    "filterFreq": 2900,
+    "glide": 0.03,
+    "tempoMs": 88
+  },
+  "lines": {
+    "greetings": [
+      "不要温和地走进那场考试，用高分燃烧！",
+      "星际宇航 · 墨 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 星际宇航 · 墨 干嘛呀，快去刷新一轮连击！",
+      "不要温和地走进那场考试，用高分燃烧！"
+    ],
+    "study": [
+      "星际宇航 · 墨 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "不要温和地走进那场考试，用高分燃烧！"
+    ],
+    "celebrate": [
+      "全章通关！星际宇航 · 墨 为你点亮满绩星章！"
+    ]
+  }
+}

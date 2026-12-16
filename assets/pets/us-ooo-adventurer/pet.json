@@ -1,0 +1,57 @@
+{
+  "id": "us-ooo-adventurer",
+  "order": 270,
+  "category": "us_tv",
+  "name": "哇塞冒险家 · 宝",
+  "enName": "Us Ooo Adventurer",
+  "roleTag": "美漫 · 探险活宝",
+  "tagline": "Adventure Time! 刷题也可以像冒险一样爽！",
+  "recommendedSkin": "us-adventure-time",
+  "symbol": "🗡",
+  "auraA": "rgba(14,165,233,0.30)",
+  "auraB": "rgba(14,165,233,0.16)",
+  "orbit": "#0EA5E9",
+  "orbitDark": "#0EA5E9",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "arcade-us-ooo-adventurer",
+    "waveform": "square",
+    "baseHz": 523.26,
+    "scale": [
+      0,
+      4,
+      7,
+      11,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.28,
+    "filterFreq": 3500,
+    "glide": 0.01,
+    "tempoMs": 58
+  },
+  "lines": {
+    "greetings": [
+      "Adventure Time! 刷题也可以像冒险一样爽！",
+      "哇塞冒险家 · 宝 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 哇塞冒险家 · 宝 干嘛呀，快去刷新一轮连击！",
+      "Adventure Time! 刷题也可以像冒险一样爽！"
+    ],
+    "study": [
+      "哇塞冒险家 · 宝 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "Adventure Time! 刷题也可以像冒险一样爽！"
+    ],
+    "celebrate": [
+      "全章通关！哇塞冒险家 · 宝 为你点亮满绩星章！"
+    ]
+  }
+}

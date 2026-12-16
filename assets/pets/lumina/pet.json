@@ -39,5 +39,28 @@
       "完美连击！奖励自己喝口水再继续冲刺。"
     ]
   },
-  "category": "mascot"
+  "category": "mascot",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "Repo original companion mascot OC",
+  "originNote": "本仓库原创伴学吉祥物，随仓库以 MIT 协议开源发布",
+  "sourceRef": "assets/pets/LICENSES.md#original-mascots",
+  "verified": true,
+  "audioProfile": {
+    "preset": "starlight-celesta",
+    "waveform": "sine",
+    "baseHz": 659.25,
+    "scale": [
+      0,
+      4,
+      7,
+      11,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.24,
+    "filterFreq": 3300,
+    "glide": 0.035,
+    "tempoMs": 82
+  }
 }

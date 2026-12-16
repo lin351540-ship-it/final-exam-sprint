@@ -1,0 +1,58 @@
+{
+  "id": "us-royal-velvet",
+  "order": 273,
+  "category": "us_tv",
+  "name": "白金王冠 · 仪",
+  "enName": "Us Royal Velvet",
+  "roleTag": "英剧 · 王冠",
+  "tagline": "保持从容仪态，从容签收高分成绩单。",
+  "recommendedSkin": "us-thecrown-royal",
+  "symbol": "👑",
+  "auraA": "rgba(29,78,216,0.30)",
+  "auraB": "rgba(29,78,216,0.16)",
+  "orbit": "#1D4ED8",
+  "orbitDark": "#1D4ED8",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "harp-us-royal-velvet",
+    "waveform": "triangle",
+    "baseHz": 538.58,
+    "scale": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.22,
+    "filterFreq": 2900,
+    "glide": 0.03,
+    "tempoMs": 88
+  },
+  "lines": {
+    "greetings": [
+      "保持从容仪态，从容签收高分成绩单。",
+      "白金王冠 · 仪 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 白金王冠 · 仪 干嘛呀，快去刷新一轮连击！",
+      "保持从容仪态，从容签收高分成绩单。"
+    ],
+    "study": [
+      "白金王冠 · 仪 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "保持从容仪态，从容签收高分成绩单。"
+    ],
+    "celebrate": [
+      "全章通关！白金王冠 · 仪 为你点亮满绩星章！"
+    ]
+  }
+}

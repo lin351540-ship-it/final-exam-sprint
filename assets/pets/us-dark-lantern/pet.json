@@ -1,0 +1,59 @@
+{
+  "id": "us-dark-lantern",
+  "order": 260,
+  "category": "us_tv",
+  "name": "黄雨衣时灯 · 约",
+  "enName": "Us Dark Lantern",
+  "roleTag": "欧剧 · 暗黑",
+  "tagline": "起点即终点，循环复盘直到完全掌握！",
+  "recommendedSkin": "us-dark-windon",
+  "symbol": "🏮",
+  "auraA": "rgba(202,138,4,0.30)",
+  "auraB": "rgba(202,138,4,0.16)",
+  "orbit": "#CA8A04",
+  "orbitDark": "#CA8A04",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "gothic-us-dark-lantern",
+    "waveform": "sawtooth",
+    "baseHz": 246.95,
+    "scale": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      8,
+      11
+    ],
+    "harmRatio": 1.5,
+    "harmMix": 0.3,
+    "filterFreq": 2000,
+    "glide": 0.02,
+    "tempoMs": 78
+  },
+  "lines": {
+    "greetings": [
+      "起点即终点，循环复盘直到完全掌握！",
+      "黄雨衣时灯 · 约 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 黄雨衣时灯 · 约 干嘛呀，快去刷新一轮连击！",
+      "起点即终点，循环复盘直到完全掌握！"
+    ],
+    "study": [
+      "黄雨衣时灯 · 约 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "起点即终点，循环复盘直到完全掌握！"
+    ],
+    "celebrate": [
+      "全章通关！黄雨衣时灯 · 约 为你点亮满绩星章！"
+    ]
+  }
+}

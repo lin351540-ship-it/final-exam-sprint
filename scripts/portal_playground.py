@@ -1,6 +1,6 @@
 """v6.5 Creative Workshop & Full-Chapter Companion Suite:
 - Unified All-Chapter Coverage Cockpit (All / High-Freq / Single Chapter + live chapter completion strip)
-- 6-Tab Creative Workshop Hub:
+- Creative Workshop Hub (6 built-ins plus registered games):
   1) Tarot Oracle & Chapter Spot-Check
   2) Exam Boss Battle (3 Nano Banana 3D Bosses + buffered shield HP + 3A golden sword slash + victory foil rain)
   3) Keyword Blitz Cloze (auto-extracted real course keywords + 4 magnetic word tiles + combo streak)
@@ -74,71 +74,147 @@ BODY = """
 """
 
 CSS = """
-/* ===== Creative Workshop Hub & Full-Chapter Coverage Cockpit ===== */
-.pg-hub{display:grid;gap:12px}
+/* A single illustrated chapter selector and live player banner. */
+.pg-hub{
+  --pg-gold:#f7d994;--pg-aqua:#9af9f2;
+  display:grid;grid-template-columns:minmax(0,1fr);gap:10px;container-type:inline-size;
+}
+.pg-hub,.pg-cockpit,.pg-tab-body,.pg-ch-strip,.pg-scope-select,.pg-tabs{min-width:0;max-width:100%;box-sizing:border-box}
 .pg-cockpit{
-  display:grid;gap:7px;padding:9px 14px;border-radius:15px;
-  background:linear-gradient(125deg,color-mix(in srgb,var(--accent-soft,var(--wash)) 58%,var(--surface)),var(--surface));
-  border:1px solid color-mix(in srgb,var(--accent) 26%,var(--line));
-  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  position:relative;isolation:isolate;overflow:hidden;border-radius:20px 6px;
+  color:#fff6df;background:radial-gradient(ellipse at 72% 36%,#395a88,#171c3b 68%);
+  border:1px solid #b4955c;
 }
-.pg-cockpit-top{display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;gap:10px}
-.pg-cockpit-left{display:flex;flex-wrap:nowrap;align-items:center;gap:8px;min-width:0;flex:1}
-.pg-cockpit-title{font-size:.86rem;font-weight:780;color:var(--ink);white-space:nowrap;flex:none}
-.pg-scope-select{
-  min-height:32px;max-width:236px;padding:4px 30px 4px 10px;border-radius:9px;
-  border:1px solid color-mix(in srgb,var(--accent) 32%,var(--line));
-  background:var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23526071' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E") no-repeat right 9px center / 12px 12px;
-  color:var(--ink);font-size:.8rem;font-weight:620;cursor:pointer;
-  appearance:none;-webkit-appearance:none;text-overflow:ellipsis;
+.pg-cockpit .pg-hall-art{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 39%;
+  z-index:-2;pointer-events:none;
 }
-:root[data-theme=dark] .pg-scope-select{
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23cbd5e1' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+.pg-cockpit::before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:linear-gradient(90deg,#090d23f7,#101531cf 29%,#0e16372e 66%,#11173555),
+    linear-gradient(0deg,#090e27b8,transparent 48%);
+  box-shadow:inset 0 0 0 3px #16192a87,inset 0 0 0 4px #ffedbb4f;
 }
-.pg-cockpit-right{display:flex;flex-wrap:nowrap;align-items:center;gap:7px;flex:none}
+.pg-cockpit-top{position:relative;display:grid;gap:10px;padding:20px 26px;max-width:100%}
+.pg-cockpit-left{display:grid;gap:10px;min-width:0;width:65%;justify-items:start}
+.pg-cockpit .pg-cockpit-title{
+  margin:0;color:#ffefc9;font:900 clamp(20px,3.6cqi,34px)/1.25 var(--font-serif,"Songti SC",serif);
+  letter-spacing:.035em;text-shadow:0 2px 4px #090c22;
+}
+.pg-cockpit-title::after{
+  content:"";display:block;width:100%;height:1px;margin-top:6px;
+  background:linear-gradient(90deg,var(--pg-gold),#d9c18970 68%,transparent);
+}
+.pg-cockpit .pg-scope-select{
+  width:min(100%,260px);min-height:33px;padding:4px 8px;border-radius:4px;cursor:pointer;
+  background:#111833da;border:1px solid #efcd8466;color:#fff5d9;color-scheme:dark;
+  font-size:.8rem;font-weight:620;text-overflow:ellipsis;
+}
+.pg-scope-select option{background:#141932;color:#fff5d9}
+.pg-cockpit-right{
+  display:flex;flex-wrap:wrap;gap:4px 15px;width:68%;
+  font-size:.83rem;font-weight:730;line-height:1.3;font-variant-numeric:tabular-nums;
+}
+.pg-stardust-pill,.pg-medals{display:inline-flex;align-items:center;gap:4px;white-space:nowrap;color:var(--pg-gold)}
+.pg-medals{color:#fff6df}
+.pg-medals img,.pg-tab-group img{width:23px;height:23px;object-fit:contain}
+.pg-hall-companion{position:absolute;inset:4% 5% 0 auto;width:28%;pointer-events:none}
+.pg-hall-companion img{
+  display:block;width:100%;height:100%;object-fit:contain;object-position:50% 100%;
+  filter:drop-shadow(0 3px 6px #101632bd);
+}
+.pg-coverage{display:flex;align-items:center;min-width:0;background:#090e23db;border-top:1px solid #fbd89455}
 .pg-cov-pill{
-  display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border-radius:999px;white-space:nowrap;
-  background:color-mix(in srgb,#16a34a 14%,var(--surface));color:#15803d;
-  border:1px solid rgba(22,163,74,.32);font-size:.76rem;font-weight:700;font-variant-numeric:tabular-nums;
+  flex:none;padding:0 15px;color:var(--pg-aqua);font:700 .75rem/1.4 var(--font-sans,sans-serif);
+  border-inline-end:1px solid #93eadd55;white-space:nowrap;
 }
-:root[data-theme=dark] .pg-cov-pill{color:#86efac;background:rgba(22,163,74,.20);border-color:rgba(134,239,172,.3)}
-.pg-stardust-pill{
-  display:inline-flex;align-items:center;gap:5px;padding:3px 11px;border-radius:999px;white-space:nowrap;
-  background:var(--accent-fill,var(--accent));color:#fff;font-size:.78rem;font-weight:750;font-variant-numeric:tabular-nums;
+.pg-ch-strip,.pg-tabs{
+  display:flex;align-items:center;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin;
+  scrollbar-color:#d6bd8373 transparent;-webkit-overflow-scrolling:touch;
 }
-.pg-ch-strip{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
-.pg-ch-chip{
-  min-height:26px;padding:2px 9px;border-radius:999px;font-size:.73rem;font-weight:650;
-  border:1px solid var(--line);background:color-mix(in srgb,var(--surface) 84%,transparent);color:var(--ink-2);
-  cursor:pointer;transition:all .2s var(--spring-ease,cubic-bezier(.22,1,.36,1));font-variant-numeric:tabular-nums;
+.pg-ch-strip{gap:5px;padding:6px 11px}
+.pg-ch-strip .pg-ch-chip{
+  flex:none;min-height:27px;padding:2px 9px;border-radius:5px;font-size:.73rem;font-weight:650;
+  border:1px solid #c7d5ff42;background:#172040cc;color:#d6e2ff;cursor:pointer;font-variant-numeric:tabular-nums;
 }
-.pg-ch-chip:hover{border-color:var(--accent);color:var(--ink)}
-.pg-ch-chip.covered{
-  border-color:rgba(22,163,74,.42);background:color-mix(in srgb,#16a34a 11%,var(--surface));color:#15803d;
+.pg-ch-strip .pg-ch-chip:hover{border-color:var(--pg-gold);color:#fff}
+.pg-ch-strip .pg-ch-chip.covered{border-color:#70edde7d;color:var(--pg-aqua)}
+.pg-ch-strip .pg-ch-chip.active{background:var(--pg-gold);color:#1b192a;border-color:#fff1cf}
+.pg-hub .pg-tabs{
+  gap:6px;padding:6px 10px;border-radius:7px 16px;scroll-snap-type:x proximity;
+  background:linear-gradient(170deg,#222d50,#10162f 68%);border:1px solid #8e7a57;
 }
-:root[data-theme=dark] .pg-ch-chip.covered{color:#86efac;background:rgba(22,163,74,.18)}
-.pg-ch-chip.active{
-  background:var(--accent-fill,var(--accent));border-color:transparent;color:#fff;
-  box-shadow:0 4px 12px -6px color-mix(in srgb,var(--accent) 65%,transparent);
+.pg-tab-group{
+  flex:none;display:flex;gap:3px;align-items:center;color:var(--pg-gold);font-size:.74rem;
+  font-weight:740;letter-spacing:.08em;white-space:nowrap;margin-right:2px;
 }
-
-/* ===== 6-Tab Bar ===== */
-.pg-tabs{
-  display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;padding:5px;border-radius:15px;
-  background:color-mix(in srgb,var(--surface) 76%,var(--sub));
-  border:1px solid var(--theme-card-border,var(--line));
-  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+.pg-tab-group:not(:first-child){margin-left:7px;border-left:1px solid #ffda9691;padding-left:12px}
+.pg-hub .pg-tabs .pg-tab{
+  flex:1 0 auto;scroll-snap-align:center;min-height:40px;padding:7px 14px;border-radius:999px;
+  white-space:nowrap;cursor:pointer;font-size:.84rem;font-weight:700;
+  color:#e0ecff;background:linear-gradient(#30446a8c,#18244373);border:1px solid #a4bcea61;
+  box-shadow:inset 0 1px 0 #dde9ff20;transition:color .18s,border-color .18s,transform .18s;
 }
-.pg-tab{
-  min-height:40px;padding:7px 6px;border-radius:10px;border:1px solid transparent;
-  background:transparent;color:var(--ink-2);font-size:.82rem;font-weight:650;cursor:pointer;
-  display:inline-flex;align-items:center;justify-content:center;gap:5px;white-space:nowrap;
-  transition:all .22s var(--spring-ease,cubic-bezier(.22,1,.36,1));
+.pg-hub .pg-tabs .pg-tab:hover{color:var(--pg-aqua);border-color:#82dfddaa}
+.pg-hub .pg-tabs .pg-tab[aria-selected="true"]{
+  background:linear-gradient(165deg,#fff6d7,#f7d897 53%,#e6bd73);color:#241a33;border-color:#fff0c6;
+  box-shadow:inset 0 0 0 2px #503c252c;
 }
-.pg-tab:hover{color:var(--ink);background:color-mix(in srgb,var(--surface) 58%,transparent)}
-.pg-tab[aria-selected="true"]{
-  background:var(--surface);color:var(--ink);border-color:color-mix(in srgb,var(--accent) 36%,var(--line));
-  box-shadow:0 4px 14px -8px rgba(15,23,42,.26);
+.pg-hub :is(.pg-tab,.pg-ch-chip,.pg-scope-select):focus-visible{outline:2px solid var(--pg-aqua);outline-offset:1px}
+.pg-tab:active{transform:scale(.96)}
+.pg-game-hero .tarot-deck-slot.is-tilting{
+  z-index:7;transform:perspective(780px) rotateX(var(--qfx-rx)) rotateY(var(--qfx-ry)) translateY(-12px) scale(1.05);
+}
+.pg-game-hero .tarot-flip-wrap.qfx-tilt-card,.pg-game-hero .tarot-deck-slot{border-radius:13px}
+.pg-game-hero .gacha-capsule-stage.qfx-tilt-card{border-color:#cda45f}
+@container (max-width:570px){
+  .pg-cockpit::before{background:linear-gradient(90deg,#080d23f5,#0b112ac9 45%,#090e2222 85%)}
+  .pg-cockpit-top{padding:12px 11px 9px;gap:7px}
+  .pg-cockpit-left{width:69%;gap:7px}
+  .pg-cockpit .pg-cockpit-title{font-size:clamp(15px,5.4cqi,24px);letter-spacing:0}
+  .pg-cockpit .pg-scope-select{font-size:.75rem;min-height:32px}
+  .pg-cockpit-right{width:70%;font-size:.73rem;gap:4px 9px}
+  .pg-medals img,.pg-tab-group img{width:19px;height:19px}
+  .pg-hall-companion{right:1%;width:30%}
+  .pg-cov-pill{font-size:.71rem;padding:0 9px}
+  .pg-ch-strip,.pg-hub .pg-tabs{gap:4px;padding:5px 7px;scrollbar-width:none}
+  .pg-ch-strip::-webkit-scrollbar,.pg-tabs::-webkit-scrollbar{display:none}
+  .pg-hub .pg-tabs .pg-tab{font-size:.79rem;padding:6px 10px;min-height:38px}
+}
+/* A chapter crest, a short rule and a live counter share each built-in stage. */
+.pg-game-hero{
+  --pg-a:var(--skin-grad-a,var(--accent));--pg-b:var(--skin-grad-b,var(--accent));
+  display:grid;grid-template-columns:minmax(0,1fr);gap:12px;overflow-wrap:anywhere;
+  padding:clamp(8px,1.3vw,18px);border-radius:24px;isolation:isolate;
+  border:1px solid color-mix(in srgb,var(--pg-a) 42%,var(--line));
+  background:radial-gradient(ellipse at 0 0,color-mix(in srgb,var(--pg-a) 19%,transparent),transparent 58%),
+    radial-gradient(ellipse at 100% 25%,color-mix(in srgb,var(--pg-b) 16%,transparent),transparent 55%),
+    color-mix(in srgb,var(--surface) 82%,transparent);
+  box-shadow:inset 0 1px 0 #ffffff57;
+}
+.pg-stage-head,.pg-stage-hud{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.pg-stage-head{justify-content:space-between;padding:2px 5px;color:var(--ink)}
+.pg-stage-head h2{display:flex;gap:10px;align-items:center;font-size:1rem;margin:0}
+.pg-stage-head h2:before{
+  content:"";width:13px;height:13px;transform:rotate(45deg);border:1px solid currentColor;
+  background:linear-gradient(45deg,var(--pg-a) 50%,var(--pg-b) 50%);box-shadow:inset 0 0 0 2px var(--surface);
+}
+.pg-stage-hud{font-size:.78rem;font-weight:680;font-variant-numeric:tabular-nums}
+.pg-stage-hud span{padding:4px 10px;border-radius:999px;background:var(--surface);border:1px solid var(--line)}
+.pg-stage-hud .pg-score{background:var(--ink);color:var(--surface)}
+.pg-game-hero :is(.boss-battle-panel,.cloze-arena,.match-col,.wax-card,.gacha-capsule-stage,.tarot-stage-card){min-width:0}
+.pg-game-hero :is(.boss-opt-btn,.cloze-tile,.match-card,.wax-card,.gacha-crank-btn,.tarot-deck-slot){
+  box-shadow:0 5px 14px -10px #07081888;transition-timing-function:cubic-bezier(.2,1.35,.38,1);
+}
+.pg-game-hero button:not(:disabled):active{scale:.96}
+.pg-game-hero button:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.pg-game-hero :is(.match-card,.cloze-tile,.boss-opt-btn,.wax-card button){white-space:normal;min-width:0;max-width:100%}
+:root[data-theme=dark] .pg-game-hero [data-state="wrong"]{color:#ffb8bf;background:#461d31}
+:root[data-theme=dark] .pg-game-hero [data-state="correct"]{color:#abf7d8;background:#113e36}
+.pg-game-hero [data-state]:disabled{opacity:1}
+@media(prefers-reduced-motion:no-preference){
+  .pg-score,.pg-game-hero [data-state="correct"]{animation:pg-rise .26s cubic-bezier(.2,1.42,.4,1)}
+  @keyframes pg-rise{from{opacity:.6;transform:translateY(4px) scale(.96)}}
 }
 
 /* ===== 1. Exam Boss Battle (3A Dark-Gold Arena) ===== */
@@ -500,25 +576,18 @@ html[data-motion3d="off"] .boss-sprite-img{animation:none}
 #scratchpad-canvas{width:100%;height:100%;display:block;touch-action:none;cursor:crosshair}
 
 @media(max-width:1024px){
-  .pg-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
   .boss-layout,.gacha-layout{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:768px){
-  .pg-hub{gap:9px;padding-bottom:88px}
-  .pg-cockpit{padding:8px 11px;gap:6px}
-  .pg-cockpit-top{flex-wrap:wrap;gap:6px}
-  .pg-cockpit-left{flex-wrap:wrap;gap:6px;flex:1 1 100%}
-  .pg-cockpit-right{width:100%;justify-content:space-between}
-  .pg-scope-select{max-width:none;flex:1 1 160px}
-  .pg-ch-strip{
-    flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:2px;padding-right:18px;
-    -webkit-mask-image:linear-gradient(to right,#000 88%,transparent 100%);
-    mask-image:linear-gradient(to right,#000 88%,transparent 100%);
-  }
-  .pg-ch-strip::-webkit-scrollbar{display:none}
-  .pg-ch-chip{flex:0 0 auto}
-  .pg-tabs{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:4px}
-  .pg-tab{font-size:.76rem;padding:6px 4px;min-height:34px}
+  .pg-hub{gap:8px;padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}
+  .pg-game-hero{border-radius:18px;gap:9px}
+  .pg-stage-head,.pg-stage-hud{gap:5px}
+  .pg-stage-hud span{padding:3px 7px}
+  .pg-game-hero .wax-card{padding:10px 5px}
+  .pg-game-hero .wax-journal-head>button{white-space:normal;max-width:100%}
+  .pg-game-hero .match-columns{grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:6px}
+  .pg-game-hero .match-card{font-size:.8rem;padding:8px;flex-wrap:wrap;gap:3px}
+  .pg-game-hero .gacha-art-frame{max-height:180px;width:auto;max-width:100%}
   .boss-stage-card{padding:10px 12px;gap:8px}
   .boss-sprite-stage{height:122px}
   .boss-sprite-img{max-height:110px}
@@ -536,54 +605,30 @@ html[data-motion3d="off"] .boss-sprite-img{animation:none}
 
 JS = r"""
 (() => {
-  /* ===== Shared Offline Web Audio Synthesizer ===== */
-  let sfxCtx = null;
-  function getSfxCtx() {
-    try {
-      sfxCtx = sfxCtx || new (window.AudioContext || window.webkitAudioContext)();
-      if (sfxCtx.state === 'suspended') sfxCtx.resume().catch(() => {});
-      return sfxCtx;
-    } catch { return null; }
+  /* Shared synthesizer owns mute state and pet-specific voicing. */
+  function playTone(eventName, opts) {
+    window.__QIMO_AUDIO__?.play?.(eventName, opts);
   }
-  function playTone(freq, dur = 0.16, type = 'triangle', vol = 0.08, delay = 0) {
-    const ctx = getSfxCtx(); if (!ctx) return;
-    const t0 = ctx.currentTime + delay;
-    const osc = ctx.createOscillator(), gain = ctx.createGain();
-    osc.type = type; osc.frequency.setValueAtTime(freq, t0);
-    gain.gain.setValueAtTime(0.0008, t0);
-    gain.gain.exponentialRampToValueAtTime(vol, t0 + 0.016);
-    gain.gain.exponentialRampToValueAtTime(0.0008, t0 + dur);
-    osc.connect(gain).connect(ctx.destination);
-    osc.start(t0); osc.stop(t0 + dur + 0.02);
-  }
-  function playComboTone(combo) {
-    const scale = [523.25, 587.33, 659.25, 783.99, 880.0, 1046.5, 1174.66];
-    const f = scale[Math.min(scale.length - 1, Math.max(0, combo - 1))];
-    playTone(f, 0.20, 'triangle', 0.09, 0);
-    playTone(f * 1.5, 0.14, 'sine', 0.04, 0.05);
-  }
-  function playWaxThump() {
-    const ctx = getSfxCtx(); if (!ctx) return;
-    const t0 = ctx.currentTime;
-    const osc = ctx.createOscillator(), gain = ctx.createGain();
-    osc.type = 'sine';
-    osc.frequency.setValueAtTime(170, t0);
-    osc.frequency.exponentialRampToValueAtTime(52, t0 + 0.14);
-    gain.gain.setValueAtTime(0.18, t0);
-    gain.gain.exponentialRampToValueAtTime(0.001, t0 + 0.17);
-    osc.connect(gain).connect(ctx.destination);
-    osc.start(t0); osc.stop(t0 + 0.19);
-    playTone(880, 0.22, 'sine', 0.04, 0.09);
-  }
-  function playGachaCrank() {
-    playTone(260, 0.05, 'square', 0.04, 0);
-    playTone(320, 0.05, 'square', 0.04, 0.09);
-    playTone(410, 0.06, 'square', 0.04, 0.18);
-    playTone(660, 0.24, 'triangle', 0.08, 0.30);
-    playTone(880, 0.28, 'triangle', 0.07, 0.39);
-  }
+  function playComboTone(combo) { playTone('combo', { combo }); }
+  function playWaxThump() { playTone('wax_stamp'); }
+  function playGachaCrank() { playTone('gacha_crank'); }
 
   /* ===== Shared Studio Assets, Stardust & All-Chapter Scope Engine ===== */
+  const GAME_ART = window.__QIMO_THEME_BUNDLE__?.gameArt || {};
+  function addHallImage(host, src, cls = '', alt = '') {
+    if (!/^data:image\/(?:webp|png|jpeg|gif);base64,/i.test(src)) return;
+    const image = node('img', '', cls);
+    image.alt = alt;
+    image.src = src;
+    host.append(image);
+  }
+  function syncHallPet(hub) {
+    const slot = hub.querySelector('.pg-hall-companion');
+    if (!slot) return;
+    const pet = window.__QIMO_GET_ACTIVE_PET__?.();
+    slot.replaceChildren();
+    addHallImage(slot, pet?.sprites?.cheer || pet?.sprites?.idle, 'pg-hall-pet', pet?.name || '伴学伙伴');
+  }
   function studioArt() {
     return (window.__QIMO_THEME_BUNDLE__ || course?.themeBundle || {}).studioArt || {};
   }
@@ -594,6 +639,7 @@ JS = r"""
     const arr = state?.preferences?.coveredChapters?.value;
     return Array.isArray(arr) ? arr : [];
   }
+  let refreshCockpit = null;
   function markChapterCovered(chId) {
     if (!chId) return;
     const valid = studyChapters().some(c => c.id === chId);
@@ -602,6 +648,7 @@ JS = r"""
     if (cur.includes(chId)) return;
     const next = [...cur, chId].slice(0, 64);
     if (typeof change === 'function') change('preferences', 'coveredChapters', { value: next });
+    refreshCockpit?.();
   }
   function getDefeatedBosses() {
     const arr = state?.preferences?.bossDefeated?.value;
@@ -623,6 +670,7 @@ JS = r"""
   function addStardust(delta) {
     const next = Math.min(999999, getStardust() + delta);
     if (typeof change === 'function') change('preferences', 'studioStardust', { value: next });
+    refreshCockpit?.();
     return next;
   }
   window.__QIMO_STARDUST__ = { get: getStardust, add: addStardust, art: studioArt };
@@ -686,6 +734,7 @@ JS = r"""
   };
 
   function onScopeChanged() {
+    unmountGame();
     buildMatchDeck();
     buildClozeDeck();
     resetBossQuestionPool();
@@ -757,9 +806,19 @@ JS = r"""
       bossHp = Math.max(0, bossHp - dmg);
       bossHurtFlag = true;
       bossFloatDmg = { text: isCrit ? `-${dmg} CRIT!` : `-${dmg}`, cls: isCrit ? 'crit' : '' };
-      const stageEl = document.getElementById('boss-sprite-stage');
-      window.__QIMO_VFX__?.playSwordSlash?.(stageEl, isCrit);
-      setTimeout(() => {
+      if (gameFx) {
+        playTone('card_slash', { crit: isCrit });
+        bossFloatDmg = null;
+        afterDraw = (fx, stage) => {
+          const target = stage.querySelector('.boss-sprite-stage');
+          fx.slash(target, { color:isCrit ? '#ffe099' : '#8ff7ff', radius:isCrit ? 65 : 48 });
+          fx.popup(target, `-${dmg}`, isCrit ? 'crit' : 'dmg');
+          fx.shake();
+        };
+      } else {
+        window.__QIMO_VFX__?.playSwordSlash?.(document.getElementById('boss-sprite-stage'), isCrit);
+      }
+      gameTimeout(() => {
         bossBufHp = bossHp;
         bossHurtFlag = false;
         const bufEl = document.getElementById('boss-hp-buffer');
@@ -780,14 +839,21 @@ JS = r"""
     } else {
       bossCombo = 0;
       playerHearts = Math.max(0, playerHearts - 1);
-      bossFloatDmg = { text: '护盾 -1', cls: 'miss' };
-      playTone(170, 0.22, 'sawtooth', 0.06);
+      if (gameFx) {
+        afterDraw = (fx, stage) => {
+          const target = stage.querySelector('.boss-hearts');
+          fx.slash(target, { color:'#ff8599', radius:30 });
+          fx.popup(target, '护盾 -1', 'dmg');
+          fx.shake();
+        };
+      } else bossFloatDmg = { text:'护盾 -1', cls:'miss' };
+      playTone('quiz_miss');
       if (playerHearts <= 0) {
         bossResult = 'lose';
         if (typeof notice === 'function') notice('🛡️ 护盾耗尽！已把失分考点记入错题本，回血再战！');
       }
     }
-    setTimeout(() => { bossFloatDmg = null; }, 880);
+    gameTimeout(() => { bossFloatDmg = null; }, 880);
   }
 
   function renderBossTab(host) {
@@ -921,14 +987,14 @@ JS = r"""
               if (correctSet.has(optObj.id)) btn.dataset.state = 'correct';
               else if (bossQState.chosenIdx === oi) btn.dataset.state = 'wrong';
             }
-            btn.onclick = () => {
+            btn.addEventListener('click', () => {
               if (bossQState.done) return;
               const isAns = correctSet.has(optObj.id);
               bossQState = { done: true, passed: isAns, chosenIdx: oi, revealed: true };
               if (typeof change === 'function' && q.id) change('quizzes', q.id, { value: isAns ? 'pass' : 'miss' });
               resolveBossAttack(isAns);
               if (typeof render === 'function') render();
-            };
+            });
             optWrap.append(btn);
           });
           main.append(optWrap);
@@ -1145,7 +1211,7 @@ JS = r"""
       btn.textContent = tileText;
       btn.dataset.clozeIdx = String(oi);
       btn.disabled = Boolean(clozePicked);
-      btn.onclick = (ev) => {
+      btn.addEventListener('click', (ev) => {
         if (clozePicked) return;
         const ok = opt === item.answer;
         clozePicked = { value: opt, correct: ok };
@@ -1154,7 +1220,7 @@ JS = r"""
           clozeStreak++;
           clozeDoneCount++;
           playComboTone(clozeStreak);
-          window.__QIMO_VFX__?.playComboBurst?.(clozeStreak, ev.currentTarget);
+          comboEffect(clozeStreak, '.cloze-blank.ok', ev.currentTarget);
           const prevBest = Number(state?.preferences?.clozeBestStreak?.value || 0);
           if (clozeStreak > prevBest && typeof change === 'function') {
             change('preferences', 'clozeBestStreak', { value: clozeStreak });
@@ -1166,10 +1232,10 @@ JS = r"""
           }
         } else {
           clozeStreak = 0;
-          playTone(190, 0.16, 'sawtooth', 0.05);
+          playTone('quiz_miss');
         }
         if (typeof render === 'function') render();
-      };
+      });
       tiles.append(btn);
     });
     card.append(tiles);
@@ -1231,11 +1297,24 @@ JS = r"""
     matchLeft = shuffled.map(p => ({ id: p.id, text: p.term })).sort(() => Math.random() - 0.5);
     matchRight = shuffled.map(p => ({ id: p.id, text: p.def })).sort(() => Math.random() - 0.5);
     matchSelLeft = null; matchSelRight = null; matchMatched = new Set();
-    matchCombo = 0; matchMaxCombo = 0; matchStartAt = Date.now(); matchElapsed = 0; matchWrongPair = null;
+    stopMatchClock();
+    matchCombo = 0; matchMaxCombo = 0; matchElapsed = 0; matchWrongPair = null;
+    matchPausedMs = 0;
+  }
+
+  let matchPausedMs = 0;
+  function stopMatchClock() {
+    if (!matchTimerId) return;
+    matchPausedMs = Date.now() - matchStartAt;
     clearInterval(matchTimerId);
+    matchTimerId = 0;
+  }
+  function resumeMatchClock() {
+    if (matchTimerId || matchMatched.size >= matchPairs.length) return;
+    matchStartAt = Date.now() - matchPausedMs;
     matchTimerId = setInterval(() => {
       if (pgTab !== 'match' || screen !== 'tarot' || matchMatched.size >= matchPairs.length) {
-        clearInterval(matchTimerId); return;
+        stopMatchClock(); return;
       }
       matchElapsed = Math.floor((Date.now() - matchStartAt) / 1000);
       const el = document.getElementById('match-clock');
@@ -1248,15 +1327,15 @@ JS = r"""
     if (matchSelLeft === matchSelRight) {
       const pairObj = matchPairs.find(p => p.id === matchSelLeft);
       if (pairObj?.chId) markChapterCovered(pairObj.chId);
-      const hitEl = document.querySelector(`.match-card[data-match-side='right'][data-match-id='${matchSelRight}']`);
+      const hitSelector = `.match-card[data-match-side="right"][data-match-id="${CSS.escape(matchSelRight)}"]`;
       matchMatched.add(matchSelLeft);
       matchCombo++;
       matchMaxCombo = Math.max(matchMaxCombo, matchCombo);
       playComboTone(matchCombo);
-      window.__QIMO_VFX__?.playComboBurst?.(matchCombo, hitEl);
+      comboEffect(matchCombo, hitSelector, activeHub?.querySelector(hitSelector));
       matchSelLeft = null; matchSelRight = null;
       if (matchMatched.size >= matchPairs.length) {
-        clearInterval(matchTimerId);
+        stopMatchClock();
         const sec = Math.max(1, Math.round((Date.now() - matchStartAt) / 1000));
         matchElapsed = sec;
         const prevBest = Number(state?.preferences?.matchBestSec?.value || 0);
@@ -1272,15 +1351,16 @@ JS = r"""
       const wl = matchSelLeft, wr = matchSelRight;
       matchWrongPair = { l: wl, r: wr };
       matchCombo = 0;
-      playTone(190, 0.14, 'sawtooth', 0.05);
+      playTone('quiz_miss');
       matchSelLeft = null; matchSelRight = null;
       if (typeof render === 'function') render();
-      setTimeout(() => { matchWrongPair = null; if (pgTab === 'match' && typeof render === 'function') render(); }, 360);
+      gameTimeout(() => { matchWrongPair = null; if (pgTab === 'match' && typeof render === 'function') render(); }, 360);
     }
   }
 
   function renderMatchTab(host) {
     if (!matchPairs.length) buildMatchDeck();
+    resumeMatchClock();
     const wrap = node('section', '', 'match-arena' + (matchCombo >= 3 ? ' combo-fever' : ''));
     const best = Number(state?.preferences?.matchBestSec?.value || 0);
     const hud = node('div', '', 'match-hud');
@@ -1481,11 +1561,18 @@ JS = r"""
           addStardust(15);
           justStampedId = seal.id;
           playWaxThump();
-          window.__QIMO_VFX__?.playWaxBurst?.(ev?.currentTarget?.closest?.('.wax-card') || ev?.currentTarget);
+          if (gameFx) {
+            afterDraw = (fx, stage) => {
+              const seal = stage.querySelector('.just-stamped .wax-seal-stage');
+              fx.burst(seal, { count:30, colors:['#ffd583','#ff627e','#fff6d5'], stars:true, ringRadius:86 });
+              fx.popup(seal, '+15 星尘', 'crit');
+              fx.shake();
+            };
+          } else window.__QIMO_VFX__?.playWaxBurst?.(ev.currentTarget.closest('.wax-card'));
           if (typeof window.__QIMO_PARTICLE_PULSE__ === 'function') window.__QIMO_PARTICLE_PULSE__();
           if (typeof render === 'function') render();
           if (typeof notice === 'function') notice(`啪！成功盖下「${seal.name}」火漆章！`);
-          setTimeout(() => { justStampedId = ''; }, 900);
+          gameTimeout(() => { justStampedId = ''; }, 900);
         }, { className: 'primary' });
         btn.dataset.waxStamp = seal.id;
         card.append(btn);
@@ -1546,9 +1633,17 @@ JS = r"""
     const prevCount = Number(state?.preferences?.gachaCount?.value || 0);
     if (typeof change === 'function') change('preferences', 'gachaCount', { value: prevCount + 1 });
     if (typeof render === 'function') render();
+    const generation = gameGeneration;
     const finishGacha = () => {
+      if (generation !== gameGeneration || !gachaCranking) return;
       gachaCranking = false;
       currentCapsule = { ...picked, revealed: false };
+      afterDraw = (fx, stage) => {
+        const card = stage.querySelector('.gacha-capsule-stage');
+        fx.burst(card, { count:34, stars:true, colors:['#ffcf60','#fff6dd','#99f6ef'], ringRadius:110 });
+        fx.popup(card, '抽取成功', 'crit');
+        fx.shake();
+      };
       if (picked.chId) markChapterCovered(picked.chId);
       if (typeof window.__QIMO_PARTICLE_PULSE__ === 'function') window.__QIMO_PARTICLE_PULSE__();
       if (typeof render === 'function') render();
@@ -1557,7 +1652,7 @@ JS = r"""
       window.__QIMO_VFX__.playGachaCrack(finishGacha);
     } else {
       playGachaCrank();
-      setTimeout(finishGacha, 480);
+      gameTimeout(finishGacha, 480);
     }
   }
 
@@ -1618,33 +1713,138 @@ JS = r"""
     host.append(grid);
   }
 
-  /* ===== Creative Workshop Unified 6-Tab Hub + Full-Chapter Cockpit ===== */
+  /* ===== Creative Workshop Hub: six built-ins and registered games ===== */
+  const gameTimers = new Set();
+  let activeGame = null, activeHub = null, gameGeneration = 0;
+  function gameTimeout(callback, delay) {
+    const id = setTimeout(() => {
+      gameTimers.delete(id);
+      callback();
+    }, delay);
+    gameTimers.add(id);
+  }
+
+  // render() replaces the entire hub after an answer. Play each hit once on the new stage.
+  let gameFx = null, afterDraw = null;
+  function comboEffect(combo, selector, previousTarget) {
+    if (!gameFx) {
+      window.__QIMO_VFX__?.playComboBurst?.(combo, previousTarget);
+      return;
+    }
+    afterDraw = (fx, stage) => {
+      const target = stage.querySelector(selector);
+      const fever = combo >= 3;
+      fx.burst(target, { count:fever ? 28 : 12, stars:true, ringRadius:fever ? 72 : 38 });
+      fx.popup(target, `连击 ×${combo}`, fever ? 'crit' : 'chip');
+      if (fever) fx.shake();
+    };
+  }
+
+  function mountGameFx(body) {
+    const play = afterDraw;
+    afterDraw = null;
+    const stage = body.querySelector('.tarot-stage-card,.boss-stage-card,.cloze-arena,.match-arena,.wax-grid,.gacha-layout');
+    if (!stage || document.documentElement.dataset.motion3d === 'off' ||
+        window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return;
+    gameFx = window.__QIMO_GAME_FX__?.attach(stage);
+    if (!gameFx) return;
+    if (pgTab === 'tarot' || pgTab === 'gacha') {
+      stage.querySelectorAll('.tarot-deck-slot,.tarot-flip-wrap,.gacha-capsule-stage').forEach(card => {
+        card.classList.add('qfx-tilt-card');
+      });
+      window.__QIMO_GAME_FX__?.bindTilt(stage);
+    }
+    if (pgTab === 'tarot') {
+      // The tarot renderer commits the draw after its cinematic; watch the original click in capture.
+      stage.addEventListener('click', event => {
+        if (!event.target.closest('.tarot-deck-slot,#tarot-redraw-btn')) return;
+        afterDraw = (fx, nextStage) => {
+          const card = nextStage.querySelector('.tarot-flip-wrap');
+          if (card) fx.burst(card, { colors:['#ffe5a6','#abbeff','#ffffff'], count:28, stars:true, ringRadius:96 });
+        };
+      }, true);
+    }
+    play?.(gameFx, stage);
+  }
+
+  // Ordinary answer renders replace the hub. Only tear down if no new hub took its place.
+  const hubObserver = new MutationObserver(records => {
+    if (!activeHub) return;
+    if (!activeHub.isConnected) unmountGame();
+    else if (records.some(record => record.attributeName === 'data-pet')) syncHallPet(activeHub);
+  });
+  function unmountGame() {
+    if (!activeHub) return;
+    hubObserver.disconnect();
+    gameFx?.destroy();
+    gameFx = afterDraw = null;
+    activeHub = null;
+    refreshCockpit = null;
+    gameGeneration++;
+    for (const id of gameTimers) clearTimeout(id);
+    gameTimers.clear();
+    stopMatchClock();
+    matchWrongPair = null;
+    bossHurtFlag = false;
+    bossBufHp = bossHp;
+    bossFloatDmg = null;
+    justStampedId = '';
+    if (gachaCranking) {
+      gachaCranking = false;
+      window.__QIMO_VFX__?.close?.();
+    }
+    activeGame?.unmount?.();
+    activeGame = null;
+  }
+  function switchGame(key) {
+    if (key === pgTab) return;
+    unmountGame();
+    pgTab = key;
+  }
+
+  function stageHeader() {
+    const head = node('header', '', 'pg-stage-head');
+    const hud = node('div', '', 'pg-stage-hud');
+    const [title, rule, score] = {
+      tarot: ['学运塔罗', '抽牌后做一次抽查', `累计 ${state.preferences?.tarotHistory?.value?.length || 0} 天`],
+      boss: ['考官攻防', currentBoss().tier, `连击 ×${bossCombo}`],
+      cloze: ['极速填词', `答对 ${clozeDoneCount} 题`, `连击 ×${clozeStreak}`],
+      match: ['概念配对', `配对 ${matchMatched.size}/${matchPairs.length}`, `连击 ×${matchCombo}`],
+      wax: ['火漆手账', '达成目标后盖章', `印章 ${getClaimedSeals().length}/${WAX_SEALS.length}`],
+      gacha: ['急救扭蛋', '先回忆，再拆封', `已抽 ${state.preferences?.gachaCount?.value || 0} 颗`]
+    }[pgTab];
+    hud.append(node('span', rule), node('span', score, 'pg-score'));
+    head.append(node('h2', title), hud);
+    return head;
+  }
+
   const origTarotPanel = window.__QIMO_TAROT_PANEL__;
   window.__QIMO_PLAYGROUND_OPEN_TAB__ = function(tabKey) {
-    pgTab = tabKey;
+    switchGame(tabKey);
     if (typeof selectPage === 'function') selectPage('tarot');
     else if (typeof render === 'function') render();
   };
 
   window.__QIMO_TAROT_PANEL__ = function playgroundHubPanel(root) {
+    gameFx?.destroy();
+    gameFx = null;
     const hub = node('div', '', 'pg-hub');
 
     // All-Chapter Coverage Cockpit
     const chs = studyChapters();
-    const covered = new Set(getCoveredChapters());
-    const covCount = chs.filter(c => covered.has(c.id)).length;
-    const covPct = chs.length ? Math.round((covCount / chs.length) * 100) : 0;
 
     const cockpit = node('section', '', 'pg-cockpit');
     const cTop = node('div', '', 'pg-cockpit-top');
     const cLeft = node('div', '', 'pg-cockpit-left');
-    cLeft.append(node('span', '✨ 创意工坊', 'pg-cockpit-title'));
+    addHallImage(cockpit, GAME_ART.workshop_hall_bg, 'pg-hall-art');
+    cLeft.append(node('h2', '星穹奇境 · 动漫桌游大厅', 'pg-cockpit-title'));
 
     const sel = document.createElement('select');
     sel.id = 'pg-scope-select'; sel.className = 'pg-scope-select';
     sel.setAttribute('aria-label', '选择创意工坊覆盖章节范围');
     const optAll = document.createElement('option'); optAll.value = 'all'; optAll.textContent = `全书智能轮巡（全部 ${chs.length} 章）`;
-    const optHigh = document.createElement('option'); optHigh.value = 'high'; optHigh.textContent = '🔥 仅高频必考章节';
+    const optHigh = document.createElement('option'); optHigh.value = 'high';
+    optHigh.textContent = chs.some(ch => ch.high) ? '仅高频必考章节' : '暂无高频标记 · 全书轮巡';
     sel.append(optAll, optHigh);
     chs.forEach((ch, idx) => {
       const o = document.createElement('option');
@@ -1653,65 +1853,115 @@ JS = r"""
       sel.append(o);
     });
     sel.value = pgScope;
-    sel.onchange = () => {
+    sel.addEventListener('change', () => {
       pgScope = sel.value;
       onScopeChanged();
       if (typeof render === 'function') render();
-    };
+    });
     cLeft.append(sel);
 
     const cRight = node('div', '', 'pg-cockpit-right');
-    cRight.append(
-      node('span', `已覆盖 ${covCount}/${chs.length} 章 · ${covPct}%`, 'pg-cov-pill'),
-      node('span', `⭐ 专注星尘 ${getStardust()}`, 'pg-stardust-pill')
-    );
-    cTop.append(cLeft, cRight);
+    const coverage = node('span', '', 'pg-cov-pill');
+    const dust = node('span', '', 'pg-stardust-pill');
+    const medals = node('span', '', 'pg-medals');
+    addHallImage(medals, GAME_ART.badge_shield);
+    const medalCount = node('span');
+    medals.append(medalCount);
+    cRight.append(dust, medals);
+    cTop.append(cLeft, cRight, node('div', '', 'pg-hall-companion'));
+    const progress = node('div', '', 'pg-coverage');
 
     const strip = node('div', '', 'pg-ch-strip');
     strip.setAttribute('aria-label', '各章节考点覆盖进度');
-    chs.forEach((ch, idx) => {
-      const isCov = covered.has(ch.id);
+    chs.forEach(ch => {
       const isAct = pgScope === ch.id;
-      const chip = button(`CH${String(idx + 1).padStart(2, '0')}${isCov ? ' ✓' : ''}`, () => {
+      const chip = button('', () => {
         pgScope = (pgScope === ch.id) ? 'all' : ch.id;
         onScopeChanged();
         if (typeof render === 'function') render();
-      }, { className: 'pg-ch-chip' + (isCov ? ' covered' : '') + (isAct ? ' active' : '') });
-      chip.title = `${ch.title}${isCov ? '（已覆盖）' : '（点击进入本章专项）'}`;
+      }, { className: 'pg-ch-chip' + (isAct ? ' active' : '') });
       chip.dataset.pgChapter = ch.id;
       strip.append(chip);
     });
-    cockpit.append(cTop, strip);
+    // Games update their own boards without a full portal render.
+    refreshCockpit = () => {
+      const covered = new Set(getCoveredChapters());
+      let count = 0;
+      chs.forEach((ch, idx) => {
+        const chip = strip.children[idx], isCov = covered.has(ch.id);
+        if (isCov) count++;
+        chip.classList.toggle('covered', isCov);
+        chip.textContent = `CH${String(idx + 1).padStart(2, '0')}${isCov ? ' ✓' : ''}`;
+        chip.title = `${ch.title}${isCov ? '（已覆盖）' : '（点击进入本章专项）'}`;
+      });
+      coverage.textContent = `已覆盖 ${count}/${chs.length} 章`;
+      coverage.title = `章节覆盖率 ${Math.round(count * 100 / (chs.length || 1))}%`;
+      dust.textContent = `✦ 星尘 ${getStardust()}`;
+      const wins = BOSS_ROSTER.filter(b => getDefeatedBosses().includes(b.id));
+      medalCount.textContent = `通关勋章 ${wins.length}/${BOSS_ROSTER.length}`;
+      medals.title = wins.length ? wins.map(b => b.short).join(' · ') : '击败考场领主领取勋章';
+    };
+    refreshCockpit();
+    progress.append(coverage, strip);
+    cockpit.append(cTop, progress);
 
     const tabs = node('div', '', 'pg-tabs');
     tabs.setAttribute('role', 'tablist');
     const extraGames = Array.isArray(window.__QIMO_EXTRA_GAMES__) ? window.__QIMO_EXTRA_GAMES__ : [];
-    const tabDefs = [
-      ['tarot', '🔮 学运塔罗'],
-      ['boss', '⚔️ Boss 攻防'],
-      ['cloze', '🧩 极速填词'],
-      ['match', '⚡ 概念配对'],
-      ['wax', '📮 火漆手账'],
-      ['gacha', '🎰 急救扭蛋'],
-      ...extraGames.map(g => [g.key, g.label])
+    tabs.setAttribute('aria-label', '工坊玩法');
+    const boardKeys = ['balatro', 'cardduel', 'towerdef'];
+    const board = [], arcade = [];
+    for (const {key, label} of extraGames) {
+      (boardKeys.includes(key) ? board : arcade).push([key, label.replace(/^\S+\s+/, '')]);
+    }
+    const groups = [
+      ['修习', GAME_ART.badge_compass, [['tarot', '学运塔罗'], ['boss', 'Boss 攻防'], ['cloze', '极速填词'], ['match', '概念配对']]],
+      ['桌游', GAME_ART.badge_flame, board],
+      ['挑战', GAME_ART.badge_bolt, arcade],
+      ['典藏', GAME_ART.badge_shield, [['wax', '火漆手账'], ['gacha', '急救扭蛋']]]
     ];
-    for (const [key, label] of tabDefs) {
+    function appendTab(key, label) {
       const tb = button(label, () => {
-        pgTab = key;
+        if (key === pgTab) return;
+        switchGame(key);
+        playTone('ui_click');
         const nEl = by('notice'); if (nEl) nEl.hidden = true;
         if (typeof window.__QIMO_PARTICLE_PULSE__ === 'function') window.__QIMO_PARTICLE_PULSE__();
         if (typeof render === 'function') render();
       }, { className: 'pg-tab', id: 'pg-tab-' + key });
       tb.setAttribute('role', 'tab');
       tb.setAttribute('aria-selected', String(pgTab === key));
+      tb.setAttribute('aria-controls', 'pg-tab-body');
       tabs.append(tb);
+    }
+    for (const [group, badge, entries] of groups) {
+      if (!entries.length) continue;
+      const mark = node('span', '', 'pg-tab-group');
+      mark.setAttribute('aria-hidden', 'true');
+      addHallImage(mark, badge);
+      mark.append(group);
+      tabs.append(mark);
+      for (const [key, label] of entries) appendTab(key, label);
     }
 
     const body = node('div', '', 'pg-tab-body');
+    body.id = 'pg-tab-body';
+    body.setAttribute('role', 'tabpanel');
+    body.setAttribute('aria-labelledby', 'pg-tab-' + pgTab);
     hub.append(cockpit, tabs, body);
     root.append(hub);
-
+    syncHallPet(hub);
+    for (const selected of [tabs.querySelector('[aria-selected="true"]'), strip.querySelector('.active')]) {
+      if (!selected) continue;
+      const rail = selected.parentElement;
+      const item = selected.getBoundingClientRect(), bounds = rail.getBoundingClientRect();
+      rail.scrollLeft = item.left - bounds.left + (item.width - bounds.width) / 2;
+    }
     const extraMatch = extraGames.find(g => g.key === pgTab);
+    activeHub = hub;
+    activeGame = extraMatch;
+    hubObserver.observe(root, { childList: true });
+    hubObserver.observe(document.documentElement, { attributes:true, attributeFilter:['data-pet'] });
     if (extraMatch && typeof extraMatch.render === 'function') {
       extraMatch.render(body);
     } else if (pgTab === 'tarot' && typeof origTarotPanel === 'function') {
@@ -1726,6 +1976,11 @@ JS = r"""
       renderWaxTab(body);
     } else if (pgTab === 'gacha') {
       renderGachaTab(body);
+    }
+    if (!extraMatch && body.childElementCount) {
+      body.classList.add('pg-game-hero');
+      body.prepend(stageHeader());
+      mountGameFx(body);
     }
   };
 
@@ -1806,7 +2061,7 @@ JS = r"""
     for (const pt of list) {
       const lab = node('label', '', 'feynman-point-row');
       const cb = document.createElement('input'); cb.type = 'checkbox';
-      cb.onchange = updateCount;
+      cb.addEventListener('change', updateCount);
       lab.append(cb, node('span', plain(readableSources(pt)).slice(0, 72)));
       ptsHost.append(lab);
     }
@@ -1818,13 +2073,13 @@ JS = r"""
   function initFeynmanAndScratchpad() {
     const dlg = by('feynman-dialog');
     if (dlg) {
-      dlg.querySelector('[data-close]').onclick = () => { stopFeynmanMedia(); dlg.close(); };
-      by('feynman-reveal-ref').onclick = () => {
+      dlg.querySelector('[data-close]').addEventListener('click', () => { stopFeynmanMedia(); dlg.close(); });
+      by('feynman-reveal-ref').addEventListener('click', () => {
         const ref = by('feynman-ref-text');
         ref.hidden = !ref.hidden;
         by('feynman-reveal-ref').textContent = ref.hidden ? '显示参考原文' : '收起参考原文';
-      };
-      by('feynman-rec-btn').onclick = async () => {
+      });
+      by('feynman-rec-btn').addEventListener('click', async () => {
         if (feyRecording) { stopFeynmanMedia(); return; }
         feyRecording = true; feyStartMs = Date.now(); feyChunks = [];
         by('feynman-rec-btn').textContent = '停止口述';
@@ -1836,7 +2091,7 @@ JS = r"""
         try {
           if (navigator.mediaDevices?.getUserMedia && typeof MediaRecorder !== 'undefined') {
             feyStream = await navigator.mediaDevices.getUserMedia({ audio: true });
-            const actx = getSfxCtx();
+            const actx = window.__QIMO_AUDIO__?.unlock?.();
             if (actx) {
               const srcNode = actx.createMediaStreamSource(feyStream);
               feyAnalyser = actx.createAnalyser(); feyAnalyser.fftSize = 128;
@@ -1859,8 +2114,8 @@ JS = r"""
           by('feynman-rec-status').textContent = '⏱️ 未开启麦克风，已自动切换为「静默口述计时模式」，放心开口讲即可！';
         }
         drawFeynmanWave();
-      };
-      by('feynman-complete-btn').onclick = () => {
+      });
+      by('feynman-complete-btn').addEventListener('click', () => {
         stopFeynmanMedia();
         const prev = Number(state?.preferences?.feynmanCount?.value || 0);
         if (typeof change === 'function') change('preferences', 'feynmanCount', { value: prev + 1 });
@@ -1868,7 +2123,7 @@ JS = r"""
         playComboTone(4);
         dlg.close();
         if (typeof notice === 'function') notice(`🎤 费曼口述打卡完成（累计 ${prev + 1} 次）！已奖励 +15 专注星尘`);
-      };
+      });
     }
 
     /* ===== 7. Floating Frosted Scratchpad ===== */
@@ -1927,36 +2182,36 @@ JS = r"""
       spCanvas.addEventListener('pointerup', endDraw);
       spCanvas.addEventListener('pointercancel', endDraw);
 
-      spBtn.onclick = () => {
+      spBtn.addEventListener('click', () => {
         spOverlay.hidden = false;
         requestAnimationFrame(resizeSp);
-      };
+      });
       const peekBtn = by('sp-peek');
       if (peekBtn) {
-        peekBtn.onclick = () => {
+        peekBtn.addEventListener('click', () => {
           const heavy = spOverlay.classList.toggle('frosted-heavy');
           peekBtn.textContent = heavy ? '磨砂专注' : '透视题面';
           peekBtn.setAttribute('aria-pressed', String(!heavy));
-        };
+        });
       }
-      by('sp-close').onclick = () => { spOverlay.hidden = true; };
-      by('sp-pen').onclick = () => { spMode = 'pen'; by('sp-pen').setAttribute('aria-pressed', 'true'); by('sp-eraser').setAttribute('aria-pressed', 'false'); };
-      by('sp-eraser').onclick = () => { spMode = 'eraser'; by('sp-pen').setAttribute('aria-pressed', 'false'); by('sp-eraser').setAttribute('aria-pressed', 'true'); };
-      by('sp-undo').onclick = () => { strokes.pop(); redrawSp(); };
-      by('sp-clear').onclick = () => { strokes = []; redrawSp(); };
-      by('sp-export').onclick = () => {
+      by('sp-close').addEventListener('click', () => { spOverlay.hidden = true; });
+      by('sp-pen').addEventListener('click', () => { spMode = 'pen'; by('sp-pen').setAttribute('aria-pressed', 'true'); by('sp-eraser').setAttribute('aria-pressed', 'false'); });
+      by('sp-eraser').addEventListener('click', () => { spMode = 'eraser'; by('sp-pen').setAttribute('aria-pressed', 'false'); by('sp-eraser').setAttribute('aria-pressed', 'true'); });
+      by('sp-undo').addEventListener('click', () => { strokes.pop(); redrawSp(); });
+      by('sp-clear').addEventListener('click', () => { strokes = []; redrawSp(); });
+      by('sp-export').addEventListener('click', () => {
         const a = document.createElement('a');
         a.download = `${course?.course || '复习'}-演草纸-${Date.now()}.png`;
         a.href = spCanvas.toDataURL('image/png');
         a.click();
         if (typeof notice === 'function') notice('已保存当前演草纸手写笔记 PNG！');
-      };
+      });
       for (const cb of spOverlay.querySelectorAll('.sp-color')) {
-        cb.onclick = () => {
+        cb.addEventListener('click', () => {
           spColor = cb.dataset.spColor; spMode = 'pen';
           by('sp-pen').setAttribute('aria-pressed', 'true'); by('sp-eraser').setAttribute('aria-pressed', 'false');
           for (const x of spOverlay.querySelectorAll('.sp-color')) x.setAttribute('aria-pressed', String(x === cb));
-        };
+        });
       }
       window.addEventListener('resize', () => { if (!spOverlay.hidden) resizeSp(); });
     }
@@ -2021,6 +2276,7 @@ JS = r"""
   const prevRender = typeof window.render === 'function' ? window.render : null;
   if (prevRender) {
     window.render = function v65Render() {
+      if (activeHub && screen !== 'tarot') unmountGame();
       prevRender();
       attachFeynmanButtons();
     };

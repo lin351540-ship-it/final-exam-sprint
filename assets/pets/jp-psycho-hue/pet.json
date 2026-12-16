@@ -1,0 +1,58 @@
+{
+  "id": "jp-psycho-hue",
+  "order": 287,
+  "category": "anime",
+  "name": "色相监察 · 朱",
+  "enName": "Jp Psycho Hue",
+  "roleTag": "日漫 · 心理测量者",
+  "tagline": "当前复习色相极其清澈，继续保持高正确率！",
+  "recommendedSkin": "jp-detective-psycho",
+  "symbol": "🔍",
+  "auraA": "rgba(6,182,212,0.30)",
+  "auraB": "rgba(6,182,212,0.16)",
+  "orbit": "#06B6D4",
+  "orbitDark": "#06B6D4",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "cyber-jp-psycho-hue",
+    "waveform": "square",
+    "baseHz": 570.61,
+    "scale": [
+      0,
+      3,
+      5,
+      7,
+      10,
+      12
+    ],
+    "harmRatio": 2.5,
+    "harmMix": 0.26,
+    "filterFreq": 3400,
+    "glide": 0.015,
+    "tempoMs": 62
+  },
+  "lines": {
+    "greetings": [
+      "当前复习色相极其清澈，继续保持高正确率！",
+      "色相监察 · 朱 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 色相监察 · 朱 干嘛呀，快去刷新一轮连击！",
+      "当前复习色相极其清澈，继续保持高正确率！"
+    ],
+    "study": [
+      "色相监察 · 朱 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "当前复习色相极其清澈，继续保持高正确率！"
+    ],
+    "celebrate": [
+      "全章通关！色相监察 · 朱 为你点亮满绩星章！"
+    ]
+  }
+}

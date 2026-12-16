@@ -1,0 +1,57 @@
+{
+  "id": "cn-sovereign-gold",
+  "order": 181,
+  "category": "donghua",
+  "name": "荒域至尊 · 昊",
+  "enName": "Cn Sovereign Gold",
+  "roleTag": "国漫 · 完美世界",
+  "tagline": "独断万古复习路，一路横推到满绩！",
+  "recommendedSkin": "cn-wanmei-shihao",
+  "symbol": "⚡",
+  "auraA": "rgba(202,138,4,0.30)",
+  "auraB": "rgba(202,138,4,0.16)",
+  "orbit": "#CA8A04",
+  "orbitDark": "#CA8A04",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "flame-cn-sovereign-gold",
+    "waveform": "sawtooth",
+    "baseHz": 320.25,
+    "scale": [
+      0,
+      4,
+      7,
+      11,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.28,
+    "filterFreq": 2200,
+    "glide": 0.025,
+    "tempoMs": 70
+  },
+  "lines": {
+    "greetings": [
+      "独断万古复习路，一路横推到满绩！",
+      "荒域至尊 · 昊 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 荒域至尊 · 昊 干嘛呀，快去刷新一轮连击！",
+      "独断万古复习路，一路横推到满绩！"
+    ],
+    "study": [
+      "荒域至尊 · 昊 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "独断万古复习路，一路横推到满绩！"
+    ],
+    "celebrate": [
+      "全章通关！荒域至尊 · 昊 为你点亮满绩星章！"
+    ]
+  }
+}

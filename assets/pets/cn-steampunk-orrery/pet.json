@@ -1,0 +1,59 @@
+{
+  "id": "cn-steampunk-orrery",
+  "order": 307,
+  "category": "mascot",
+  "name": "黄铜星盘娘 · 齿",
+  "enName": "Cn Steampunk Orrery",
+  "roleTag": "二次元 · 蒸汽齿轮",
+  "tagline": "发条上满！天文台齿轮运转，知识点环环相扣！",
+  "recommendedSkin": "ani-steampunk-clock",
+  "symbol": "⚙",
+  "auraA": "rgba(180,83,9,0.30)",
+  "auraB": "rgba(180,83,9,0.16)",
+  "orbit": "#B45309",
+  "orbitDark": "#B45309",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "final-exam-sprint-skill v7.3 original chibi homage collection",
+  "originNote": "Original stylized chibi companion sprite generated for personal & MIT study portal use.",
+  "verified": true,
+  "audioProfile": {
+    "preset": "gothic-cn-steampunk-orrery",
+    "waveform": "sawtooth",
+    "baseHz": 246.95,
+    "scale": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      8,
+      11
+    ],
+    "harmRatio": 1.5,
+    "harmMix": 0.3,
+    "filterFreq": 2000,
+    "glide": 0.02,
+    "tempoMs": 78
+  },
+  "lines": {
+    "greetings": [
+      "发条上满！天文台齿轮运转，知识点环环相扣！",
+      "黄铜星盘娘 · 齿 已就位！点开今天的目标章节，一起冲高分～"
+    ],
+    "pokes": [
+      "戳 黄铜星盘娘 · 齿 干嘛呀，快去刷新一轮连击！",
+      "发条上满！天文台齿轮运转，知识点环环相扣！"
+    ],
+    "study": [
+      "黄铜星盘娘 · 齿 提醒：先把核心定义与对比边界记牢！"
+    ],
+    "cheer": [
+      "漂亮！连击手感起飞，继续保持！",
+      "发条上满！天文台齿轮运转，知识点环环相扣！"
+    ],
+    "celebrate": [
+      "全章通关！黄铜星盘娘 · 齿 为你点亮满绩星章！"
+    ]
+  }
+}

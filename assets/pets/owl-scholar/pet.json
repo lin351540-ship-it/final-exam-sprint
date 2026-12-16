@@ -39,5 +39,29 @@
       "博士认证通过！此刻的你已经具备十足底气。"
     ]
   },
-  "category": "mascot"
+  "category": "mascot",
+  "sourceType": "original-mascot",
+  "license": "MIT",
+  "attribution": "Repo original companion mascot OC",
+  "originNote": "本仓库原创伴学吉祥物，随仓库以 MIT 协议开源发布",
+  "sourceRef": "assets/pets/LICENSES.md#original-mascots",
+  "verified": true,
+  "audioProfile": {
+    "preset": "midnight-musicbox",
+    "waveform": "sine",
+    "baseHz": 349.23,
+    "scale": [
+      0,
+      2,
+      3,
+      7,
+      9,
+      12
+    ],
+    "harmRatio": 2.0,
+    "harmMix": 0.18,
+    "filterFreq": 1700,
+    "glide": 0.03,
+    "tempoMs": 110
+  }
 }
