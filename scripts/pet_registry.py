@@ -54,9 +54,13 @@ def build_pet_bundle(assets: Path = ASSETS) -> list[dict]:
         aura_b = str(meta.get("auraB", "rgba(139,133,255,.18)"))
         orbit = str(meta.get("orbit", "#2f7bff"))
         orbit_dark = str(meta.get("orbitDark", "#56d2ff"))
+        cat = str(meta.get("category", "mascot")).strip()
+        if cat not in ("ai", "anime", "mascot"):
+            cat = "mascot"
         found.append({
             "id": pid,
             "order": int(meta.get("order", 99)),
+            "category": cat,
             "name": str(meta.get("name", pid)),
             "enName": str(meta.get("enName", pid.title())),
             "roleTag": str(meta.get("roleTag", "伴学伙伴")),

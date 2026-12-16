@@ -1,6 +1,6 @@
 {
   "id": "shiba-rocket",
-  "order": 10,
+  "order": 20,
   "name": "柴犬冲刺员",
   "enName": "Rocket Shiba",
   "roleTag": "48h极速冲刺手",
@@ -38,5 +38,6 @@
       "满分起飞！快给自己比个大大的耶！",
       "汪汪大胜利！考场见真章，你绝对稳赢！"
     ]
-  }
+  },
+  "category": "mascot"
 }

@@ -1,6 +1,6 @@
 {
   "id": "mochi-cat",
-  "order": 7,
+  "order": 17,
   "name": "麻薯学霸猫",
   "enName": "Mochi Cat",
   "roleTag": "软萌陪读猫猫",
@@ -38,5 +38,6 @@
       "超级学霸认证！今晚梦里全是稳稳的高分～",
       "小鱼干大丰收！照这个状态期末绝对稳过！"
     ]
-  }
+  },
+  "category": "mascot"
 }

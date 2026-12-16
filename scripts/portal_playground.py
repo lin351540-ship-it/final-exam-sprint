@@ -1685,14 +1685,17 @@ JS = r"""
 
     const tabs = node('div', '', 'pg-tabs');
     tabs.setAttribute('role', 'tablist');
-    for (const [key, label] of [
+    const extraGames = Array.isArray(window.__QIMO_EXTRA_GAMES__) ? window.__QIMO_EXTRA_GAMES__ : [];
+    const tabDefs = [
       ['tarot', '🔮 学运塔罗'],
       ['boss', '⚔️ Boss 攻防'],
       ['cloze', '🧩 极速填词'],
       ['match', '⚡ 概念配对'],
       ['wax', '📮 火漆手账'],
-      ['gacha', '🎰 急救扭蛋']
-    ]) {
+      ['gacha', '🎰 急救扭蛋'],
+      ...extraGames.map(g => [g.key, g.label])
+    ];
+    for (const [key, label] of tabDefs) {
       const tb = button(label, () => {
         pgTab = key;
         const nEl = by('notice'); if (nEl) nEl.hidden = true;
@@ -1708,7 +1711,10 @@ JS = r"""
     hub.append(cockpit, tabs, body);
     root.append(hub);
 
-    if (pgTab === 'tarot' && typeof origTarotPanel === 'function') {
+    const extraMatch = extraGames.find(g => g.key === pgTab);
+    if (extraMatch && typeof extraMatch.render === 'function') {
+      extraMatch.render(body);
+    } else if (pgTab === 'tarot' && typeof origTarotPanel === 'function') {
       origTarotPanel(body);
     } else if (pgTab === 'boss') {
       renderBossTab(body);

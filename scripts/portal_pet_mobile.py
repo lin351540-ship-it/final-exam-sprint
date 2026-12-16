@@ -117,12 +117,12 @@ CSS = """
 .starpet-dock > *{pointer-events:auto}
 /* By default keep speech bubble elegantly tucked until hover/poke/drag/quest-open so Hero Chapter 4 is 100% unobstructed! */
 .starpet-bubble{
-  width:266px;padding:10px 13px;border-radius:18px 18px 4px 18px;
+  width:274px;max-width:calc(100vw - 168px);box-sizing:border-box;padding:10px 13px;border-radius:18px 18px 4px 18px;
   background:rgba(255,255,255,.98);
   border:1px solid color-mix(in srgb,var(--accent,#2f7bff) 32%,var(--line));
   box-shadow:inset 0 1px 0 rgba(255,255,255,1),0 14px 32px -12px rgba(15,23,42,.26),0 2px 8px rgba(15,23,42,.08);
   backdrop-filter:blur(22px) saturate(165%);-webkit-backdrop-filter:blur(22px) saturate(165%);
-  display:grid;gap:6px;
+  display:grid;grid-template-columns:minmax(0,1fr);gap:6px;overflow:hidden;
   opacity:0;transform:translateY(8px) scale(.95);pointer-events:none;
   transition:transform .24s var(--spring-ease,cubic-bezier(.22,1,.36,1)),opacity .2s ease;
 }
@@ -136,22 +136,22 @@ CSS = """
   background:rgba(14,19,36,.97);border-color:rgba(100,175,240,.34);
   box-shadow:inset 0 1px 0 rgba(160,200,240,.20),0 16px 38px -12px rgba(0,0,0,.78);
 }
-.starpet-bubble-head{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.starpet-bubble-head{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0;width:100%}
 .starpet-status-tag{
-  font-size:.73rem;font-weight:780;letter-spacing:.02em;min-width:0;
+  font-size:.73rem;font-weight:780;letter-spacing:.01em;flex:1 1 0;min-width:0;display:block;
   white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
-  color:var(--accent,#1d5bd6);display:inline-flex;align-items:center;gap:5px;
+  color:var(--accent,#1d5bd6);
 }
 :root[data-theme=dark] .starpet-status-tag{color:var(--accent,#56d2ff)}
 .starpet-bubble-acts{display:inline-flex;gap:4px;flex:none}
 .starpet-mini-btn{
-  min-height:22px!important;padding:1px 8px!important;border-radius:999px!important;
+  min-height:22px!important;padding:1px 7px!important;border-radius:999px!important;
   font-size:.7rem!important;line-height:1.3!important;white-space:nowrap!important;flex:none!important;
   border:1px solid var(--line)!important;
   background:color-mix(in srgb,var(--surface) 76%,var(--sub))!important;color:var(--ink-2)!important;cursor:pointer;
 }
 .starpet-mini-btn:hover{border-color:var(--accent,#2f7bff)!important;color:var(--ink)!important}
-.starpet-speech{margin:0;font-size:.81rem;line-height:1.52;color:var(--ink);text-wrap:pretty}
+.starpet-speech{margin:0;min-width:0;font-size:.81rem;line-height:1.52;color:var(--ink);text-wrap:pretty;overflow-wrap:anywhere;word-break:break-word}
 .starpet-prog-track{height:4px;border-radius:999px;background:color-mix(in srgb,var(--line) 85%,transparent);overflow:hidden}
 .starpet-prog-fill{
   height:100%;border-radius:999px;width:12%;
@@ -991,7 +991,8 @@ JS = r"""
       const img = by('starpet-img');
       if (img && art[ctx.mood]) { img.src = art[ctx.mood]; img.alt = `${pName} 伴学桌宠`; }
       const tag = by('starpet-status-tag');
-      if (tag) tag.textContent = `${pSym} ${pName} · 进度 ${snap.overallPct}%`;
+      const shortPet = pName.split('·')[0].trim();
+      if (tag) tag.textContent = `${pSym} ${shortPet} · ${snap.overallPct}%`;
       for (const dot of dock.querySelectorAll('.starpet-orb-dot')) dot.textContent = pSym;
       const sp = by('starpet-speech');
       if (sp) sp.textContent = ctx.text;

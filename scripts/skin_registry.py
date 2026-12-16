@@ -135,7 +135,20 @@ def build_skins_css(assets: Path = ASSETS) -> str:
     )
     blocks.append(
         ":root[data-skin]:not([data-skin=auto]) .hero-progress strong,"
+        ":root[data-skin]:not([data-skin=auto]) .hero-progress .ring-pct,"
         ":root[data-skin]:not([data-skin=auto]) .starpet-quest-item strong{"
         "color:var(--accent);}"
+    )
+    blocks.append(
+        ":root[data-skin]:not([data-skin=auto]) .ed-torn-banner{"
+        "border-color:color-mix(in srgb,var(--accent) 24%,var(--line));}"
+    )
+    blocks.append(
+        ":root[data-skin]:not([data-skin=auto]) .ed-torn-fade{"
+        "background:"
+        "linear-gradient(90deg,color-mix(in srgb,var(--paper) 95%,transparent) 0%,"
+        "color-mix(in srgb,var(--paper) 82%,transparent) 48%,"
+        "color-mix(in srgb,var(--skin-grad-a) 16%,transparent) 74%,"
+        "color-mix(in srgb,var(--skin-grad-c) 20%,transparent) 100%);}"
     )
     return "\n".join(blocks)

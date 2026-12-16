@@ -1,6 +1,6 @@
 {
   "id": "tomato-knight",
-  "order": 8,
+  "order": 18,
   "name": "番茄骑士",
   "enName": "Tomato Knight",
   "roleTag": "专注力守护骑士",
@@ -38,5 +38,6 @@
       "Boss 攻防战全胜！番茄骑士向你致敬！",
       "元气爆棚！休息五分钟，下一回合继续横扫考场！"
     ]
-  }
+  },
+  "category": "mascot"
 }

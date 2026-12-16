@@ -373,6 +373,28 @@ body{background-color:var(--paper);isolation:isolate}
     linear-gradient(180deg,transparent 50%,rgba(14,21,38,.74) 84%,rgba(16,23,44,.98) 100%);
 }
 
+.ed-torn-pet-stage{
+  position:absolute;right:5%;top:50%;transform:translateY(-50%);
+  width:clamp(158px,18vw,224px);height:clamp(158px,18vw,224px);
+  display:grid;place-items:center;pointer-events:none;z-index:2;
+}
+.ed-torn-pet-stage::before{
+  content:'';position:absolute;inset:14px;border-radius:50%;
+  background:radial-gradient(circle,var(--pet-aura-a,rgba(56,208,255,.32)) 0%,var(--pet-aura-b,rgba(139,133,255,.16)) 52%,transparent 74%);
+  filter:blur(10px);
+}
+.ed-torn-pet-img{
+  position:relative;z-index:1;width:100%;height:100%;object-fit:contain;display:block;
+  filter:drop-shadow(0 16px 24px rgba(15,23,42,.26));
+  transition:opacity .28s ease,transform .35s cubic-bezier(.22,1,.36,1);
+}
+@media(max-width:768px){
+  .ed-torn-pet-stage{
+    right:6px;top:auto;bottom:4px;transform:none;
+    width:112px;height:112px;
+  }
+}
+
 .ed-banner-masthead{
   position:relative;z-index:3;
   max-width:48%;
@@ -1484,7 +1506,17 @@ JS = r"""
         imgD.alt = '撕纸破壁融卡主视觉（暗夜）';
         bgLayer.append(imgD);
       }
-      banner.append(bgLayer, node('div', '', 'ed-torn-fade'), node('div', '', 'ed-popout-glare'));
+      const petStage = node('div', '', 'ed-torn-pet-stage');
+      const petImg = document.createElement('img');
+      petImg.id = 'ed-torn-pet-img';
+      petImg.className = 'ed-torn-pet-img';
+      petImg.alt = '';
+      petImg.decoding = 'async';
+      const activePet = (typeof window.__QIMO_GET_ACTIVE_PET__ === 'function') ? window.__QIMO_GET_ACTIVE_PET__() : null;
+      const isDarkNow = document.documentElement.dataset.theme === 'dark';
+      petImg.src = activePet?.sprites?.[isDarkNow ? 'study' : 'cheer'] || activePet?.sprites?.idle || st.pet_cheer || st.pet_idle || '';
+      petStage.append(petImg);
+      banner.append(bgLayer, node('div', '', 'ed-torn-fade'), node('div', '', 'ed-popout-glare'), petStage);
 
       const masthead = node('div', '', 'ed-banner-masthead');
       const topRule = node('div', '', 'ed-top-rule');

@@ -25,10 +25,10 @@ import skin_registry  # noqa: E402
 
 
 class TestSkinsAndPetsRegistry(unittest.TestCase):
-    def test_skins_registry_has_16_light_dark_skins(self):
+    def test_skins_registry_has_28_light_dark_skins(self):
         reg = skin_registry.load_skins()
         skins = reg["skins"]
-        self.assertGreaterEqual(len(skins), 16, "Expected at least 16 gradient skins")
+        self.assertGreaterEqual(len(skins), 28, "Expected at least 28 gradient skins")
         ids = {s["id"] for s in skins}
         for expected in (
             "gpt-emerald",
@@ -37,20 +37,32 @@ class TestSkinsAndPetsRegistry(unittest.TestCase):
             "gemini-prism",
             "grok-obsidian",
             "ojou-crimson",
+            "catppuccin",
+            "tokyo-night",
+            "rose-pine",
+            "kanagawa-wave",
+            "frieren-journey",
+            "violet-letter",
+            "twilight-comet",
+            "bocchi-livehouse",
+            "miku-teal",
+            "anya-eden",
+            "cyberpunk-lucy",
+            "eva-unit01",
             "starlight-glass",
             "sea-of-memory",
             "monochrome-ink",
         ):
             self.assertIn(expected, ids)
         css = skin_registry.build_skins_css()
-        self.assertIn(":root[data-skin=deepseek-whale]", css)
-        self.assertIn(":root[data-theme=dark][data-skin=ojou-crimson]", css)
+        self.assertIn(":root[data-skin=catppuccin]", css)
+        self.assertIn(":root[data-theme=dark][data-skin=frieren-journey]", css)
         self.assertNotIn("http://", css)
         self.assertNotIn("https://", css)
 
-    def test_pet_registry_has_10_complete_rgba_webp_packs(self):
+    def test_pet_registry_has_21_complete_rgba_webp_packs(self):
         pets = pet_registry.build_pet_bundle()
-        self.assertEqual(len(pets), 10, f"Expected 10 pet packs, found {len(pets)}")
+        self.assertGreaterEqual(len(pets), 21, f"Expected >=21 pet packs, found {len(pets)}")
         ids = {p["id"] for p in pets}
         for expected in (
             "lumina",
@@ -59,6 +71,17 @@ class TestSkinsAndPetsRegistry(unittest.TestCase):
             "amber-muse",
             "emerald-core",
             "prism-twin",
+            "grok-ani",
+            "frieren-mage",
+            "violet-doll",
+            "bocchi-rock",
+            "miku-diva",
+            "anya-peanut",
+            "twilight-comet",
+            "lucy-netrunner",
+            "haori-slayer",
+            "eva-pilot",
+            "kitsune-miko",
             "mochi-cat",
             "tomato-knight",
             "owl-scholar",
@@ -66,6 +89,7 @@ class TestSkinsAndPetsRegistry(unittest.TestCase):
         ):
             self.assertIn(expected, ids)
         for pet in pets:
+            self.assertIn(pet.get("category"), ("ai", "anime", "mascot"))
             for pose in ("idle", "study", "cheer", "celebrate"):
                 uri = pet["sprites"].get(pose, "")
                 self.assertTrue(
@@ -74,8 +98,8 @@ class TestSkinsAndPetsRegistry(unittest.TestCase):
                 )
             self.assertTrue(pet["lines"].get("greetings"), f"Pet {pet['id']} missing greetings")
         css = pet_registry.build_pets_css()
-        self.assertIn(":root[data-pet=ojou-crimson]", css)
-        self.assertIn(":root[data-pet=deep-whale]", css)
+        self.assertIn(":root[data-pet=grok-ani]", css)
+        self.assertIn(":root[data-pet=frieren-mage]", css)
 
 
 class TestZeroSdkPureApkEngine(unittest.TestCase):
@@ -122,7 +146,7 @@ class TestUniversalInstaller(unittest.TestCase):
         self.assertTrue(info["python_ok"])
         self.assertTrue(info["zero_sdk_apk_ready"])
         self.assertTrue(info["skins_registry_ready"])
-        self.assertEqual(info["pet_packs"], 10)
+        self.assertEqual(info["pet_packs"], 21)
         with tempfile.TemporaryDirectory(prefix="qimo-test-inst-") as tmp:
             dest = Path(tmp) / "skills"
             placed = install.install_to(dest, mode="copy")
@@ -197,7 +221,11 @@ class TestDemoCourseEndToEnd(unittest.TestCase):
                 html_text = htmls[0].read_text(encoding="utf-8")
                 self.assertIn("appearance-studio-backdrop", html_text)
                 self.assertIn("deepseek-whale", html_text)
-                self.assertIn("ojou-crimson", html_text)
+                self.assertIn("catppuccin", html_text)
+                self.assertIn("frieren-journey", html_text)
+                self.assertIn("ed-torn-pet-img", html_text)
+                self.assertIn("__QIMO_EXTRA_GAMES__", html_text)
+                self.assertIn("app-custom-pet-file", html_text)
                 self.assertIn("data:image/webp;base64,", html_text)
                 self.assertNotIn("星小辰", html_text)
                 self.assertNotIn("TELEAGENT", html_text)

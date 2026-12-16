@@ -1,6 +1,6 @@
 {
   "id": "owl-scholar",
-  "order": 9,
+  "order": 19,
   "name": "墨羽猫头鹰",
   "enName": "Ink-Feather Owl",
   "roleTag": "子夜书房博士",
@@ -38,5 +38,6 @@
       "严谨与毅力终会兑现为纸上的高分，祝你顺遂。",
       "博士认证通过！此刻的你已经具备十足底气。"
     ]
-  }
+  },
+  "category": "mascot"
 }

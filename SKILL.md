@@ -7,7 +7,7 @@ description: >
   plus Chinese university standard Word exam/answer packs, PPTX flashcards, 16+1 liquid-glass gradient
   skins, and 10 switchable anime companion pets. Works seamlessly across Claude Code, OpenAI Codex,
   Antigravity, Cursor, Windsurf, Hermes, OpenClaw, and TeleAgent.
-version: 7.0.0
+version: 7.1.0
 license: MIT
 metadata:
   author: lin351540-ship-it
@@ -28,8 +28,9 @@ metadata:
 把任意一门大学课程的杂乱资料（教材、PPT/PDF、课堂录音、照片、老师重点、笔记）全自动编译为：
 1. **单文件离线互动复习总册 HTML**（严格 Hash-CSP 离线零外链、支持浏览器免启动器原地自动覆盖存进度）
 2. **签名可装 Android APK**（内置零依赖纯 Python v1+v2 APK 打包签名引擎，无 Android Studio/SDK/JDK 也能秒出真机可装包；装了 Android SDK 时自动无缝优先调用原生工具链）
-3. **16+1 液态玻璃渐变皮肤库 × 10 组原创二次元伴学桌宠**（日夜双模式，顶栏「🎨 皮肤与桌宠」一键热切并支持皮肤↔桌宠联动）
-4. **高校标准试卷 Word 双册（习题空卷 + 黑题/红答/蓝解析答案册）+ 讲义 Word + PPTX + Markdown**
+3. **28+1 真实官方+番剧渐变皮肤库 × 21 组考据二次元桌宠 + 无限自定义导入**（日夜双模式，封面横幅随皮肤与当前桌宠实时联动，支持本地任意图片 1 秒添加为专属桌宠，并附 `scripts/pet_pack_builder.py` 批量打包工具）
+4. **10 款创意工坊刷题小游戏**（原有 6 玩法 + v7.1 新增 4 款手机端专属触控微游戏：⚡真假闪电判 Tinder 左右滑、🧩考点 2048 知识进化台、🌧️考点节奏雨、🔤术语 Wordle 每日一词）
+5. **高校标准试卷 Word 双册（习题空卷 + 黑题/红答/蓝解析答案册）+ 讲义 Word + PPTX + Markdown**
 
 > **跨平台通用声明**：本 Skill 仅依赖 Python 3.10+ 标准库（零第三方必需依赖），原生适配 **Claude Code、OpenAI Codex、Antigravity、Cursor、Windsurf、Hermes、OpenClaw、TeleAgent** 等一切支持 `SKILL.md` 的 AI Agent。
 
@@ -81,18 +82,18 @@ python "<SKILL_DIR>/scripts/workflow.py" "<WORKSPACE>" build --content "<WORKSPA
 
 ---
 
-## 三、外观工坊：16+1 渐变皮肤 & 10 组二次元桌宠
+## 三、外观工坊：28+1 真实渐变皮肤 & 21 组二次元桌宠（支持无限扩展）
 
-所有生成的 HTML 与 APK 内置完整离线外观工坊（无需网络、严格通过 Hash-CSP）：
+所有生成的 HTML 与 APK 内置完整离线外观工坊（无需网络、严格通过 Hash-CSP，且首页撕纸横幅随当前皮肤与选定桌宠实时联动）：
+- **开源官方名作（4 套）**：Catppuccin (`catppuccin`)、Tokyo Night (`tokyo-night`)、Rosé Pine (`rose-pine`)、Kanagawa 浮世绘浪潮 (`kanagawa-wave`)
+- **番剧美学考据（8 套）**：苍穹旅途芙莉莲蓝 (`frieren-journey`)、自动手记邮局暖金 (`violet-letter`)、黄昏之时彗星粉紫 (`twilight-comet`)、下北泽 Livehouse (`bocchi-livehouse`)、葱色音域 39 歌姬 (`miku-teal`)、伊甸学园花生樱粉 (`anya-eden`)、夜之城净网 (`cyberpunk-lucy`)、初号机觉醒 (`eva-unit01`)
 - **AI 宇宙（6 套）**：青芒智核 (`gpt-emerald`)、深海大肥鱼 (`deepseek-whale`)、陶土书房 (`claude-terracotta`)、星辉双子 (`gemini-prism`)、黑曜电弧 (`grok-obsidian`)、红绒大小姐 (`ojou-crimson`)
-- **二次元物语（6 套）**：星光毛玻璃 (`starlight-glass`)、樱花雾霭 (`sakura-mist`)、记忆之海 (`sea-of-memory`)、赛博极光 (`cyber-aurora`)、落日汽水 (`sunset-soda`)、月光紫藤 (`moonlight-wisteria`)
-- **极简书房（4 套）**：抹茶朝露 (`matcha-dew`)、琥珀手稿 (`amber-parchment`)、极简黑白墨 (`monochrome-ink`)、午夜天鹅绒 (`midnight-velvet`)
-- **学科自动配色（1 套）**：`auto`（自动识别 8 大学科刊头与出版色板）
-- **10 组可切换原创二次元伴学桌宠**：小星光 (`lumina`)、绯红大小姐 (`ojou-crimson`)、深海大肥鱼 (`deep-whale`)、琥珀手稿姬 (`amber-muse`)、青芒智核 (`emerald-core`)、星辉双子 (`prism-twin`)、麻薯奶猫 (`mochi-cat`)、番茄骑士 (`tomato-knight`)、猫头鹰教授 (`owl-scholar`)、柴犬火箭 (`shiba-rocket`)
+- **二次元物语（6 套）** + **极简书房（4 套）** + **学科自动配色（1 套 `auto`）**
+- **21 组全网考据原创二次元伴学桌宠 + 浏览器内无限本地图片导入**：覆盖全网共识设定 AI 娘 6 组（深海大肥鱼鲸鱼女仆、Grok 哥特萝莉 Ani、Gemini 哈基米科技猫娘、Claude 宪法圣女、GPT 首席秘书、绯红大小姐）、番剧美学 10 组、萌宠书房 5 组，并支持在工坊里拖入任意本地图片零门槛无限扩展。
 
 ### 扩展自定义皮肤或桌宠
 - **加皮肤**：在 `assets/skins/skins_registry.json` 追加一条 JSON 对象（含 `light` 与 `dark` 调色板），重新 `build` 即自动生效。
-- **加桌宠**：在 `assets/pets/<your-pet-id>/` 放入 `pet.json` 及 `idle.webp` / `study.webp` / `cheer.webp` / `celebrate.webp`（RGBA 透明 WebP），`pet_registry.py` 自动扫描内嵌。
+- **加桌宠**：可用 `python scripts/pet_pack_builder.py <image.png> --id <id> --name "<名称>"`（支持 2×2 四宫格或 `--single` 单图）自动去白底生成 `assets/pets/<id>/`，或在生成的网页里直接上传本地图片。
 
 ---
 
